@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import Llamada from '../../components/Llamada.astro';
+import TarjetaProyecto from '../../components/TarjetaProyecto.astro';
+import { getCollection } from 'astro:content';
+const proyectos = (await getCollection('proyectos')).sort((a, b) => a.data.orden - b.data.orden);
+const paises = [...new Set(proyectos.map((p) => p.data.pais))];
+---
+<Base titulo="Qué hacemos" descripcion="Proyectos de fisioterapia pediátrica, formación de profesionales locales y deporte en Etiopía, Uganda y Camerún.">
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">Qué hacemos</span>
+      <h1>Salud, formación y deporte</h1>
+      <p class="entradilla">Construimos lo necesario —clínicas, canchas— y formamos a profesionales locales para que cada proyecto continúe todo el año, estemos o no sobre el terreno.</p>
+    </div>
+  </header>
+  {paises.map((pais, i) => (
+    <section class={`seccion ${i % 2 ? 'seccion--arena' : ''}`}>
+      <div class="contenedor">
+        <span class="antetitulo">{pais}</span>
+        <h2>{pais === 'Etiopía' ? 'Donde empezó todo' : pais === 'Uganda' ? 'Baloncesto y fisioterapia en el norte' : 'Fisioterapia que se queda'}</h2>
+        <div class="rejilla" style="margin-top:2rem">
+          {proyectos.filter((p) => p.data.pais === pais).map((p) => <TarjetaProyecto p={p} />)}
+        </div>
+      </div>
+    </section>
+  ))}
+  <section class="seccion seccion--arena">
+    <div class="lectura">
+      <span class="antetitulo">En todos los proyectos</span>
+      <h2>Material sanitario y deportivo</h2>
+      <p>En cada viaje llevamos material de fisioterapia y material deportivo —balones, raquetas, camisetas, zapatillas, redes— que donan centros educativos, clubes y particulares. Si quieres donar material, <a href="/contacto/">escríbenos</a> antes para confirmar qué se necesita.</p>
+    </div>
+  </section>
+  <Llamada />
+</Base>

@@ -1,0 +1,25 @@
+{
+  "nombre": "Holystic ProÁfrica",
+  "razonSocial": "Asociación Holystic Fisioterapia Pro África",
+  "lema": "Fisioterapia pediátrica, formación y deporte en África",
+  "nif": "G86028990",
+  "registro": "Registro Nacional de Asociaciones, n.º 605372",
+  "utilidadPublica": "Declarada de Utilidad Pública por Orden de 26 de agosto de 2015",
+  "direccion": "C/ Rabat, 10 · 28030 Madrid",
+  "telefono": "+34 913 051 467",
+  "email": "info@holysticproafrica.org",
+  "iban": "ES45 2080 3618 8630 4007 4089",
+  "titularCuenta": "Holystic Fisioterapia Pro África",
+  "cuotaAmigo": 60,
+  "stripe": {
+    "activo": false,
+    "enlace": ""
+  },
+  "redes": {
+    "instagram": "https://www.instagram.com/holysticproafrica/",
+    "facebook": "https://www.facebook.com/holysticproafrica/",
+    "x": "https://twitter.com/holysticpafrica",
+    "youtube": "https://www.youtube.com/user/holysticproafrica"
+  },
+  "ultimaActualizacion": "2026-12-08"
+}

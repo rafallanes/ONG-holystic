@@ -1,0 +1,109 @@
+---
+import Base from '../layouts/Base.astro';
+import sitio from '../data/sitio.json';
+const mail = (asunto: string) => `mailto:${sitio.email}?subject=${encodeURIComponent(asunto)}`;
+---
+<Base titulo="Colabora" descripcion="Hazte amigo de Holystic ProÁfrica por 60 € al año, haz un donativo o colabora como empresa. Tu donación desgrava.">
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">Colabora</span>
+      <h1>Con poco hacemos mucho</h1>
+      <p class="entradilla">Tu aportación paga a los fisioterapeutas y entrenadores locales que trabajan durante todo el año, el material que llevamos en cada viaje y las canchas y aulas que construimos.</p>
+      <div class="botonera">
+        <a class="boton" href="#amigo">Hazte amigo</a>
+        <a class="boton boton--linea" href="#donativo">Haz un donativo</a>
+        <a class="boton boton--linea" href="#empresas">Soy una empresa</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="seccion" id="amigo">
+    <div class="contenedor rejilla rejilla--2">
+      <div>
+        <span class="antetitulo">La forma que más nos ayuda</span>
+        <h2>Hazte amigo por {sitio.cuotaAmigo} € al año</h2>
+        <p>Una cuota fija nos permite planificar y comprometernos con los equipos locales. Con {sitio.cuotaAmigo} € al año —5 € al mes— formas parte de la familia Holystic y recibes nuestras novedades.</p>
+        <p><strong>Cómo hacerte amigo:</strong> escríbenos con tu nombre y apellidos, DNI/NIF y dirección postal. Te responderemos con la orden de domiciliación para que la firmes. Por seguridad, <strong>no nos envíes tu número de cuenta por correo</strong>: lo indicarás en la propia orden.</p>
+        <div class="botonera">
+          <a class="boton" href={mail('Quiero hacerme amigo de Holystic ProÁfrica')}>Quiero ser amigo</a>
+          <span class="boton" aria-disabled="true" title="Estamos preparando el pago con tarjeta">Cuota con tarjeta · próximamente</span>
+        </div>
+      </div>
+      <div class="aviso">
+        <p><strong>Lo que te cuesta de verdad</strong></p>
+        <p style="margin:0">Si eres particular y tributas en el IRPF, de una cuota de {sitio.cuotaAmigo} € recuperas 48 € en la declaración de la renta. Tu aportación real es de <strong>12 € al año</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--arena" id="donativo">
+    <div class="contenedor rejilla rejilla--2" style="align-items:start">
+      <div>
+        <span class="antetitulo">Donativo puntual</span>
+        <h2>Haz un donativo</h2>
+        <p><strong>Con tarjeta.</strong> Estamos activando el pago seguro con tarjeta a través de Stripe.</p>
+        {sitio.stripe.activo
+          ? <p><a class="boton" href={sitio.stripe.enlace} rel="noopener">Donar con tarjeta</a></p>
+          : <p><span class="boton" aria-disabled="true">Donar con tarjeta · en preparación</span></p>}
+        <p style="margin-top:1.5rem"><strong>Por transferencia.</strong> Puedes hacerlo ya a nuestra cuenta:</p>
+        <table class="datos" style="background:var(--blanco);border-radius:10px">
+          <tbody>
+            <tr><th scope="row">Titular</th><td>{sitio.titularCuenta}</td></tr>
+            <tr><th scope="row">IBAN</th><td><strong style="font-size:1.05rem;letter-spacing:.03em">{sitio.iban}</strong></td></tr>
+            <tr><th scope="row">Concepto</th><td>Donativo + tu nombre</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:1rem">Para recibir tu <strong>certificado de donación</strong>, escríbenos indicando tu nombre y apellidos, DNI/NIF y el justificante de la transferencia.</p>
+        <a class="boton boton--linea" href={mail('Certificado de donación')}>Pedir mi certificado</a>
+      </div>
+      <div class="persona" id="campana">
+        <span class="etiqueta etiqueta--rojo">Campaña abierta</span>
+        <h3 style="margin-top:.75rem">Un aula de enfermería en Uganda</h3>
+        <p>La escuela de Abongodic, en Bala (distrito de Kole), es el único centro de formación en enfermería de todo el distrito. Setenta estudiantes reciben clase al aire libre o en las aulas de primaria cuando quedan libres. Tenemos el terreno, 161 m², y necesitamos <strong>13.500 €</strong> para construir el aula.</p>
+        <p style="margin-top:.75rem">Haz tu transferencia a la cuenta de la asociación con el concepto <strong>«Aula enfermería Uganda»</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="empresas">
+    <div class="lectura">
+      <span class="antetitulo">Empresas</span>
+      <h2>Empresas que suman</h2>
+      <p>Las empresas pueden colaborar con donativos, patrocinando un proyecto concreto (una cancha, un aula, la formación de un grupo de profesionales), con material sanitario o deportivo, o implicando a su plantilla en un evento solidario.</p>
+      <p>Cada colaboración se formaliza por escrito, y la cesión de nuestro logotipo sigue un procedimiento aprobado por la Junta Directiva.</p>
+      <a class="boton" href={mail('Colaboración de empresa')}>Hablemos</a>
+    </div>
+  </section>
+
+  <section class="seccion seccion--arena" id="desgravacion">
+    <div class="lectura">
+      <span class="antetitulo">Incentivos fiscales</span>
+      <h2>¿Cuánto desgrava tu donativo?</h2>
+      <p>Somos una entidad declarada de utilidad pública acogida a la Ley 49/2002. Tus donativos y cuotas tienen estas deducciones:</p>
+      <div class="prosa">
+        <table>
+          <thead><tr><th></th><th>Particulares (IRPF)</th><th>Empresas (Impuesto sobre Sociedades)</th></tr></thead>
+          <tbody>
+            <tr><td>Primeros 250 €</td><td><strong>80 %</strong></td><td rowspan="2"><strong>40 %</strong></td></tr>
+            <tr><td>Resto</td><td><strong>40 %</strong></td></tr>
+            <tr><td>Si donas a la misma entidad 3 años seguidos (igual o mayor importe)</td><td>45 % en lo que pase de 250 €</td><td>50 %</td></tr>
+            <tr><td>Límite</td><td>10 % de la base liquidable</td><td>15 % de la base imponible</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Para aplicar la deducción necesitamos tu nombre completo, NIF y domicilio. Antes del 31 de enero de cada año comunicamos tus donativos a la Agencia Tributaria y aparecerán en tu borrador de la renta.</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="lectura">
+      <span class="antetitulo">Sin dinero también se puede</span>
+      <h2>Otras formas de ayudar</h2>
+      <ul>
+        <li><strong>Hazte voluntario</strong> si eres fisioterapeuta, matrona o entrenador. <a href="/voluntariado/">Cómo funciona</a></li>
+        <li><strong>Dona material</strong> deportivo o sanitario. <a href="/contacto/">Escríbenos antes</a> para confirmar qué se necesita.</li>
+        <li><strong>Comparte</strong> nuestros proyectos en redes: <a href={sitio.redes.instagram} rel="noopener">Instagram</a>, <a href={sitio.redes.facebook} rel="noopener">Facebook</a>.</li>
+      </ul>
+    </div>
+  </section>
+</Base>

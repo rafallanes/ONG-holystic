@@ -1,0 +1,14 @@
+---
+const { titulo = 'Con poco hacemos mucho', texto = 'Con 60 € al año sostienes a los fisioterapeutas y entrenadores locales que trabajan todo el año.' } = Astro.props;
+---
+<section class="seccion">
+  <div class="contenedor">
+    <div class="llamada">
+      <div>
+        <h2>{titulo}</h2>
+        <p>{texto}</p>
+      </div>
+      <a class="boton" href="/colabora/">Quiero colaborar</a>
+    </div>
+  </div>
+</section>

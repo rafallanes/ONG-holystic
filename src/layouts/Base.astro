@@ -1,0 +1,115 @@
+---
+import '../styles/global.css';
+import sitio from '../data/sitio.json';
+
+interface Props { titulo: string; descripcion?: string; imagen?: string; }
+const { titulo, descripcion = 'Holystic ProÁfrica promueve la fisioterapia pediátrica, la formación de profesionales locales y el deporte en Etiopía, Uganda y Camerún.', imagen = '/img/noticias/holystic-proafrica-visita-los-proyectos-de-salud-y-deporte-e.jpg' } = Astro.props;
+const tituloCompleto = titulo === sitio.nombre ? titulo : `${titulo} · ${sitio.nombre}`;
+const ruta = Astro.url.pathname;
+const activo = (p: string) => (ruta === p || ruta.startsWith(p) && p !== '/') ? 'page' : undefined;
+const menu = [
+  ['/quienes-somos/', 'Quiénes somos'],
+  ['/que-hacemos/', 'Qué hacemos'],
+  ['/transparencia/', 'Transparencia'],
+  ['/noticias/', 'Noticias'],
+  ['/voluntariado/', 'Voluntariado'],
+  ['/contacto/', 'Contacto'],
+];
+---
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{tituloCompleto}</title>
+  <meta name="description" content={descripcion} />
+  <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content={sitio.nombre} />
+  <meta property="og:title" content={tituloCompleto} />
+  <meta property="og:description" content={descripcion} />
+  <meta property="og:image" content={new URL(imagen, Astro.site)} />
+  <meta name="theme-color" content="#B80D19" />
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="cabecera__logo" href="/" aria-label={`${sitio.nombre}, inicio`}>
+        <img src="/img/marca/holystic_horizontal_color.svg" alt={sitio.nombre} width="190" height="44" />
+      </a>
+      <nav aria-label="Principal">
+        <button class="menu-boton" aria-expanded="false" aria-controls="menu">Menú</button>
+        <ul class="menu" id="menu">
+          {menu.map(([href, texto]) => <li><a href={href} aria-current={activo(href)}>{texto}</a></li>)}
+          <li><a class="boton" href="/colabora/">Colabora</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <slot />
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__rejilla">
+        <div>
+          <a class="pie__logo" href="/"><img src="/img/marca/holystic_principal_color-sobre-oscuro.svg" alt={sitio.nombre} width="160" height="64" /></a>
+          <p>{sitio.razonSocial}<br />NIF {sitio.nif} · Utilidad pública desde 2015</p>
+        </div>
+        <div>
+          <h2>Conócenos</h2>
+          <ul>
+            <li><a href="/quienes-somos/">Quiénes somos</a></li>
+            <li><a href="/que-hacemos/">Qué hacemos</a></li>
+            <li><a href="/transparencia/">Transparencia</a></li>
+            <li><a href="/noticias/">Noticias</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Participa</h2>
+          <ul>
+            <li><a href="/colabora/">Hazte amigo</a></li>
+            <li><a href="/colabora/#donativo">Haz un donativo</a></li>
+            <li><a href="/colabora/#empresas">Empresas</a></li>
+            <li><a href="/voluntariado/">Voluntariado</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <ul>
+            <li>{sitio.direccion}</li>
+            <li><a href={`tel:${sitio.telefono.replace(/\s/g, '')}`}>{sitio.telefono}</a></li>
+            <li><a href={`mailto:${sitio.email}`}>{sitio.email}</a></li>
+            <li>
+              <a href={sitio.redes.instagram} rel="noopener">Instagram</a> ·
+              <a href={sitio.redes.facebook} rel="noopener">Facebook</a> ·
+              <a href={sitio.redes.x} rel="noopener">X</a> ·
+              <a href={sitio.redes.youtube} rel="noopener">YouTube</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="pie__legal">
+        <span>© {new Date().getFullYear()} {sitio.nombre}</span>
+        <span><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a> · Sin cookies ni rastreadores</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const b = document.querySelector('.menu-boton');
+    const m = document.getElementById('menu');
+    b?.addEventListener('click', () => {
+      const abierto = b.getAttribute('aria-expanded') === 'true';
+      b.setAttribute('aria-expanded', String(!abierto));
+      m?.setAttribute('data-abierto', String(!abierto));
+    });
+  </script>
+</body>
+</html>

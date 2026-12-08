@@ -1,0 +1,11 @@
+---
+const { n } = Astro.props;
+const fecha = n.data.fecha.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<a class="tarjeta" href={`/noticias/${n.id}/`} data-paises={n.data.paises.join('|')}>
+  {n.data.imagen ? <img src={n.data.imagen} alt="" loading="lazy" width="600" height="400" /> : <img src="/img/marca/holystic_simbolo_color.svg" alt="" style="object-fit:contain;padding:2rem" />}
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__meta"><time datetime={n.data.fecha.toISOString()}>{fecha}</time>{n.data.paises.map((p: string) => <span class="etiqueta">{p}</span>)}</div>
+    <h3>{n.data.titulo}</h3>
+  </div>
+</a>

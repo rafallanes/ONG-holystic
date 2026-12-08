@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import sitio from '../data/sitio.json';
+---
+<Base titulo="Voluntariado" descripcion="Voluntariado en fisioterapia pediátrica y deporte con Holystic ProÁfrica en Etiopía, Uganda y Camerún.">
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">Voluntariado</span>
+      <h1>Tu experiencia, al servicio de un proyecto que sigue</h1>
+      <p class="entradilla">Nuestros voluntarios tratan, forman y acompañan. Y cuando vuelven a casa, el trabajo continúa en manos de los profesionales locales que han formado.</p>
+    </div>
+  </header>
+
+  <section class="seccion">
+    <div class="contenedor rejilla rejilla--2" style="align-items:start">
+      <div>
+        <h2>Qué perfiles buscamos</h2>
+        <ul>
+          <li><strong>Fisioterapeutas</strong> con especialidad o formación en fisioterapia pediátrica, para estancias en Uganda o Camerún y para la formación de sanitarios locales.</li>
+          <li><strong>Formadores</strong> en fisioterapia neuropediátrica, respiratoria u otras especialidades, para seminarios universitarios.</li>
+          <li><strong>Matronas</strong>, para la formación de matronas locales.</li>
+          <li><strong>Entrenadores y árbitros</strong> de baloncesto o tenis, para las escuelas deportivas.</li>
+        </ul>
+        <div class="aviso" style="margin-top:1.5rem">
+          <p style="margin:0">Ahora mismo no tenemos plazas abiertas en África, pero recibimos candidaturas durante todo el año y te avisaremos cuando encaje tu perfil.</p>
+        </div>
+      </div>
+      <div>
+        <h2>Cómo es el proceso</h2>
+        <ol>
+          <li>Nos envías tu candidatura a <a href={`mailto:${sitio.email}?subject=Solicitud%20voluntariado`}>{sitio.email}</a> con el asunto «Solicitud voluntariado», tu currículum y una carta contándonos por qué quieres colaborar y en qué.</li>
+          <li>Tenemos una entrevista para conocernos.</li>
+          <li>Haces la formación previa: el proyecto, el contexto local y nuestro protocolo de seguridad.</li>
+          <li>Preparamos juntos el viaje y la estancia con la contraparte local.</li>
+          <li>A la vuelta, compartes tu experiencia y lo aprendido con el equipo.</li>
+        </ol>
+        <a class="boton" href={`mailto:${sitio.email}?subject=Solicitud%20voluntariado`}>Enviar mi candidatura</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--arena">
+    <div class="contenedor">
+      <h2>Lo cuentan ellos</h2>
+      <div class="rejilla" style="margin-top:1.5rem">
+        <blockquote class="persona" style="margin:0">
+          <p>«Haber viajado tres veces a Uganda, usando el deporte para unir comunidades y apoyar a los jóvenes, ha sido la experiencia más bonita que he vivido hasta ahora».</p>
+          <footer><strong>César Cámara</strong><br /><span style="color:var(--barro)">Coordinador del proyecto de baloncesto «Marisa Arranz»</span></footer>
+        </blockquote>
+        <blockquote class="persona" style="margin:0">
+          <p>«Tengo 28 años y me dije: o ahora o nunca. Uganda me ha encantado. Allí hay tiempo: las cosas van despacio y puedes dedicárselo a tus pacientes».</p>
+          <footer><strong>Antía Fernández</strong><br /><span style="color:var(--barro)">Fisioterapeuta voluntaria en Uganda</span></footer>
+        </blockquote>
+      </div>
+      <p style="margin-top:2rem"><a href="/noticias/">Lee más experiencias de voluntariado en Noticias →</a></p>
+    </div>
+  </section>
+</Base>

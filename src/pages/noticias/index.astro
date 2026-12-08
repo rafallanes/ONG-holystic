@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import TarjetaNoticia from '../../components/TarjetaNoticia.astro';
+import { getCollection } from 'astro:content';
+const noticias = (await getCollection('noticias', ({ data }) => !data.borrador))
+  .sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf());
+const paises = ['Etiopía', 'Uganda', 'Camerún', 'España'].filter((p) => noticias.some((n) => n.data.paises.includes(p)));
+---
+<Base titulo="Noticias" descripcion="Actualidad de los proyectos de salud y deporte de Holystic ProÁfrica en Etiopía, Uganda y Camerún.">
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">Noticias</span>
+      <h1>Lo que pasa sobre el terreno</h1>
+      <p class="entradilla">Viajes, formaciones, inauguraciones y testimonios de nuestros voluntarios.</p>
+    </div>
+  </header>
+  <section class="seccion">
+    <div class="contenedor">
+      <div class="filtros" role="group" aria-label="Filtrar por país">
+        <button type="button" data-filtro="" aria-pressed="true">Todas ({noticias.length})</button>
+        {paises.map((p) => <button type="button" data-filtro={p} aria-pressed="false">{p}</button>)}
+      </div>
+      <div class="rejilla" id="lista">{noticias.map((n) => <TarjetaNoticia n={n} />)}</div>
+    </div>
+  </section>
+  <script>
+    const botones = document.querySelectorAll<HTMLButtonElement>('[data-filtro]');
+    const tarjetas = document.querySelectorAll<HTMLElement>('#lista > .tarjeta');
+    function aplicar(f: string) {
+      botones.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filtro === f)));
+      tarjetas.forEach((t) => { t.hidden = !!f && !(t.dataset.paises || '').split('|').includes(f); });
+    }
+    botones.forEach((b) => b.addEventListener('click', () => {
+      const f = b.dataset.filtro || '';
+      aplicar(f);
+      history.replaceState(null, '', f ? `?pais=${encodeURIComponent(f)}` : location.pathname);
+    }));
+    const inicial = new URLSearchParams(location.search).get('pais');
+    if (inicial) aplicar(inicial);
+  </script>
+</Base>

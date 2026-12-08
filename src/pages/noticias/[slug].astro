@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import Llamada from '../../components/Llamada.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const noticias = await getCollection('noticias', ({ data }) => !data.borrador);
+  return noticias.map((n) => ({ params: { slug: n.id }, props: { n } }));
+}
+const { n } = Astro.props;
+const { Content } = await render(n);
+const fecha = n.data.fecha.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base titulo={n.data.titulo} descripcion={n.data.resumen} imagen={n.data.imagen}>
+  <article>
+    <header class="cabecera-pagina">
+      <div class="lectura">
+        <nav class="migas" aria-label="Migas"><a href="/noticias/">Noticias</a></nav>
+        <div class="tarjeta__meta" style="margin-bottom:1rem"><time datetime={n.data.fecha.toISOString()}>{fecha}</time>{n.data.paises.map((p) => <a class="etiqueta" href={`/noticias/?pais=${encodeURIComponent(p)}`}>{p}</a>)}</div>
+        <h1 style="font-size:clamp(1.9rem,3.6vw,2.8rem)">{n.data.titulo}</h1>
+      </div>
+    </header>
+    {n.data.imagen && <div class="lectura" style="margin-top:-1.5rem"><img src={n.data.imagen} alt="" style="border-radius:var(--radio);width:100%" /></div>}
+    <div class="lectura prosa seccion" style="padding-top:2.5rem"><Content /></div>
+  </article>
+  <Llamada />
+</Base>

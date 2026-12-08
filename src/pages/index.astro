@@ -1,0 +1,98 @@
+---
+import Base from '../layouts/Base.astro';
+import Llamada from '../components/Llamada.astro';
+import TarjetaNoticia from '../components/TarjetaNoticia.astro';
+import TarjetaProyecto from '../components/TarjetaProyecto.astro';
+import { getCollection } from 'astro:content';
+import sitio from '../data/sitio.json';
+
+const noticias = (await getCollection('noticias', ({ data }) => !data.borrador))
+  .sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf()).slice(0, 3);
+const proyectos = (await getCollection('proyectos')).sort((a, b) => a.data.orden - b.data.orden).slice(0, 3);
+---
+<Base titulo={sitio.nombre}>
+  <section class="portada">
+    <img src="/img/noticias/holystic-proafrica-visita-los-proyectos-de-salud-y-deporte-e.jpg" alt="Niñas y niños en una de las canchas de baloncesto construidas por Holystic ProÁfrica en el norte de Uganda" fetchpriority="high" />
+    <div class="contenedor portada__texto">
+      <span class="antetitulo">Etiopía · Uganda · Camerún</span>
+      <h1>Que ningún niño con discapacidad se quede fuera</h1>
+      <p>Llevamos la fisioterapia pediátrica, la formación de profesionales locales y el deporte allí donde hacen falta. Desde 2010.</p>
+      <div class="botonera">
+        <a class="boton" href="/colabora/">Hazte amigo por 60 € al año</a>
+        <a class="boton boton--linea" href="/que-hacemos/">Conoce los proyectos</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor">
+      <span class="antetitulo">Cómo trabajamos</span>
+      <h2>Tres formas de abrir oportunidades</h2>
+      <p class="entradilla">Tratamos, formamos y hacemos equipo. Y lo hacemos de la mano de profesionales locales, para que el trabajo continúe todo el año.</p>
+      <div class="pilares" style="margin-top:2.5rem">
+        <div class="pilar">
+          <h3>Salud</h3>
+          <p>Fisioterapia pediátrica gratuita en nuestra clínica de Wukro y estancias de fisioterapeutas voluntarios en hospitales de Uganda y Camerún.</p>
+        </div>
+        <div class="pilar">
+          <h3>Formación</h3>
+          <p>Formamos a fisioterapeutas, matronas, entrenadores y árbitros locales. Son ellos quienes sostienen los proyectos cuando nos vamos.</p>
+        </div>
+        <div class="pilar">
+          <h3>Deporte</h3>
+          <p>Escuelas de tenis y baloncesto y canchas en colegios: el deporte como hábito saludable y como puerta a la inclusión.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--arena">
+    <div class="contenedor">
+      <div style="display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:2rem">
+        <div><span class="antetitulo">Qué hacemos</span><h2 style="margin:0">Proyectos en marcha</h2></div>
+        <a class="boton boton--linea" href="/que-hacemos/">Ver todos los proyectos</a>
+      </div>
+      <div class="rejilla">{proyectos.map((p) => <TarjetaProyecto p={p} />)}</div>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor rejilla--2 rejilla">
+      <img class="foto-redonda" src="/img/noticias/mas-de-100-estudiantes-entrenan-al-baloncesto-en-las-tres-ca.jpg" alt="Estudiantes entrenando en una de las canchas de baloncesto de Holystic ProÁfrica en Uganda" loading="lazy" />
+      <div>
+        <span class="antetitulo">Dónde estamos</span>
+        <h2>De Wukro al norte de Uganda y a Camerún</h2>
+        <p><strong>Etiopía.</strong> Todo empezó en 2010 en Wukro, en la región de Tigray. En 2013 abrimos allí nuestra clínica de fisioterapia pediátrica.</p>
+        <p><strong>Camerún.</strong> Desde finales de 2022 trabajamos en Dschang y Douala con voluntariado y formación universitaria en fisioterapia pediátrica.</p>
+        <p><strong>Uganda.</strong> Desde 2023 impulsamos escuelas de baloncesto en Aboke, Bala y Kole, y colaboramos con el hospital St. John XXIII de Aber.</p>
+        <a href="/quienes-somos/">Nuestra historia →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--arena">
+    <div class="contenedor">
+      <div style="display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:2rem">
+        <div><span class="antetitulo">Actualidad</span><h2 style="margin:0">Últimas noticias</h2></div>
+        <a class="boton boton--linea" href="/noticias/">Todas las noticias</a>
+      </div>
+      <div class="rejilla">{noticias.map((n) => <TarjetaNoticia n={n} />)}</div>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor rejilla rejilla--2">
+      <div>
+        <span class="antetitulo">Confianza</span>
+        <h2>Cuentas claras</h2>
+        <p>Somos una asociación declarada de utilidad pública desde 2015. Publicamos nuestras memorias anuales y explicamos cómo nos organizamos y en qué invertimos cada euro.</p>
+        <a class="boton boton--linea" href="/transparencia/">Ir a Transparencia</a>
+      </div>
+      <div class="aviso">
+        <p style="margin:0"><strong>Tu donativo desgrava.</strong> Si eres particular, de una cuota de 60 € al año recuperas 48 € en la declaración de la renta. <a href="/colabora/#desgravacion">Cómo se calcula</a></p>
+      </div>
+    </div>
+  </section>
+
+  <Llamada />
+</Base>

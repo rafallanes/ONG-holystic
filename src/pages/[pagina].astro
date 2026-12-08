@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const paginas = await getCollection('paginas');
+  return paginas.map((p) => ({ params: { pagina: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const { Content } = await render(p);
+const fecha = p.data.actualizado.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base titulo={p.data.titulo}>
+  <header class="cabecera-pagina"><div class="lectura"><h1>{p.data.titulo}</h1><p style="margin:0;color:var(--barro)">Actualizado el {fecha}</p></div></header>
+  <div class="lectura prosa seccion"><Content /></div>
+</Base>

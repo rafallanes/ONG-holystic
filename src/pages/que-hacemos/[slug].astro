@@ -1,0 +1,53 @@
+---
+import Base from '../../layouts/Base.astro';
+import Llamada from '../../components/Llamada.astro';
+import TarjetaNoticia from '../../components/TarjetaNoticia.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const proyectos = await getCollection('proyectos');
+  return proyectos.map((p) => ({ params: { slug: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const { Content } = await render(p);
+const relacionadas = (await getCollection('noticias', ({ data }) => !data.borrador && data.paises.includes(p.data.pais)))
+  .sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf()).slice(0, 3);
+---
+<Base titulo={p.data.titulo} descripcion={p.data.resumen} imagen={p.data.imagen}>
+  <header class="cabecera-pagina">
+    <div class="contenedor rejilla rejilla--2">
+      <div>
+        <nav class="migas" aria-label="Migas"><a href="/que-hacemos/">Qué hacemos</a> / {p.data.pais}</nav>
+        <h1 style="font-size:clamp(2rem,4vw,3rem)">{p.data.titulo}</h1>
+        <p class="entradilla">{p.data.resumen}</p>
+      </div>
+      <img class="foto-redonda" src={p.data.imagen} alt="" />
+    </div>
+  </header>
+  <section class="seccion">
+    <div class="contenedor rejilla rejilla--2" style="align-items:start">
+      <article class="prosa"><Content /></article>
+      <aside class="persona" style="background:var(--arena);border:0">
+        <table class="datos">
+          <tbody>
+            <tr><th>País</th><td>{p.data.pais}</td></tr>
+            <tr><th>Lugar</th><td>{p.data.lugar}</td></tr>
+            <tr><th>Desde</th><td>{p.data.desde}</td></tr>
+            <tr><th>Área</th><td>{p.data.area}</td></tr>
+            <tr><th>Estado</th><td>{p.data.estado}</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:1.25rem"><a class="boton" href="/colabora/">Apoya este proyecto</a></p>
+      </aside>
+    </div>
+  </section>
+  {relacionadas.length > 0 && (
+    <section class="seccion seccion--arena">
+      <div class="contenedor">
+        <h2>Noticias de {p.data.pais}</h2>
+        <div class="rejilla" style="margin-top:1.5rem">{relacionadas.map((n) => <TarjetaNoticia n={n} />)}</div>
+      </div>
+    </section>
+  )}
+  <Llamada />
+</Base>

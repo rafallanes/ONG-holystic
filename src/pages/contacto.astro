@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import sitio from '../data/sitio.json';
+const mail = (asunto: string) => `mailto:${sitio.email}?subject=${encodeURIComponent(asunto)}`;
+const motivos = [
+  ['Quiero ser amigo o hacer un donativo', 'Hazte amigo / donativo', '/colabora/'],
+  ['Necesito mi certificado de donación', 'Certificado de donación', ''],
+  ['Quiero ser voluntario', 'Solicitud voluntariado', '/voluntariado/'],
+  ['Represento a una empresa', 'Colaboración de empresa', ''],
+  ['Soy periodista', 'Prensa', ''],
+  ['Quiero donar material', 'Donación de material', ''],
+];
+---
+<Base titulo="Contacto" descripcion="Escríbenos o llámanos. Holystic ProÁfrica, C/ Rabat 10, 28030 Madrid.">
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">Contacto</span>
+      <h1>Hablemos</h1>
+      <p class="entradilla">Somos un equipo de voluntarios: te respondemos en cuanto podemos, normalmente en pocos días.</p>
+    </div>
+  </header>
+  <section class="seccion">
+    <div class="contenedor rejilla rejilla--2" style="align-items:start">
+      <div>
+        <h2>Datos de contacto</h2>
+        <table class="datos">
+          <tbody>
+            <tr><th scope="row">Correo</th><td><a href={`mailto:${sitio.email}`}>{sitio.email}</a></td></tr>
+            <tr><th scope="row">Teléfono</th><td><a href={`tel:${sitio.telefono.replace(/\s/g, '')}`}>{sitio.telefono}</a></td></tr>
+            <tr><th scope="row">Dirección</th><td>{sitio.direccion}</td></tr>
+            <tr><th scope="row">Redes</th><td><a href={sitio.redes.instagram} rel="noopener">Instagram</a> · <a href={sitio.redes.facebook} rel="noopener">Facebook</a> · <a href={sitio.redes.x} rel="noopener">X</a> · <a href={sitio.redes.youtube} rel="noopener">YouTube</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <h2>¿Sobre qué nos escribes?</h2>
+        <p>Elige el motivo y se abrirá tu correo con el asunto ya puesto.</p>
+        <ul class="lista-docs" style="grid-template-columns:1fr">
+          {motivos.map(([t, a]) => <li><a href={mail(a)}>{t} <small>→</small></a></li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+import Llamada from '../components/Llamada.astro';
+import { getCollection, render } from 'astro:content';
+
+const todos = (await getCollection('equipo')).sort((a, b) => a.data.orden - b.data.orden);
+const junta = await Promise.all(todos.filter((p) => p.data.grupo === 'junta').map(async (p) => ({ p, C: (await render(p)).Content })));
+const colaboradores = todos.filter((p) => p.data.grupo === 'colaborador');
+const hitos = [
+  ['2010', 'Primer viaje de Pablo Llanes a Wukro, en el norte de Etiopía. Allí ve que muchos niños con discapacidad no reciben tratamiento y nace la idea de Holystic ProÁfrica.'],
+  ['2013', 'Abrimos la clínica de fisioterapia pediátrica en el hospital de Wukro, con fisioterapeutas locales.'],
+  ['2015', 'Escuelas de tenis y baloncesto en la misión Saint Mary de Wukro. El Ministerio del Interior declara la asociación de utilidad pública.'],
+  ['2018', 'Formación de matronas locales en Etiopía para prevenir complicaciones en el parto.'],
+  ['2020', 'La guerra en Tigray paraliza la actividad en Wukro durante dos años.'],
+  ['2022', 'Retomamos el trabajo en Etiopía y arrancamos el voluntariado de fisioterapia en Dschang (Camerún).'],
+  ['2023', 'Llegamos a Uganda con el proyecto de baloncesto «Marisa Arranz» y las primeras estancias en el hospital de Aber. Primer seminario del máster de fisioterapia pediátrica en la Universidad de Dschang.'],
+  ['2025', 'Apoyamos la creación de la primera asociación de fisioterapeutas pediátricos de Camerún.'],
+  ['2026', 'Inauguramos la cuarta cancha de baloncesto en Uganda y formamos a 60 estudiantes y profesionales en fisioterapia respiratoria en Camerún.'],
+];
+---
+<Base titulo="Quiénes somos" descripcion="Holystic ProÁfrica nació en 2010 en Wukro (Etiopía). Conoce nuestra historia, nuestra forma de trabajar y a las personas que hay detrás.">
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">Quiénes somos</span>
+      <h1>Una asociación que nació en Wukro</h1>
+      <p class="entradilla">Promovemos la fisioterapia pediátrica en África para que niñas y niños con discapacidad tengan las mismas oportunidades que en cualquier otro lugar. Trabajamos en salud, formación y deporte, siempre con profesionales locales.</p>
+    </div>
+  </header>
+
+  <section class="seccion">
+    <div class="contenedor rejilla rejilla--2">
+      <div>
+        <span class="antetitulo">Nuestra forma de trabajar</span>
+        <h2>Tratar, formar, incluir</h2>
+        <p>Cuando llegamos a una comunidad, primero escuchamos: recorremos casa por casa con profesionales locales para saber cuántos niños viven con una discapacidad y qué necesitan sus familias.</p>
+        <p>Después construimos lo necesario —una clínica, una cancha— y formamos a quienes van a sostener el proyecto: fisioterapeutas, matronas, entrenadores y árbitros. Los voluntarios que viajan desde España suman, pero el proyecto es de la comunidad.</p>
+        <p>El deporte completa el círculo: en la cancha, un niño con discapacidad es uno más del equipo.</p>
+      </div>
+      <img class="foto-redonda" src="/img/noticias/tratamiento-y-atencion-en-clinica-pediatrica.jpg" alt="Fisioterapeuta trabajando con un niño en la clínica de Wukro" loading="lazy" />
+    </div>
+  </section>
+
+  <section class="seccion seccion--arena" id="historia">
+    <div class="lectura">
+      <span class="antetitulo">Historia</span>
+      <h2>De un viaje a tres países</h2>
+      <table class="datos" style="margin-top:1.5rem">
+        <tbody>{hitos.map(([a, t]) => <tr><th scope="row" style="width:6rem;font-family:var(--serif);font-size:1.4rem;color:var(--rojo)">{a}</th><td>{t}</td></tr>)}</tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="seccion" id="equipo">
+    <div class="contenedor">
+      <span class="antetitulo">Equipo</span>
+      <h2>Junta Directiva</h2>
+      <p class="entradilla">Las personas que gobiernan la asociación y responden de su gestión ante la Asamblea General.</p>
+      <div class="rejilla" style="margin-top:2rem">
+        {junta.map(({ p, C }) => (
+          <article class="persona">
+            <h3>{p.data.nombre}</h3>
+            <span class="cargo">{p.data.cargo}</span>
+            <C />
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--arena">
+    <div class="contenedor">
+      <span class="antetitulo">Nos acompañan</span>
+      <h2>Colaboradores</h2>
+      <p class="entradilla">Profesionales y amigos que hacen posibles los proyectos sobre el terreno y desde España.</p>
+      <ul class="colaboradores" style="margin-top:1.5rem">
+        {colaboradores.map((p) => <li><strong>{p.data.nombre}</strong><span>{p.data.cargo}</span></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <Llamada />
+</Base>

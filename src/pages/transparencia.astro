@@ -1,0 +1,123 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import sitio from '../data/sitio.json';
+
+const junta = (await getCollection('equipo', ({ data }) => data.grupo === 'junta')).sort((a, b) => a.data.orden - b.data.orden);
+const memorias = [2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016];
+const actualizado = new Date(sitio.ultimaActualizacion).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+const fines = [
+  'Promover la fisioterapia, principalmente en la Comunidad de Madrid, sin perjuicio de su desarrollo nacional e internacional en zonas desfavorecidas donde se identifique la necesidad de esta práctica.',
+  'Formar fisioterapeutas, principalmente en la Comunidad de Madrid y, en su caso, a nivel nacional e internacional.',
+  'Proveer de órtesis y prótesis a las personas con discapacidad en las zonas identificadas.',
+  'Integrar, sin discriminación ni exclusiones, a fisioterapeutas, miembros del sector sanitario y terceros que voluntariamente presten su asistencia a poblaciones afectadas por conflictos, en situación precaria o en cualquier otra que la Asociación considere.',
+  'Movilizar a favor de estas poblaciones todos los recursos humanos y materiales a su disposición, para ayudarlas en el menor plazo posible con la eficacia y competencia requeridas.',
+  'Buscar la cooperación autonómica, nacional e internacional que permita a sus miembros cumplir su misión allí donde sean llamados a servir.',
+  'Ponerse a disposición de organismos autonómicos, nacionales e internacionales, de los gobiernos o autoridades de los países afectados y de organizaciones públicas o privadas que lo requieran.',
+  'Respetar los principios deontológicos de la profesión y mantener total independencia de todo poder y de toda fuerza política, económica o religiosa.',
+];
+const normas = [
+  'Protocolo de conflicto de intereses',
+  'Procedimiento de selección de proyectos',
+  'Procedimiento de selección de contrapartes',
+  'Procedimiento de selección de entidades colaboradoras',
+  'Modelo de relación con entidades colaboradoras',
+  'Procedimiento de seguimiento de fondos dirigidos',
+  'Procedimiento de selección de proveedores',
+  'Política de donaciones anónimas y en efectivo',
+  'Procedimiento del canal de denuncias',
+  'Procedimiento de cesión del logotipo e imagen corporativa',
+  'Plan de formación de voluntarios',
+  'Protocolo de seguridad para voluntarios',
+];
+---
+<Base titulo="Transparencia" descripcion="Datos legales, fines, órgano de gobierno, memorias anuales y normas internas de Holystic ProÁfrica.">
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">Transparencia y buen gobierno</span>
+      <h1>Cuentas claras, puertas abiertas</h1>
+      <p class="entradilla">Quien confía en nosotros tiene derecho a saber cómo nos organizamos, quién decide y en qué se invierte cada euro. Aquí lo tienes todo en un mismo sitio.</p>
+      <p style="margin:0;font-size:.9rem;color:var(--barro)">Última actualización: {actualizado}</p>
+    </div>
+  </header>
+
+  <nav class="contenedor" aria-label="Secciones de transparencia" style="padding-top:2rem">
+    <div class="filtros">
+      <a class="etiqueta" href="#identidad">Identidad</a>
+      <a class="etiqueta" href="#fines">Misión y fines</a>
+      <a class="etiqueta" href="#gobierno">Órgano de gobierno</a>
+      <a class="etiqueta" href="#memorias">Memorias</a>
+      <a class="etiqueta" href="#personas">Equipo y voluntariado</a>
+      <a class="etiqueta" href="#normas">Normas internas</a>
+    </div>
+  </nav>
+
+  <section class="seccion" id="identidad" style="padding-top:2rem">
+    <div class="lectura">
+      <h2>Identidad</h2>
+      <table class="datos">
+        <tbody>
+          <tr><th scope="row">Denominación</th><td>{sitio.razonSocial}</td></tr>
+          <tr><th scope="row">Nombre de uso</th><td>{sitio.nombre}</td></tr>
+          <tr><th scope="row">Forma jurídica</th><td>Asociación sin ánimo de lucro</td></tr>
+          <tr><th scope="row">NIF</th><td>{sitio.nif}</td></tr>
+          <tr><th scope="row">Registro</th><td>{sitio.registro}</td></tr>
+          <tr><th scope="row">Utilidad pública</th><td>{sitio.utilidadPublica}</td></tr>
+          <tr><th scope="row">Domicilio social</th><td>{sitio.direccion}</td></tr>
+          <tr><th scope="row">Ámbito de actuación</th><td>España, Etiopía, Uganda y Camerún</td></tr>
+          <tr><th scope="row">Contacto</th><td><a href={`mailto:${sitio.email}`}>{sitio.email}</a> · {sitio.telefono}</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="seccion seccion--arena" id="fines">
+    <div class="lectura">
+      <h2>Misión y fines</h2>
+      <p><strong>Misión.</strong> Promover la fisioterapia pediátrica en África para que niñas y niños con discapacidad tengan las mismas oportunidades de inclusión, mediante la atención sanitaria, la formación de profesionales locales y el deporte.</p>
+      <p>Fines recogidos en los estatutos:</p>
+      <ol>{fines.map((f) => <li>{f}</li>)}</ol>
+    </div>
+  </section>
+
+  <section class="seccion" id="gobierno">
+    <div class="lectura">
+      <h2>Órgano de gobierno</h2>
+      <p>La Asamblea General de socios es el órgano soberano. La Junta Directiva gestiona la asociación y rinde cuentas ante ella. Composición actual:</p>
+      <table class="datos">
+        <tbody>{junta.map((p) => <tr><th scope="row">{p.data.cargo}</th><td>{p.data.nombre}</td></tr>)}</tbody>
+      </table>
+      <p style="margin-top:1rem"><a href="/quienes-somos/#equipo">Conoce a la Junta Directiva</a></p>
+    </div>
+  </section>
+
+  <section class="seccion seccion--arena" id="memorias">
+    <div class="contenedor">
+      <h2>Memorias anuales</h2>
+      <p class="entradilla">Actividades, financiación y medios de cada ejercicio, tal como las presentamos al Registro Nacional de Asociaciones.</p>
+      <ul class="lista-docs" style="margin-top:1.5rem">
+        {memorias.map((a) => <li><a href={`/docs/memoria-${a}.pdf`} download>Memoria {a} <small>PDF</small></a></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion" id="personas">
+    <div class="lectura">
+      <h2>Equipo y voluntariado</h2>
+      <p>Según la memoria de 2024, la asociación no tiene personal asalariado. Su actividad la sostienen:</p>
+      <div class="pilares" style="margin-top:1.5rem">
+        <div class="pilar"><span class="cifra">26</span><p>personas voluntarias en 2024</p></div>
+        <div class="pilar"><span class="cifra">1</span><p>fisioterapeuta local con contrato de servicios</p></div>
+        <div class="pilar"><span class="cifra">0</span><p>personas asalariadas</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--arena" id="normas">
+    <div class="lectura">
+      <h2>Normas internas</h2>
+      <p>La Junta Directiva ha aprobado estas políticas y procedimientos para gestionar con rigor los fondos, los proyectos y el voluntariado. Si quieres consultar alguno, pídenoslo en <a href={`mailto:${sitio.email}?subject=Solicitud%20de%20documento%20interno`}>{sitio.email}</a>.</p>
+      <ul>{normas.map((n) => <li>{n}</li>)}</ul>
+    </div>
+  </section>
+</Base>

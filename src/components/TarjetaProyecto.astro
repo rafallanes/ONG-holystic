@@ -1,0 +1,11 @@
+---
+const { p } = Astro.props;
+---
+<a class="tarjeta" href={`/que-hacemos/${p.id}/`}>
+  <img src={p.data.imagen} alt="" loading="lazy" width="600" height="400" />
+  <div class="tarjeta__cuerpo">
+    <div class="tarjeta__meta"><span class="etiqueta etiqueta--rojo">{p.data.area}</span><span>{p.data.pais} · desde {p.data.desde}</span></div>
+    <h3>{p.data.titulo}</h3>
+    <p>{p.data.resumen}</p>
+  </div>
+</a>
