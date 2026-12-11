@@ -68,8 +68,9 @@ p { margin: 0 0 1em; }
 
 /* Cabecera */
 .cabecera { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); border-bottom: 1px solid var(--lino); }
-.cabecera__fila { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 76px; }
-.cabecera__logo img { height: 44px; width: auto; }
+.cabecera__fila { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 84px; }
+.cabecera__logo img { height: 64px; width: auto; display: block; }
+@media (max-width: 520px) { .cabecera__logo img { height: 46px; } }
 .menu { display: flex; align-items: center; gap: 1.6rem; list-style: none; margin: 0; padding: 0; }
 .menu a { color: var(--tierra); text-decoration: none; font-weight: 700; font-size: .95rem; }
 .menu a:hover, .menu a[aria-current="page"] { color: var(--rojo); }
