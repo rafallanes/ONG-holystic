@@ -213,3 +213,15 @@ a.tarjeta:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(43,3
 .canal__form button[disabled] { opacity: .55; cursor: not-allowed; }
 .canal__ok { background: var(--blanco); border-left: 4px solid var(--rojo); border-radius: 0 10px 10px 0; padding: 1rem 1.25rem; }
 .trampa { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+/* Borrador */
+.franja-borrador { background: var(--tierra); color: #fff; text-align: center; font-size: .85rem; font-weight: 700; padding: .45rem 1rem; letter-spacing: .02em; }
+.pendiente { display: inline-block; background: #FBE4E5; color: var(--rojo); border-radius: 999px; padding: .05em .65em; font-size: .82em; font-weight: 800; white-space: nowrap; }
+.tabla-scroll { overflow-x: auto; margin-top: 1.25rem; }
+.tabla-plan { width: 100%; border-collapse: collapse; font-size: .95rem; min-width: 640px; }
+.tabla-plan th { text-align: left; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--rojo); padding: .6rem .8rem; border-bottom: 2px solid var(--rojo); }
+.tabla-plan td { padding: .75rem .8rem; border-bottom: 1px solid var(--lino); vertical-align: top; }
+.tabla-plan td small { display: block; color: var(--barro); }
+.tabla-plan tr.total td { font-weight: 800; border-top: 2px solid var(--tierra); }
+.nota-fuente { font-size: .9rem; color: var(--barro); margin-top: .75rem; }
+.etq-borrador { font-size: .7rem; font-weight: 900; letter-spacing: .08em; color: var(--rojo); border: 1.5px solid var(--rojo); border-radius: 4px; padding: .05em .4em; margin-left: .4em; }

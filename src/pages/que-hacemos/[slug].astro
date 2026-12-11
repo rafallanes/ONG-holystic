@@ -3,6 +3,8 @@ import Base from '../../layouts/Base.astro';
 import Llamada from '../../components/Llamada.astro';
 import TarjetaNoticia from '../../components/TarjetaNoticia.astro';
 import { getCollection, render } from 'astro:content';
+import L from '../../data/lealtad.json';
+import sitio from '../../data/sitio.json';
 
 export async function getStaticPaths() {
   const proyectos = await getCollection('proyectos');
@@ -10,6 +12,9 @@ export async function getStaticPaths() {
 }
 const { p } = Astro.props;
 const { Content } = await render(p);
+const ficha = (L.fichas as Record<string, any>)[p.id] ?? {};
+const m26 = L.plan2026.filas.filter((f) => f.slug === p.id);
+const m27 = L.plan2027.filas.filter((f) => f.slug === p.id);
 const relacionadas = (await getCollection('noticias', ({ data }) => !data.borrador && data.paises.includes(p.data.pais)))
   .sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf()).slice(0, 3);
 ---
@@ -35,14 +40,33 @@ const relacionadas = (await getCollection('noticias', ({ data }) => !data.borrad
             <tr><th>Desde</th><td>{p.data.desde}</td></tr>
             <tr><th>Área</th><td>{p.data.area}</td></tr>
             <tr><th>Estado</th><td>{p.data.estado}</td></tr>
+            <tr><th>Contraparte</th><td>{ficha.contraparte ?? <span class="pendiente">Pendiente</span>}</td></tr>
+            <tr><th>Beneficiarios</th><td>{ficha.beneficiarios ?? <span class="pendiente">Pendiente</span>}</td></tr>
           </tbody>
         </table>
         <p style="margin-top:1.25rem"><a class="boton" href="/colabora/">Apoya este proyecto</a></p>
       </aside>
     </div>
   </section>
+  <section class="seccion seccion--arena">
+    <div class="contenedor">
+      <h2>Metas e indicadores {sitio.borrador && <span class="etq-borrador">BORRADOR</span>}</h2>
+      {m26.length + m27.length === 0 ? (
+        <p class="entradilla">Este proyecto no tiene metas propias en los planes 2026 y 2027: su actividad se informa en la memoria anual.</p>
+      ) : (
+        <div class="tabla-scroll"><table class="tabla-plan">
+          <thead><tr><th>Año</th><th>Objetivo</th><th>Indicador</th><th>Meta</th><th>Resultado o presupuesto</th></tr></thead>
+          <tbody>
+            {m26.map((f) => <tr><td>2026</td><td>{f.proyecto}</td><td>{f.indicador}</td><td>{f.meta ?? <span class="pendiente">Pendiente</span>}</td><td>{f.resultado ?? <span class="pendiente">Pendiente</span>}</td></tr>)}
+            {m27.map((f) => <tr><td>2027</td><td>{f.proyecto}</td><td>{f.indicador}</td><td>{f.meta ?? <span class="pendiente">Pendiente</span>}</td><td>{f.presupuesto ?? <span class="pendiente">Pendiente</span>}</td></tr>)}
+          </tbody>
+        </table></div>
+      )}
+      <p class="nota-fuente">Seguimos cada proyecto con informes mensuales de la contraparte y un informe final con resultados frente a metas. <a href="/transparencia/#planificacion">Ver la planificación completa</a>.</p>
+    </div>
+  </section>
   {relacionadas.length > 0 && (
-    <section class="seccion seccion--arena">
+    <section class="seccion">
       <div class="contenedor">
         <h2>Noticias de {p.data.pais}</h2>
         <div class="rejilla" style="margin-top:1.5rem">{relacionadas.map((n) => <TarjetaNoticia n={n} />)}</div>

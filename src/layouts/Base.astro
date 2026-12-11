@@ -23,7 +23,7 @@ const menu = [
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{tituloCompleto}</title>
   <meta name="description" content={descripcion} />
-  {noindex && <meta name="robots" content="noindex" />}
+  {(noindex || sitio.borrador) && <meta name="robots" content="noindex, nofollow" />}
   <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="sitemap" href="/sitemap-index.xml" />
@@ -37,6 +37,7 @@ const menu = [
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
+  {sitio.borrador && <div class="franja-borrador">Versión en preparación · los documentos marcados como borrador pueden cambiar</div>}
   <header class="cabecera">
     <div class="contenedor cabecera__fila">
       <a class="cabecera__logo" href="/" aria-label={`${sitio.nombre}, inicio`}>

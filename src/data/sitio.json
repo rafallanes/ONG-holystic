@@ -28,5 +28,7 @@
     "gestorExterno": "Juan Pablo Viniegra",
     "procedimiento": "",
     "_nota": "Poner activo: true cuando la Junta haya aprobado el acuerdo, existan los buzones y estén configuradas las variables de Vercel. procedimiento: ruta al PDF en /docs/."
-  }
+  },
+  "borrador": true,
+  "_borrador": "Mientras sea true: ninguna página se indexa y aparece la franja «Versión en preparación». Poner false al publicar en holysticproafrica.org."
 }

@@ -1,0 +1,386 @@
+{
+  "_nota": "Datos de planificación y transparencia. null o \"\" = pendiente: la web muestra «Pendiente». No inventar cifras: solo datos con fuente (actas, cuentas, informes).",
+  "estado": "Borrador para la Junta Directiva del 17/12/2026. Las cifras marcadas como pendientes se completan con las cuentas y los informes de cada proyecto.",
+  "plan2026": {
+    "titulo": "Plan anual 2026: metas y resultados",
+    "nota": "Las metas de 2026 se decidieron en Junta antes de ejecutarse; cada fila cita el acta de origen. El plan consolidado se aprueba el 17/12/2026 y la liquidación definitiva, en marzo de 2027.",
+    "filas": [
+      {
+        "proyecto": "Cancha «Yago Llanes» (Saint Mary's, Uganda)",
+        "slug": "baloncesto-uganda",
+        "indicador": "Cancha terminada y en uso",
+        "meta": "1 cancha",
+        "resultado": "Inaugurada en agosto de 2026",
+        "fuente": "Acta 04/11/2025"
+      },
+      {
+        "proyecto": "4ª cancha con patrocinio de Caja Soria (Uganda)",
+        "slug": "baloncesto-uganda",
+        "indicador": "Convenio firmado y ubicación aprobada",
+        "meta": "Convenio firmado",
+        "resultado": null,
+        "fuente": "Acta 19/05/2026"
+      },
+      {
+        "proyecto": "Curso de fisioterapia respiratoria (Dschang y Douala)",
+        "slug": "fisioterapia-camerun",
+        "indicador": "Alumnos formados",
+        "meta": "185",
+        "resultado": null,
+        "fuente": "Reunión 27/04/2026 y acta 19/05/2026"
+      },
+      {
+        "proyecto": "Curso de fisioterapia respiratoria (Dschang y Douala)",
+        "slug": "fisioterapia-camerun",
+        "indicador": "Horas impartidas",
+        "meta": "44 h",
+        "resultado": null,
+        "fuente": "Ídem"
+      },
+      {
+        "proyecto": "Matronas por África (Etiopía)",
+        "slug": "matronas-etiopia",
+        "indicador": "Profesionales formados y centros",
+        "meta": null,
+        "resultado": null,
+        "fuente": "Pendiente de verificar"
+      },
+      {
+        "proyecto": "Campaña Uganda",
+        "slug": "baloncesto-uganda",
+        "indicador": "Euros recaudados",
+        "meta": "10.297 €",
+        "resultado": null,
+        "fuente": "Pendiente de verificar"
+      },
+      {
+        "proyecto": "Programas en Etiopía (becas Goytom y Regat, deporte en Wukro)",
+        "slug": "deporte-wukro",
+        "indicador": "Euros transferidos y justificados",
+        "meta": null,
+        "resultado": null,
+        "fuente": "Acta 04/02/2026"
+      },
+      {
+        "proyecto": "Acreditación de Fundación Lealtad",
+        "slug": null,
+        "indicador": "Plan de acción aprobado",
+        "meta": "Aprobado",
+        "resultado": "Se aprueba el 17/12/2026",
+        "fuente": "Acta 19/05/2026"
+      }
+    ]
+  },
+  "plan2027": {
+    "titulo": "Plan anual 2027",
+    "nota": "Propuesta que la Junta Directiva aprueba el 17/12/2026, antes de empezar el ejercicio.",
+    "filas": [
+      {
+        "proyecto": "Cancha del seminario de Saint Joseph (Uganda)",
+        "slug": "baloncesto-uganda",
+        "indicador": "Cancha terminada y en uso",
+        "meta": "1 cancha; 100 usuarios al mes o más",
+        "presupuesto": "10.000 €",
+        "plazo": "31/10/2027"
+      },
+      {
+        "proyecto": "4ª cancha con patrocinio de Caja Soria (Uganda)",
+        "slug": "baloncesto-uganda",
+        "indicador": "% de ejecución",
+        "meta": "100 %",
+        "presupuesto": null,
+        "plazo": "31/12/2027"
+      },
+      {
+        "proyecto": "2ª edición del curso de Camerún",
+        "slug": "fisioterapia-camerun",
+        "indicador": "Alumnos que completan · satisfacción",
+        "meta": "100 o más · 4 sobre 5 o más",
+        "presupuesto": null,
+        "plazo": "30/06/2027"
+      },
+      {
+        "proyecto": "Matronas por África (Etiopía)",
+        "slug": "matronas-etiopia",
+        "indicador": "Profesionales formados · centros",
+        "meta": null,
+        "presupuesto": null,
+        "plazo": "31/12/2027"
+      },
+      {
+        "proyecto": "Becas Goytom y Regat (Etiopía)",
+        "slug": null,
+        "indicador": "Beneficiarios · euros justificados",
+        "meta": "100 % justificado",
+        "presupuesto": "3.300 €",
+        "plazo": "31/12/2027"
+      },
+      {
+        "proyecto": "Deporte en Wukro (Etiopía)",
+        "slug": "deporte-wukro",
+        "indicador": "Niñas y niños participantes",
+        "meta": null,
+        "presupuesto": "4.980 €",
+        "plazo": "31/12/2027"
+      },
+      {
+        "proyecto": "Diversificar la financiación",
+        "slug": null,
+        "indicador": "% de ingresos del principal financiador",
+        "meta": "Menos del 50 %",
+        "presupuesto": null,
+        "plazo": "31/12/2027"
+      },
+      {
+        "proyecto": "Base social",
+        "slug": null,
+        "indicador": "Socios con cuota",
+        "meta": "+20 %",
+        "presupuesto": null,
+        "plazo": "31/12/2027"
+      },
+      {
+        "proyecto": "Buen gobierno",
+        "slug": null,
+        "indicador": "Juntas celebradas · asistencia",
+        "meta": "4 o más · todos al menos a una",
+        "presupuesto": "0 €",
+        "plazo": "31/12/2027"
+      },
+      {
+        "proyecto": "Auditoría de las cuentas 2026",
+        "slug": null,
+        "indicador": "Informe de auditoría",
+        "meta": "Sin salvedades",
+        "presupuesto": "2.000 €",
+        "plazo": "31/05/2027"
+      }
+    ]
+  },
+  "presupuesto2027": {
+    "titulo": "Presupuesto 2027",
+    "nota": "Propuesta de la Junta Directiva (17/12/2026) para su aprobación en la Asamblea General del 21/01/2027.",
+    "bloques": [
+      {
+        "nombre": "Ingresos",
+        "partidas": [
+          [
+            "Cuotas de socios",
+            4886
+          ],
+          [
+            "Donaciones de particulares",
+            null
+          ],
+          [
+            "Donaciones del Presidente y de entidades vinculadas",
+            null
+          ],
+          [
+            "Donaciones de empresas",
+            null
+          ],
+          [
+            "Patrocinio de Caja Soria",
+            null
+          ],
+          [
+            "Campañas",
+            null
+          ]
+        ]
+      },
+      {
+        "nombre": "Gastos de misión",
+        "partidas": [
+          [
+            "Cancha de Saint Joseph",
+            10000
+          ],
+          [
+            "4ª cancha (Caja Soria)",
+            null
+          ],
+          [
+            "2ª edición del curso de Camerún",
+            null
+          ],
+          [
+            "Beca Goytom",
+            2400
+          ],
+          [
+            "Beca Regat",
+            900
+          ],
+          [
+            "Deporte en Wukro",
+            4980
+          ],
+          [
+            "Matronas por África",
+            null
+          ]
+        ]
+      },
+      {
+        "nombre": "Gastos de administración",
+        "partidas": [
+          [
+            "Gestoría",
+            2991
+          ],
+          [
+            "Asesoría jurídica",
+            747
+          ],
+          [
+            "Auditoría de las cuentas 2026",
+            2000
+          ],
+          [
+            "Banco, software y dominio",
+            null
+          ]
+        ]
+      },
+      {
+        "nombre": "Gastos de captación",
+        "partidas": [
+          [
+            "Campañas y comunicación",
+            null
+          ]
+        ]
+      }
+    ]
+  },
+  "cuentas": [
+    {
+      "documento": "Cuentas anuales 2024",
+      "estado": "Se aprueban en la Asamblea General del 21/01/2027",
+      "url": null
+    },
+    {
+      "documento": "Cuentas anuales 2025",
+      "estado": "Se aprueban en la Asamblea General del 21/01/2027",
+      "url": null
+    },
+    {
+      "documento": "Cuentas anuales 2026 e informe de auditoría",
+      "estado": "Previsto para mayo de 2027",
+      "url": null
+    }
+  ],
+  "financiacion": {
+    "nota": "Origen de los ingresos del último ejercicio cerrado. Se completa con las cuentas aprobadas.",
+    "ejercicio": 2026,
+    "fuentes": [
+      [
+        "Cuotas de socios",
+        null
+      ],
+      [
+        "Donaciones de particulares",
+        null
+      ],
+      [
+        "Presidente y entidades vinculadas",
+        null
+      ],
+      [
+        "Empresas",
+        null
+      ],
+      [
+        "Patrocinios",
+        null
+      ],
+      [
+        "Campañas y eventos",
+        null
+      ],
+      [
+        "Subvenciones públicas",
+        null
+      ]
+    ]
+  },
+  "vinculadas": {
+    "nota": "Según nuestra Política de partes vinculadas, que la Junta Directiva aprueba el 17/12/2026, publicamos cada año las relaciones de la asociación con personas y entidades vinculadas y su tratamiento. Quien tiene un interés no delibera ni vota.",
+    "filas": [
+      [
+        "Holystic Centro de Recuperación, S.L.",
+        "Sociedad del Presidente, D. Pablo Llanes. Comparte nombre con la asociación, aporta fondos y sufraga gastos.",
+        "Sus aportaciones se canalizan por la cuenta de la asociación y se certifican como donación. Cualquier pago a la sociedad requiere acuerdo de la Junta sin el Presidente."
+      ],
+      [
+        "Alcamar, S.L.",
+        "Sociedad del Vicepresidente, D. Luis Manuel de Sancha. Donante.",
+        "Sus donaciones se certifican como cualquier otra. El Vicepresidente se abstiene en las decisiones que la afecten."
+      ],
+      [
+        "Relaciones familiares en la Junta",
+        "El Presidente y el Secretario son hermanos; Dña. Cecilia Ontiveros es prima de ambos y pareja del vocal D. Juan Calleja; el Vicepresidente y la vocal Dña. Yolanda de Sancha son hermanos.",
+        "Declaradas cada año por escrito. Los familiares del interesado no votan los asuntos que le afecten."
+      ],
+      [
+        "Programa IA for Africa",
+        "Lo financian los derechos del libro «IA en familia», del Secretario.",
+        "El Secretario se abstiene en las decisiones sobre este programa."
+      ]
+    ]
+  },
+  "documentos": [
+    {
+      "titulo": "Plan anual 2026: metas y resultados",
+      "archivo": "/docs/borrador/plan-2026.pdf"
+    },
+    {
+      "titulo": "Plan anual 2027",
+      "archivo": "/docs/borrador/plan-2027.pdf"
+    },
+    {
+      "titulo": "Presupuesto 2027",
+      "archivo": "/docs/borrador/presupuesto-2027.pdf"
+    },
+    {
+      "titulo": "Política de gastos y uso de la tarjeta",
+      "archivo": "/docs/borrador/politica-gastos.pdf"
+    },
+    {
+      "titulo": "Procedimiento de seguimiento de la actividad",
+      "archivo": "/docs/borrador/procedimiento-seguimiento.pdf"
+    },
+    {
+      "titulo": "Procedimiento del canal de denuncias",
+      "archivo": "/docs/borrador/procedimiento-canal.pdf"
+    }
+  ],
+  "fichas": {
+    "baloncesto-uganda": {
+      "contraparte": "Colegios Abongodero Girls, Father Aloysious, Alelybanya y Saint Mary's; seminario de Saint Joseph",
+      "beneficiarios": null
+    },
+    "fisioterapia-camerun": {
+      "contraparte": "Universidad de Dschang y asociación de fisioterapeutas pediátricos de Camerún",
+      "beneficiarios": null
+    },
+    "matronas-etiopia": {
+      "contraparte": null,
+      "beneficiarios": null
+    },
+    "deporte-wukro": {
+      "contraparte": "Misión Saint Mary de Wukro",
+      "beneficiarios": null
+    },
+    "clinica-wukro": {
+      "contraparte": "Hospital de Wukro",
+      "beneficiarios": null
+    },
+    "hospital-aber": {
+      "contraparte": "St. John XXIII Hospital-Aber",
+      "beneficiarios": null
+    }
+  }
+}

@@ -2,6 +2,10 @@
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import sitio from '../data/sitio.json';
+import L from '../data/lealtad.json';
+const eur = (n: number) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ' €';
+const suma = (ps: any[]) => ps.reduce((t, [, v]) => t + (v ?? 0), 0);
+const faltan = (ps: any[]) => ps.some(([, v]) => v == null);
 
 const junta = (await getCollection('equipo', ({ data }) => data.grupo === 'junta')).sort((a, b) => a.data.orden - b.data.orden);
 const memorias = [2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016];
@@ -46,6 +50,9 @@ const normas = [
       <a class="etiqueta" href="#identidad">Identidad</a>
       <a class="etiqueta" href="#fines">Misión y fines</a>
       <a class="etiqueta" href="#gobierno">Órgano de gobierno</a>
+      <a class="etiqueta" href="#planificacion">Planificación</a>
+      <a class="etiqueta" href="#economia">Cuentas y presupuesto</a>
+      <a class="etiqueta" href="#vinculadas">Partes vinculadas</a>
       <a class="etiqueta" href="#memorias">Memorias</a>
       <a class="etiqueta" href="#personas">Equipo y voluntariado</a>
       <a class="etiqueta" href="#normas">Normas internas</a>
@@ -91,7 +98,72 @@ const normas = [
     </div>
   </section>
 
-  <section class="seccion seccion--arena" id="memorias">
+
+  <section class="seccion seccion--arena" id="planificacion">
+    <div class="contenedor">
+      <h2>Planificación {sitio.borrador && <span class="etq-borrador">BORRADOR</span>}</h2>
+      <p class="entradilla">Cada año la Junta Directiva aprueba un plan con metas medibles antes de empezar, y al cerrarlo publicamos qué se consiguió. {L.estado}</p>
+
+      <h3 style="margin-top:2rem">{L.plan2026.titulo}</h3>
+      <div class="tabla-scroll"><table class="tabla-plan">
+        <thead><tr><th>Proyecto</th><th>Indicador</th><th>Meta</th><th>Resultado</th></tr></thead>
+        <tbody>{L.plan2026.filas.map((f) => (
+          <tr><td>{f.slug ? <a href={`/que-hacemos/${f.slug}/`}>{f.proyecto}</a> : f.proyecto}<small>Origen: {f.fuente}</small></td>
+              <td>{f.indicador}</td><td>{f.meta ?? <span class="pendiente">Pendiente</span>}</td><td>{f.resultado ?? <span class="pendiente">Pendiente</span>}</td></tr>))}</tbody>
+      </table></div>
+      <p class="nota-fuente">{L.plan2026.nota}</p>
+
+      <h3 style="margin-top:2.5rem">{L.plan2027.titulo}</h3>
+      <div class="tabla-scroll"><table class="tabla-plan">
+        <thead><tr><th>Objetivo</th><th>Indicador</th><th>Meta 2027</th><th>Presupuesto</th><th>Plazo</th></tr></thead>
+        <tbody>{L.plan2027.filas.map((f) => (
+          <tr><td>{f.slug ? <a href={`/que-hacemos/${f.slug}/`}>{f.proyecto}</a> : f.proyecto}</td><td>{f.indicador}</td>
+              <td>{f.meta ?? <span class="pendiente">Pendiente</span>}</td><td>{f.presupuesto ?? <span class="pendiente">Pendiente</span>}</td><td>{f.plazo}</td></tr>))}</tbody>
+      </table></div>
+      <p class="nota-fuente">{L.plan2027.nota}</p>
+    </div>
+  </section>
+
+  <section class="seccion" id="economia">
+    <div class="contenedor">
+      <h2>Cuentas y presupuesto {sitio.borrador && <span class="etq-borrador">BORRADOR</span>}</h2>
+      <div class="rejilla rejilla--2" style="align-items:start;margin-top:1.5rem">
+        <div>
+          <h3>{L.presupuesto2027.titulo}</h3>
+          <div class="tabla-scroll"><table class="tabla-plan" style="min-width:0">
+            <tbody>{L.presupuesto2027.bloques.map((b) => (<>
+              <tr><th colspan="2">{b.nombre}</th></tr>
+              {b.partidas.map(([n, v]) => <tr><td>{n}</td><td style="text-align:right">{v == null ? <span class="pendiente">Pendiente</span> : eur(v as number)}</td></tr>)}
+              <tr class="total"><td>Total {b.nombre.toLowerCase()}</td><td style="text-align:right">{faltan(b.partidas) ? <span class="pendiente">Incompleto</span> : eur(suma(b.partidas))}</td></tr>
+            </>))}</tbody>
+          </table></div>
+          <p class="nota-fuente">{L.presupuesto2027.nota}</p>
+        </div>
+        <div>
+          <h3>Cuentas anuales y auditoría</h3>
+          <table class="datos" style="margin-top:1rem"><tbody>{L.cuentas.map((c) => (
+            <tr><th scope="row">{c.documento}</th><td>{c.url ? <a href={c.url} download>Descargar PDF</a> : c.estado}</td></tr>))}</tbody></table>
+          <h3 style="margin-top:2rem">De dónde viene nuestro dinero ({L.financiacion.ejercicio})</h3>
+          <table class="datos" style="margin-top:1rem"><tbody>{L.financiacion.fuentes.map(([n, v]) => (
+            <tr><th scope="row">{n}</th><td>{v == null ? <span class="pendiente">Pendiente</span> : `${v} %`}</td></tr>))}</tbody></table>
+          <p class="nota-fuente">{L.financiacion.nota}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--arena" id="vinculadas">
+    <div class="contenedor">
+      <h2>Partes vinculadas {sitio.borrador && <span class="etq-borrador">BORRADOR</span>}</h2>
+      <p class="entradilla">{L.vinculadas.nota}</p>
+      <div class="tabla-scroll"><table class="tabla-plan">
+        <thead><tr><th>Persona o entidad</th><th>Relación con la asociación</th><th>Cómo lo gestionamos</th></tr></thead>
+        <tbody>{L.vinculadas.filas.map(([a, b, c]) => <tr><td><strong>{a}</strong></td><td>{b}</td><td>{c}</td></tr>)}</tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <section class="seccion " id="memorias">
     <div class="contenedor">
       <h2>Memorias anuales</h2>
       <p class="entradilla">Actividades, financiación y medios de cada ejercicio, tal como las presentamos al Registro Nacional de Asociaciones.</p>
@@ -101,7 +173,7 @@ const normas = [
     </div>
   </section>
 
-  <section class="seccion" id="personas">
+  <section class="seccion seccion--arena" id="personas">
     <div class="lectura">
       <h2>Equipo y voluntariado</h2>
       <p>Según la memoria de 2024, la asociación no tiene personal asalariado. Su actividad la sostienen:</p>
@@ -113,12 +185,14 @@ const normas = [
     </div>
   </section>
 
-  <section class="seccion seccion--arena" id="normas">
+  <section class="seccion" id="normas">
     <div class="lectura">
       <h2>Normas internas</h2>
       <p>La Junta Directiva ha aprobado estas políticas y procedimientos para gestionar con rigor los fondos, los proyectos y el voluntariado. Si quieres consultar alguno, pídenoslo en <a href={`mailto:${sitio.email}?subject=Solicitud%20de%20documento%20interno`}>{sitio.email}</a>.</p>
       <ul>{normas.map((n) => <li>{n}</li>)}</ul>
-      {sitio.canal.activo && <p class="aviso" style="margin-top:1.5rem"><strong>Canal de denuncias.</strong> Si conoces una irregularidad, puedes comunicarla de forma confidencial, y si quieres anónima, en nuestro <a href="/canal-de-denuncias/">canal de denuncias</a>.</p>}
+      <h3 style="margin-top:2rem">Documentos para descargar {sitio.borrador && <span class="etq-borrador">BORRADOR</span>}</h3>
+      <ul class="lista-docs" style="margin-top:1rem">{L.documentos.map((d) => <li><a href={d.archivo} download>{d.titulo} <small>PDF</small></a></li>)}</ul>
+      <p class="aviso" style="margin-top:1.5rem"><strong>Canal de denuncias.</strong> Si conoces una irregularidad, puedes comunicarla de forma confidencial, y si quieres anónima, en nuestro <a href="/canal-de-denuncias/">canal de denuncias</a>.</p>
     </div>
   </section>
 </Base>
