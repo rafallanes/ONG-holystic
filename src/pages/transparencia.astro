@@ -52,7 +52,6 @@ const normas = [
       <a class="etiqueta" href="#gobierno">Órgano de gobierno</a>
       <a class="etiqueta" href="#planificacion">Planificación</a>
       <a class="etiqueta" href="#economia">Cuentas y presupuesto</a>
-      <a class="etiqueta" href="#vinculadas">Partes vinculadas</a>
       <a class="etiqueta" href="#memorias">Memorias</a>
       <a class="etiqueta" href="#personas">Equipo y voluntariado</a>
       <a class="etiqueta" href="#normas">Normas internas</a>
@@ -152,18 +151,8 @@ const normas = [
     </div>
   </section>
 
-  <section class="seccion seccion--arena" id="vinculadas">
-    <div class="contenedor">
-      <h2>Partes vinculadas {sitio.borrador && <span class="etq-borrador">BORRADOR</span>}</h2>
-      <p class="entradilla">{L.vinculadas.nota}</p>
-      <div class="tabla-scroll"><table class="tabla-plan">
-        <thead><tr><th>Persona o entidad</th><th>Relación con la asociación</th><th>Cómo lo gestionamos</th></tr></thead>
-        <tbody>{L.vinculadas.filas.map(([a, b, c]) => <tr><td><strong>{a}</strong></td><td>{b}</td><td>{c}</td></tr>)}</tbody>
-      </table></div>
-    </div>
-  </section>
 
-  <section class="seccion " id="memorias">
+  <section class="seccion seccion--arena" id="memorias">
     <div class="contenedor">
       <h2>Memorias anuales</h2>
       <p class="entradilla">Actividades, financiación y medios de cada ejercicio, tal como las presentamos al Registro Nacional de Asociaciones.</p>
@@ -173,7 +162,7 @@ const normas = [
     </div>
   </section>
 
-  <section class="seccion seccion--arena" id="personas">
+  <section class="seccion" id="personas">
     <div class="lectura">
       <h2>Equipo y voluntariado</h2>
       <p>Según la memoria de 2024, la asociación no tiene personal asalariado. Su actividad la sostienen:</p>
@@ -185,11 +174,12 @@ const normas = [
     </div>
   </section>
 
-  <section class="seccion" id="normas">
+  <section class="seccion seccion--arena" id="normas">
     <div class="lectura">
       <h2>Normas internas</h2>
       <p>La Junta Directiva ha aprobado estas políticas y procedimientos para gestionar con rigor los fondos, los proyectos y el voluntariado. Si quieres consultar alguno, pídenoslo en <a href={`mailto:${sitio.email}?subject=Solicitud%20de%20documento%20interno`}>{sitio.email}</a>.</p>
       <ul>{normas.map((n) => <li>{n}</li>)}</ul>
+      <p style="margin-top:1rem">Contamos con una Política de partes vinculadas: las operaciones con personas o entidades vinculadas se detallan en la memoria de las cuentas anuales.</p>
       <h3 style="margin-top:2rem">Documentos para descargar {sitio.borrador && <span class="etq-borrador">BORRADOR</span>}</h3>
       <ul class="lista-docs" style="margin-top:1rem">{L.documentos.map((d) => <li><a href={d.archivo} download>{d.titulo} <small>PDF</small></a></li>)}</ul>
       <p class="aviso" style="margin-top:1.5rem"><strong>Canal de denuncias.</strong> Si conoces una irregularidad, puedes comunicarla de forma confidencial, y si quieres anónima, en nuestro <a href="/canal-de-denuncias/">canal de denuncias</a>.</p>

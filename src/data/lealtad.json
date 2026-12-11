@@ -306,21 +306,6 @@
       ]
     ]
   },
-  "vinculadas": {
-    "nota": "Dos donantes están vinculados a miembros de la Junta. Sus aportaciones se canalizan por la cuenta de la asociación, se certifican como donación y se detallan en la memoria de las cuentas anuales. Quien tiene un interés no delibera ni vota.",
-    "filas": [
-      [
-        "Holystic Centro de Recuperación, S.L.",
-        "Sociedad del Presidente. Donante.",
-        "Cualquier pago a la sociedad requiere acuerdo previo de la Junta sin el Presidente."
-      ],
-      [
-        "Alcamar, S.L.",
-        "Sociedad del Vicepresidente. Donante.",
-        "El Vicepresidente se abstiene en las decisiones que la afecten."
-      ]
-    ]
-  },
   "documentos": [
     {
       "titulo": "Plan anual 2026: metas y resultados",
