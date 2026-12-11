@@ -32,3 +32,11 @@ No se ha incluido en la web lo que hoy no existe o no está verificado. Cuando l
 - [ ] Conectar el repo a Vercel o Netlify y apuntar el dominio.
 - [ ] Dos noticias antiguas enlazan a archivos de WordPress (un cartel y una entrada de cine): se romperán al apagar la web antigua.
 - [ ] Solo se migraron las imágenes de portada de cada noticia, no las del interior del texto.
+
+## Canal de denuncias (antes del 31/12/2026)
+La página `/canal-de-denuncias/` y la función `api/canal.js` están hechas. Para activarlas:
+1. Crear los buzones `canal@` (solo Yolanda) y `canal-externo@` (solo Juan Pablo Viniegra), y una cuenta remitente (p. ej. `canal-web@`) con contraseña de aplicación.
+2. En Vercel › Settings › Environment Variables: `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `CANAL_REMITENTE`, `CANAL_INTERNO`, `CANAL_EXTERNO`. Redesplegar.
+3. Subir el procedimiento aprobado a `public/docs/` y poner su ruta en `sitio.json › canal.procedimiento`.
+4. Poner `canal.activo: true` en `src/data/sitio.json` (solo tras el acuerdo de la Junta del 17/12). Aparece entonces en el pie y en Transparencia.
+5. Hacer una comunicación de prueba a cada destino.

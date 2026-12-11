@@ -2,8 +2,8 @@
 import '../styles/global.css';
 import sitio from '../data/sitio.json';
 
-interface Props { titulo: string; descripcion?: string; imagen?: string; }
-const { titulo, descripcion = 'Holystic ProÁfrica promueve la fisioterapia pediátrica, la formación de profesionales locales y el deporte en Etiopía, Uganda y Camerún.', imagen = '/img/noticias/holystic-proafrica-visita-los-proyectos-de-salud-y-deporte-e.jpg' } = Astro.props;
+interface Props { titulo: string; descripcion?: string; imagen?: string; noindex?: boolean; }
+const { titulo, descripcion = 'Holystic ProÁfrica promueve la fisioterapia pediátrica, la formación de profesionales locales y el deporte en Etiopía, Uganda y Camerún.', imagen = '/img/noticias/holystic-proafrica-visita-los-proyectos-de-salud-y-deporte-e.jpg', noindex = false } = Astro.props;
 const tituloCompleto = titulo === sitio.nombre ? titulo : `${titulo} · ${sitio.nombre}`;
 const ruta = Astro.url.pathname;
 const activo = (p: string) => (ruta === p || ruta.startsWith(p) && p !== '/') ? 'page' : undefined;
@@ -23,6 +23,7 @@ const menu = [
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{tituloCompleto}</title>
   <meta name="description" content={descripcion} />
+  {noindex && <meta name="robots" content="noindex" />}
   <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="sitemap" href="/sitemap-index.xml" />
@@ -69,6 +70,7 @@ const menu = [
             <li><a href="/que-hacemos/">Qué hacemos</a></li>
             <li><a href="/transparencia/">Transparencia</a></li>
             <li><a href="/noticias/">Noticias</a></li>
+            {sitio.canal.activo && <li><a href="/canal-de-denuncias/">Canal de denuncias</a></li>}
           </ul>
         </div>
         <div>
@@ -97,7 +99,7 @@ const menu = [
       </div>
       <div class="pie__legal">
         <span>© {new Date().getFullYear()} {sitio.nombre}</span>
-        <span><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a> · Sin cookies ni rastreadores</span>
+        <span><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a>{sitio.canal.activo && <> · <a href="/canal-de-denuncias/">Canal de denuncias</a></>} · Sin cookies ni rastreadores</span>
       </div>
     </div>
   </footer>

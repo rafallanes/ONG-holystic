@@ -21,5 +21,12 @@
     "x": "https://twitter.com/holysticpafrica",
     "youtube": "https://www.youtube.com/user/holysticproafrica"
   },
-  "ultimaActualizacion": "2026-12-08"
+  "ultimaActualizacion": "2026-12-08",
+  "canal": {
+    "activo": false,
+    "responsable": "Yolanda de Sancha Bech",
+    "gestorExterno": "Juan Pablo Viniegra",
+    "procedimiento": "",
+    "_nota": "Poner activo: true cuando la Junta haya aprobado el acuerdo, existan los buzones y estén configuradas las variables de Vercel. procedimiento: ruta al PDF en /docs/."
+  }
 }

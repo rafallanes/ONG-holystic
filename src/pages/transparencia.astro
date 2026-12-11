@@ -118,6 +118,7 @@ const normas = [
       <h2>Normas internas</h2>
       <p>La Junta Directiva ha aprobado estas políticas y procedimientos para gestionar con rigor los fondos, los proyectos y el voluntariado. Si quieres consultar alguno, pídenoslo en <a href={`mailto:${sitio.email}?subject=Solicitud%20de%20documento%20interno`}>{sitio.email}</a>.</p>
       <ul>{normas.map((n) => <li>{n}</li>)}</ul>
+      {sitio.canal.activo && <p class="aviso" style="margin-top:1.5rem"><strong>Canal de denuncias.</strong> Si conoces una irregularidad, puedes comunicarla de forma confidencial, y si quieres anónima, en nuestro <a href="/canal-de-denuncias/">canal de denuncias</a>.</p>}
     </div>
   </section>
 </Base>

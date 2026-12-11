@@ -1,0 +1,141 @@
+---
+import Base from '../layouts/Base.astro';
+import sitio from '../data/sitio.json';
+const c = sitio.canal;
+const tipos = [
+  'Uso indebido de fondos, fraude o corrupción',
+  'Conflicto de intereses no declarado',
+  'Acoso, abuso o explotación (incluida la protección de menores)',
+  'Incumplimiento de la ley o de nuestras normas internas',
+  'Represalias por haber comunicado algo',
+  'Otro',
+];
+---
+<Base titulo="Canal de denuncias" descripcion="Canal interno de información de Holystic ProÁfrica: comunica de forma confidencial, y si quieres anónima, cualquier irregularidad." noindex={!c.activo}>
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <span class="antetitulo">Transparencia y buen gobierno</span>
+      <h1>Canal de denuncias</h1>
+      <p class="entradilla">Si conoces una irregularidad en Holystic ProÁfrica, cuéntanoslo. Tu comunicación es confidencial, puede ser anónima y está protegida frente a cualquier represalia.</p>
+    </div>
+  </header>
+
+  {!c.activo && (
+    <div class="contenedor" style="padding-top:2rem">
+      <p class="aviso"><strong>Canal en preparación.</strong> Estará operativo antes del 31 de diciembre de 2026. Mientras tanto, puedes escribir a <a href={`mailto:${sitio.email}?subject=Confidencial`}>{sitio.email}</a> indicando «Confidencial».</p>
+    </div>
+  )}
+
+  <section class="seccion" style="padding-top:2.5rem">
+    <div class="contenedor canal">
+      <div class="canal__info">
+        <h2>Qué puedes comunicar</h2>
+        <p>Cualquier hecho que pueda suponer una infracción de la ley o de nuestras normas internas: uso indebido de fondos, fraude, conflictos de intereses, acoso, abuso o explotación, especialmente si afecta a menores, o represalias contra quien informa.</p>
+        <p>Puede hacerlo cualquier persona: voluntarios, socios, donantes, miembros de la Junta, proveedores, contrapartes y beneficiarios.</p>
+
+        <h2>Tus garantías</h2>
+        <ul>
+          <li><strong>Confidencialidad.</strong> Solo la persona que eliges abajo recibe tu comunicación. Tu identidad, si la das, no se revela a nadie sin tu consentimiento.</li>
+          <li><strong>Anonimato.</strong> No tienes que identificarte. Este formulario no guarda tu dirección IP ni copia de lo que escribes: solo lo envía a quien elijas.</li>
+          <li><strong>Sin represalias.</strong> Está prohibida cualquier represalia contra quien comunica de buena fe, conforme a la Ley 2/2023, de protección de las personas que informen sobre infracciones.</li>
+        </ul>
+
+        <h2>Qué pasará después</h2>
+        <ul>
+          <li>Acuse de recibo en un plazo máximo de <strong>7 días</strong>.</li>
+          <li>Respuesta sobre las actuaciones en un máximo de <strong>3 meses</strong> (ampliable a 3 más en casos complejos).</li>
+          <li>Si es anónima y no dejas contacto, no podremos darte acuse ni respuesta. Si quieres seguimiento sin identificarte, usa un correo que no te identifique.</li>
+        </ul>
+
+        <h2>Quién gestiona el canal</h2>
+        <table class="datos">
+          <tbody>
+            <tr><th scope="row">Responsable del Sistema</th><td>{c.responsable}, designada por la Junta Directiva.</td></tr>
+            <tr><th scope="row">Gestor externo</th><td>{c.gestorExterno}, asesor jurídico externo. Recibe en exclusiva lo que afecte a la Responsable, o lo que prefieras que gestione alguien ajeno a la asociación.</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Otras vías</h2>
+        <ul>
+          <li><strong>Por carta</strong> a {sitio.direccion}, en sobre cerrado dirigido a «Responsable del Sistema · Confidencial».</li>
+          <li><strong>En persona.</strong> Si lo pides, te reunimos con la persona que elijas en un plazo máximo de 7 días.</li>
+          <li><strong>Canales externos.</strong> También puedes acudir a la Autoridad Independiente de Protección del Informante o a las autoridades competentes.</li>
+        </ul>
+        {c.procedimiento && <p><a class="boton boton--linea" href={c.procedimiento}>Leer el procedimiento completo (PDF)</a></p>}
+      </div>
+
+      <form class="canal__form" id="form-canal" novalidate>
+        <h2>Haz tu comunicación</h2>
+        <fieldset class="canal__destino">
+          <legend>¿Quién quieres que la reciba?</legend>
+          <label class="opcion"><input type="radio" name="destino" value="interno" checked />
+            <span><strong>Responsable del Sistema</strong><small>{c.responsable}</small></span></label>
+          <label class="opcion"><input type="radio" name="destino" value="externo" />
+            <span><strong>Gestor externo</strong><small>{c.gestorExterno}, abogado. Elígelo si lo que comunicas afecta a la Responsable.</small></span></label>
+        </fieldset>
+
+        <label>Tipo de hecho
+          <select name="tipo">{tipos.map((t) => <option>{t}</option>)}</select>
+        </label>
+        <label>Qué ha pasado <span class="obligatorio">obligatorio</span>
+          <textarea name="descripcion" rows="7" maxlength="8000" required placeholder="Describe los hechos con el mayor detalle posible: qué, cuándo, dónde, quién está implicado y cómo lo sabes."></textarea>
+        </label>
+        <label>Cuándo y dónde ocurrió
+          <input name="cuando" type="text" maxlength="300" placeholder="Opcional" />
+        </label>
+        <label>Pruebas o documentos
+          <input name="pruebas" type="text" maxlength="500" placeholder="Opcional: describe qué tienes o enlaza un archivo compartido" />
+        </label>
+
+        <label class="check"><input type="checkbox" name="identificarse" id="identificarse" /> Quiero identificarme o dejar un contacto para recibir respuesta</label>
+        <div id="datos-contacto" hidden>
+          <label>Nombre <input name="nombre" type="text" maxlength="120" autocomplete="name" /></label>
+          <label>Correo o teléfono de contacto <input name="contacto" type="text" maxlength="200" /></label>
+          <label class="check"><input type="checkbox" name="reunion" /> Solicito una reunión presencial</label>
+        </div>
+
+        <label class="check"><input type="checkbox" name="privacidad" required /> He leído la información sobre protección de datos</label>
+        <details class="canal__datos"><summary>Protección de datos</summary>
+          <p>Responsable del tratamiento: {sitio.razonSocial} ({sitio.nif}), {sitio.direccion}. Finalidad: gestionar tu comunicación e investigar los hechos, en cumplimiento de la Ley 2/2023. Solo accede la persona que eliges y, si fuera necesario para la investigación, quien ella designe. Los datos se conservan solo el tiempo imprescindible y se suprimen en los plazos que fija la ley. Puedes ejercer tus derechos escribiendo a {sitio.email}.</p>
+        </details>
+
+        <input type="text" name="web" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <p class="error" id="canal-error" role="alert"></p>
+        <button class="boton" type="submit" disabled={!c.activo}>{c.activo ? 'Enviar de forma confidencial' : 'Disponible antes del 31/12/2026'}</button>
+        <div class="canal__ok" id="canal-ok" hidden role="status"></div>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    const f = document.getElementById('form-canal') as HTMLFormElement;
+    const id = document.getElementById('identificarse') as HTMLInputElement;
+    const datos = document.getElementById('datos-contacto') as HTMLElement;
+    const err = document.getElementById('canal-error') as HTMLElement;
+    const ok = document.getElementById('canal-ok') as HTMLElement;
+    id.addEventListener('change', () => { datos.hidden = !id.checked; });
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      err.textContent = '';
+      const d = Object.fromEntries(new FormData(f)) as Record<string, string>;
+      if ((d.descripcion || '').trim().length < 20) { err.textContent = 'Cuéntanos qué ha pasado (al menos unas líneas).'; return; }
+      if (!d.privacidad) { err.textContent = 'Marca que has leído la información sobre protección de datos.'; return; }
+      if (!id.checked) { delete d.nombre; delete d.contacto; delete d.reunion; }
+      const b = f.querySelector('button[type=submit]') as HTMLButtonElement;
+      b.disabled = true; b.textContent = 'Enviando…';
+      try {
+        const r = await fetch('/api/canal', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(d) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || 'No se ha podido enviar.');
+        f.querySelectorAll('label, fieldset, details, h2').forEach((el) => ((el as HTMLElement).hidden = true));
+        b.hidden = true;
+        ok.hidden = false;
+        ok.innerHTML = '<h2>Comunicación enviada</h2><p>Referencia: <strong></strong></p><p>Guárdala: si nos escribes más adelante sobre lo mismo, indícala. ' + (id.checked ? 'Recibirás el acuse de recibo en un máximo de 7 días.' : 'Como es anónima y no has dejado contacto, no podremos responderte.') + '</p>';
+        (ok.querySelector('strong') as HTMLElement).textContent = j.referencia;
+      } catch (x) {
+        err.textContent = (x as Error).message + ' También puedes enviarla por carta (ver «Otras vías»).';
+        b.disabled = false; b.textContent = 'Enviar de forma confidencial';
+      }
+    });
+  </script>
+</Base>
