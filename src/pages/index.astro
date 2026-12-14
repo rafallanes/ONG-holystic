@@ -11,8 +11,8 @@ const noticias = (await getCollection('noticias', ({ data }) => !data.borrador))
 const proyectos = (await getCollection('proyectos')).sort((a, b) => a.data.orden - b.data.orden).slice(0, 3);
 ---
 <Base titulo={sitio.nombre}>
-  <section class="portada">
-    <img src="/img/noticias/holystic-proafrica-visita-los-proyectos-de-salud-y-deporte-e.jpg" alt="Niñas y niños en una de las canchas de baloncesto construidas por Holystic ProÁfrica en el norte de Uganda" fetchpriority="high" />
+  <section class="portada portada--nina">
+    <img class="portada__foto--nina" src="/img/portada/nina-portada.jpg" alt="Retrato de una niña con pañuelo que mira a cámara" width="1920" height="1440" fetchpriority="high" />
     <div class="contenedor portada__texto">
       <span class="antetitulo">Etiopía · Uganda · Camerún</span>
       <h1>Que ningún niño con discapacidad se quede fuera</h1>
