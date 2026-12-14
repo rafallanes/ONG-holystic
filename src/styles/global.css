@@ -278,3 +278,4 @@ a.barra-superior__aviso:hover { color: var(--lino); }
 .pie ul.redes { display: flex; flex-direction: row; flex-wrap: wrap; gap: .6rem; }
 .pie ul.redes li { margin: 0; }
 .pie ul.redes a { color: #fff; text-decoration: none; }
+.barra-superior__lema { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: .95rem; letter-spacing: .01em; }

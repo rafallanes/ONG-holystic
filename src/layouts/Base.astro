@@ -42,7 +42,7 @@ const menu = [
     <div class="contenedor barra-superior__fila">
       {sitio.borrador
         ? <span class="barra-superior__aviso">Versión en preparación · los documentos marcados como borrador pueden cambiar</span>
-        : <a class="barra-superior__aviso" href={`mailto:${sitio.email}`}>{sitio.email}</a>}
+        : <span class="barra-superior__aviso barra-superior__lema">{sitio.eslogan}</span>}
       <div class="barra-superior__redes"><span>Síguenos</span><Redes variante="barra" /></div>
     </div>
   </div>
