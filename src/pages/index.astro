@@ -12,7 +12,7 @@ const proyectos = (await getCollection('proyectos')).sort((a, b) => a.data.orden
 ---
 <Base titulo={sitio.nombre}>
   <section class="portada portada--nina">
-    <img class="portada__foto--nina" src="/img/portada/nina-portada.jpg" alt="Retrato de una niña con pañuelo que mira a cámara" width="1920" height="1440" fetchpriority="high" />
+    <div class="portada__fondo" data-parallax><img src="/img/portada/nina-portada.jpg" alt="Retrato de una niña con pañuelo que mira a cámara" width="1920" height="1440" fetchpriority="high" /></div>
     <div class="contenedor portada__texto">
       <span class="antetitulo">Etiopía · Uganda · Camerún</span>
       <h1>Que ningún niño con discapacidad se quede fuera</h1>
@@ -23,6 +23,15 @@ const proyectos = (await getCollection('proyectos')).sort((a, b) => a.data.orden
       </div>
     </div>
   </section>
+  <script>
+    // Parallax: la foto se desplaza más despacio que el texto al hacer scroll
+    const fondo = document.querySelector('[data-parallax]');
+    if (fondo && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      let pendiente = false;
+      const mover = () => { const y = Math.min(window.scrollY, window.innerHeight); fondo.style.transform = `translate3d(0, ${y * 0.35}px, 0)`; pendiente = false; };
+      addEventListener('scroll', () => { if (!pendiente) { pendiente = true; requestAnimationFrame(mover); } }, { passive: true });
+    }
+  </script>
 
   <section class="seccion">
     <div class="contenedor">
