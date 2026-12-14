@@ -1,4 +1,5 @@
 ---
+import Redes from '../components/Redes.astro';
 import '../styles/global.css';
 import sitio from '../data/sitio.json';
 
@@ -37,7 +38,14 @@ const menu = [
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
-  {sitio.borrador && <div class="franja-borrador">Versión en preparación · los documentos marcados como borrador pueden cambiar</div>}
+  <div class="barra-superior">
+    <div class="contenedor barra-superior__fila">
+      {sitio.borrador
+        ? <span class="barra-superior__aviso">Versión en preparación · los documentos marcados como borrador pueden cambiar</span>
+        : <a class="barra-superior__aviso" href={`mailto:${sitio.email}`}>{sitio.email}</a>}
+      <div class="barra-superior__redes"><span>Síguenos</span><Redes variante="barra" /></div>
+    </div>
+  </div>
   <header class="cabecera">
     <div class="contenedor cabecera__fila">
       <a class="cabecera__logo" href="/" aria-label={`${sitio.nombre}, inicio`}>
@@ -89,13 +97,9 @@ const menu = [
             <li>{sitio.direccion}</li>
             <li><a href={`tel:${sitio.telefono.replace(/\s/g, '')}`}>{sitio.telefono}</a></li>
             <li><a href={`mailto:${sitio.email}`}>{sitio.email}</a></li>
-            <li>
-              <a href={sitio.redes.instagram} rel="noopener">Instagram</a> ·
-              <a href={sitio.redes.facebook} rel="noopener">Facebook</a> ·
-              <a href={sitio.redes.x} rel="noopener">X</a> ·
-              <a href={sitio.redes.youtube} rel="noopener">YouTube</a>
-            </li>
           </ul>
+          <h2 class="pie__siguenos">Síguenos</h2>
+          <Redes variante="pie" />
         </div>
       </div>
       <div class="pie__legal">

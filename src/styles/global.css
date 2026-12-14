@@ -244,6 +244,28 @@ a.tarjeta:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(43,3
 
 /* Borrador */
 .franja-borrador { background: var(--tierra); color: #fff; text-align: center; font-size: .85rem; font-weight: 700; padding: .45rem 1rem; letter-spacing: .02em; }
+/* Barra superior: aviso o correo + redes sociales */
+.barra-superior { background: var(--tierra); color: #fff; font-size: .85rem; }
+.barra-superior__fila { display: flex; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; min-height: 40px; flex-wrap: wrap; padding-block: .3rem; }
+.barra-superior__aviso { font-weight: 700; letter-spacing: .02em; color: #fff; text-decoration: none; }
+a.barra-superior__aviso:hover { color: var(--lino); }
+.barra-superior__redes { display: flex; align-items: center; gap: .75rem; margin-left: auto; }
+.barra-superior__redes > span { font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--lino); opacity: .85; }
+.redes { list-style: none; margin: 0; padding: 0; display: flex; gap: .35rem; }
+.redes a { display: grid; place-items: center; border-radius: 50%; transition: background .15s, color .15s, transform .15s; }
+.redes svg { width: 18px; height: 18px; display: block; }
+.redes--barra a { width: 32px; height: 32px; color: #fff; }
+.redes--barra a:hover, .redes--barra a:focus-visible { background: var(--rojo); transform: translateY(-1px); }
+.redes--pie { gap: .6rem; margin-top: .75rem; }
+.redes--pie a { width: 44px; height: 44px; background: var(--rojo); color: #fff; }
+.redes--pie svg { width: 20px; height: 20px; }
+.redes--pie a:hover, .redes--pie a:focus-visible { background: var(--naranja); transform: translateY(-2px); }
+.pie__siguenos { margin-top: 1.5rem; }
+@media (max-width: 640px) {
+  .barra-superior__fila { justify-content: center; text-align: center; }
+  .barra-superior__aviso { font-size: .78rem; width: 100%; }
+  .barra-superior__redes { margin: 0 auto; }
+}
 .pendiente { display: inline-block; background: #FBE4E5; color: var(--rojo); border-radius: 999px; padding: .05em .65em; font-size: .82em; font-weight: 800; white-space: nowrap; }
 .tabla-scroll { overflow-x: auto; margin-top: 1.25rem; }
 .tabla-plan { width: 100%; border-collapse: collapse; font-size: .95rem; min-width: 640px; }
@@ -253,3 +275,6 @@ a.tarjeta:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(43,3
 .tabla-plan tr.total td { font-weight: 800; border-top: 2px solid var(--tierra); }
 .nota-fuente { font-size: .9rem; color: var(--barro); margin-top: .75rem; }
 .etq-borrador { font-size: .7rem; font-weight: 900; letter-spacing: .08em; color: var(--rojo); border: 1.5px solid var(--rojo); border-radius: 4px; padding: .05em .4em; margin-left: .4em; }
+.pie ul.redes { display: flex; flex-direction: row; flex-wrap: wrap; gap: .6rem; }
+.pie ul.redes li { margin: 0; }
+.pie ul.redes a { color: #fff; text-decoration: none; }
