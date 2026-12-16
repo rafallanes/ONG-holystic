@@ -1,5 +1,17 @@
 # Cómo editar la web
 
+## 0. Lo fácil: el gestor de contenidos
+
+Entra en **https://ong-holystic.vercel.app/admin/** y pulsa **Iniciar sesión con GitHub** (la primera vez, GitHub pide autorizar «Holystic CMS»).
+
+- **Noticias → Nueva noticia.** Rellena el formulario y sube la foto desde el propio campo. Las noticias nuevas nacen como **borrador**: no se ven en la web hasta que desmarcas la casilla y guardas.
+- **Proyectos, Equipo y Páginas legales**: abre la ficha, cambia lo que necesites y guarda.
+- Cada **Guardar** publica: la web se actualiza sola en uno o dos minutos.
+- Los datos de transparencia (`sitio.json`, `lealtad.json`) no se tocan desde aquí: los cambia Rafa.
+
+Las reglas de abajo (slug, países, fotos de menores) son las mismas en el gestor. Lo que sigue explica cómo hacerlo directamente en github.com, por si el gestor falla.
+
+
 Todo se edita desde **github.com** en el navegador. Cuando guardas un cambio (botón **Commit changes**), la web se actualiza sola en uno o dos minutos.
 
 > Flujo recomendado: Juan prepara el texto (en un documento o por correo) → Rafa lo sube siguiendo esta guía.

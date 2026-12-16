@@ -1,0 +1,105 @@
+# Gestor de contenidos (Sveltia CMS). Cada «Guardar» crea un commit en main y Vercel publica en 1-2 minutos.
+# Las reglas son las de COMO-EDITAR.md. No se editan desde aquí sitio.json ni lealtad.json (datos de transparencia).
+backend:
+  name: github
+  repo: rafallanes/ONG-holystic
+  branch: main
+  base_url: https://ong-holystic.vercel.app
+  auth_endpoint: api/auth
+  commit_messages:
+    create: "Web: crea {{collection}} «{{slug}}»"
+    update: "Web: actualiza {{collection}} «{{slug}}»"
+    delete: "Web: borra {{collection}} «{{slug}}»"
+    uploadMedia: "Web: sube {{path}}"
+    deleteMedia: "Web: borra {{path}}"
+
+site_url: https://ong-holystic.vercel.app
+media_folder: public/img/noticias
+public_folder: /img/noticias
+
+collections:
+  - name: noticias
+    label: Noticias
+    label_singular: Noticia
+    folder: src/content/noticias
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: titulo
+    summary: "{{fecha}} · {{titulo}}"
+    sortable_fields: [fecha, titulo]
+    slug: "{{fields.fecha}}-{{fields.slug}}"
+    fields:
+      - { name: titulo, label: Título, widget: string }
+      - name: slug
+        label: Dirección (slug)
+        widget: string
+        hint: "Será holysticproafrica.org/noticias/<slug>/. Solo minúsculas, números y guiones. No la cambies una vez publicada."
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Solo minúsculas sin tildes, números y guiones']
+      - { name: fecha, label: Fecha, widget: datetime, time_format: false, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY" }
+      - { name: resumen, label: Resumen, widget: text, hint: "Una o dos frases. Aparece en la tarjeta y en Google." }
+      - name: imagen
+        label: Imagen de portada
+        widget: image
+        required: false
+        hint: "JPG de 1.600 px de ancho como máximo y menos de 400 KB. Fotos de menores: solo con consentimiento de la familia o tutor y sin restarles dignidad."
+      - { name: paises, label: Países, widget: select, multiple: true, required: false, options: ["Etiopía", "Uganda", "Camerún", "España"] }
+      - { name: areas, label: Áreas, widget: select, multiple: true, required: false, options: ["Salud", "Formación", "Deporte", "Eventos"] }
+      - { name: borrador, label: "Borrador (no se publica)", widget: boolean, default: true, hint: "Desmárcalo cuando la noticia esté lista para publicarse." }
+      - { name: body, label: Texto, widget: markdown }
+
+  - name: proyectos
+    label: Proyectos
+    label_singular: Proyecto
+    folder: src/content/proyectos
+    create: false
+    delete: false
+    extension: md
+    format: frontmatter
+    identifier_field: titulo
+    sortable_fields: [orden, titulo]
+    fields:
+      - { name: titulo, label: Título, widget: string }
+      - { name: pais, label: País, widget: select, options: ["Etiopía", "Uganda", "Camerún", "España"] }
+      - { name: lugar, label: Lugar, widget: string }
+      - { name: desde, label: "Desde (año)", widget: string }
+      - { name: area, label: Área, widget: select, options: ["Salud", "Formación", "Deporte"] }
+      - { name: estado, label: Estado, widget: select, options: ["Activo", "En preparación", "Pausado"], default: "Activo" }
+      - { name: resumen, label: Resumen, widget: text }
+      - { name: imagen, label: Imagen, widget: image }
+      - { name: orden, label: Orden, widget: number, value_type: int }
+      - { name: body, label: Texto, widget: markdown }
+
+  - name: equipo
+    label: Equipo
+    label_singular: Persona
+    folder: src/content/equipo
+    create: true
+    extension: md
+    format: frontmatter
+    identifier_field: nombre
+    sortable_fields: [orden, nombre]
+    slug: "{{fields.orden}}-{{slug}}"
+    media_folder: /public/img/equipo
+    public_folder: /img/equipo
+    fields:
+      - { name: nombre, label: Nombre, widget: string }
+      - { name: cargo, label: Cargo, widget: string }
+      - { name: grupo, label: Grupo, widget: select, options: [{ label: "Junta Directiva", value: "junta" }, { label: "Colaborador", value: "colaborador" }], default: "junta" }
+      - { name: orden, label: "Orden (posición)", widget: number, value_type: int, default: 99 }
+      - { name: foto, label: Foto, widget: image, required: false }
+      - { name: body, label: Texto, widget: markdown, required: false }
+
+  - name: paginas
+    label: Páginas legales
+    label_singular: Página
+    folder: src/content/paginas
+    create: false
+    delete: false
+    extension: md
+    format: frontmatter
+    identifier_field: titulo
+    fields:
+      - { name: titulo, label: Título, widget: string }
+      - { name: actualizado, label: "Actualizado el", widget: datetime, time_format: false, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY" }
+      - { name: body, label: Texto, widget: markdown }

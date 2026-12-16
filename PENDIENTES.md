@@ -28,6 +28,12 @@ No se ha incluido en la web lo que hoy no existe o no está verificado. Cuando l
 - [ ] Proceso de voluntariado (entrevista, formación previa): confirmar que es así.
 - [ ] Fecha de inicio de la formación de matronas (puesta 2018, por la primera noticia).
 
+## Gestor de contenidos (Sveltia CMS en /admin)
+1. GitHub › Settings › Developer settings › OAuth Apps › New OAuth App: nombre «Holystic CMS», Homepage `https://ong-holystic.vercel.app`, Callback `https://ong-holystic.vercel.app/api/callback`. Generar un *client secret*.
+2. Vercel › ong-holystic › Settings › Environment Variables: `GITHUB_CLIENT_ID` y `GITHUB_CLIENT_SECRET`. Redesplegar.
+3. Invitar a Juan como colaborador del repositorio (Settings › Collaborators › Write).
+4. Al pasar al dominio definitivo: cambiar `base_url` y `site_url` en `public/admin/config.yml` y la Homepage/Callback de la OAuth App.
+
 ## Técnico
 - [ ] Conectar el repo a Vercel o Netlify y apuntar el dominio.
 - [ ] Dos noticias antiguas enlazan a archivos de WordPress (un cartel y una entrada de cine): se romperán al apagar la web antigua.
