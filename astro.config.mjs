@@ -23,6 +23,6 @@ for (const f of readdirSync(dir)) {
 export default defineConfig({
   site: 'https://holysticproafrica.org',
   trailingSlash: 'ignore',
-  integrations: [sitemap({ filter: (p) => !p.includes('/intranet') && !p.includes('/admin') })],
+  integrations: [sitemap({ filter: (p) => !p.includes('/intranet') && !p.includes('/admin') && !p.includes('/navidad-2026') })],
   redirects,
 });
