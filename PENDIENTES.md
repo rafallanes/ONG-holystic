@@ -46,3 +46,8 @@ La página `/canal-de-denuncias/` y la función `api/canal.js` están hechas. Pa
 3. Subir el procedimiento aprobado a `public/docs/` y poner su ruta en `sitio.json › canal.procedimiento`.
 4. Poner `canal.activo: true` en `src/data/sitio.json` (solo tras el acuerdo de la Junta del 17/12). Aparece entonces en el pie y en Transparencia.
 5. Hacer una comunicación de prueba a cada destino.
+
+## Intranet de la Junta (/intranet/)
+Ver `INTRANET.md`. Falta: crear la app en Clerk (IT), pegar `PUBLIC_CLERK_PUBLISHABLE_KEY`,
+`CLERK_SECRET_KEY` e `INTRANET_JSON` en Vercel, redesplegar e invitar a la Junta.
+Después, cerrar Drive: carpetas compartidas solo con los correos de la Junta.

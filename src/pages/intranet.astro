@@ -1,0 +1,139 @@
+---
+// Intranet de la Junta. La página es pública pero vacía: los enlaces solo llegan
+// desde /api/intranet tras iniciar sesión (Clerk). Ver INTRANET.md.
+import Base from '../layouts/Base.astro';
+const pk = import.meta.env.PUBLIC_CLERK_PUBLISHABLE_KEY ?? '';
+const vista = [
+  ['Protocolos y políticas', 'Las normas que nos aplicamos: conflicto de intereses, selección de proyectos y contrapartes, canal de denuncias, partes vinculadas.'],
+  ['Canchas', 'El registro de canchas, el protocolo y el expediente de cada una: convenio, pagos, fotos e inauguración.'],
+  ['Proyectos', 'Planes, presupuestos e informes de seguimiento de cada proyecto y contraparte.'],
+  ['Junta y Libro de Actas', 'Actas, acuerdos, cuaderno de firmas y guiones de cada reunión.'],
+  ['Cuentas y administración', 'Cuentas anuales, Ministerio del Interior, registros, DEHú y asesoría.'],
+  ['Fundación Lealtad', 'Diagnóstico, evidencias y estado de cada principio de transparencia.'],
+  ['Seguimiento de tareas', 'Quién hace qué y para cuándo, en el panel de seguimiento.'],
+  ['Plantillas', 'Modelos de convenio, informe de cancha y documentos de uso habitual.'],
+];
+---
+<Base titulo="Intranet de la Junta" noindex>
+  <section class="cabecera-pagina">
+    <div class="contenedor">
+      <p class="antetitulo">Solo para la Junta Directiva</p>
+      <h1>Intranet</h1>
+      <p class="entradilla">Todos nuestros protocolos, expedientes y documentos internos en un solo sitio, explicados y a un clic.</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor" id="intranet" data-pk={pk}>
+      <div class="intranet-barra">
+        <p class="intranet-estado" id="estado" role="status">{pk ? 'Cargando…' : 'La intranet está en preparación: pronto podrás entrar con tu correo y contraseña.'}</p>
+        <div id="usuario"></div>
+      </div>
+      <div id="acceso" class="intranet-acceso" hidden></div>
+      <div id="panel" class="intranet-rejilla">
+        {vista.map(([t, d]) => (
+          <article class="intranet-tarjeta intranet-tarjeta--cerrada">
+            <h2>{t}</h2>
+            <p>{d}</p>
+            <p class="intranet-candado">Disponible al iniciar sesión</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .intranet-barra { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+  .intranet-estado { margin: 0; color: var(--barro); }
+  .intranet-acceso { display: flex; justify-content: center; margin-bottom: 2.5rem; }
+  .intranet-rejilla { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+  :global(.intranet-tarjeta) { background: var(--arena); border-radius: var(--radio); padding: 1.5rem; border-top: 4px solid var(--rojo); }
+  :global(.intranet-tarjeta h2) { font-size: 1.35rem; margin: 0 0 .5rem; }
+  :global(.intranet-tarjeta > p) { margin: 0 0 1rem; color: var(--barro); font-size: .95rem; }
+  :global(.intranet-tarjeta--cerrada) { opacity: .75; }
+  :global(.intranet-candado) { font-size: .85rem !important; font-weight: 700; color: var(--rojo) !important; margin: 0 !important; }
+  :global(.intranet-enlaces) { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+  :global(.intranet-enlaces a) { display: block; background: var(--blanco); border-radius: 10px; padding: .7rem .9rem; text-decoration: none; color: var(--tierra); box-shadow: 0 1px 0 var(--lino); }
+  :global(.intranet-enlaces a:hover), :global(.intranet-enlaces a:focus-visible) { box-shadow: 0 0 0 2px var(--rojo); }
+  :global(.intranet-enlaces strong) { display: block; font-weight: 700; }
+  :global(.intranet-enlaces small) { display: block; color: var(--barro); }
+  :global(.intranet-tipo) { display: inline-block; font-size: .7rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--rojo); margin-bottom: .15rem; }
+</style>
+
+<script>
+  const raiz = document.getElementById('intranet') as HTMLElement;
+  const estado = document.getElementById('estado') as HTMLElement;
+  const acceso = document.getElementById('acceso') as HTMLElement;
+  const panel = document.getElementById('panel') as HTMLElement;
+  const usuario = document.getElementById('usuario') as HTMLElement;
+  const pk = raiz.dataset.pk;
+  const TIPOS: Record<string, string> = { carpeta: 'Carpeta', doc: 'Documento', hoja: 'Hoja de cálculo', pdf: 'PDF', web: 'Web' };
+
+  function el(tag: string, clase?: string, texto?: string) {
+    const e = document.createElement(tag);
+    if (clase) e.className = clase;
+    if (texto) e.textContent = texto;
+    return e;
+  }
+
+  function pintar(datos: any) {
+    panel.replaceChildren();
+    for (const s of datos.secciones ?? []) {
+      const art = el('article', 'intranet-tarjeta');
+      art.append(el('h2', '', s.titulo ?? ''));
+      if (s.descripcion) art.append(el('p', '', s.descripcion));
+      const ul = el('ul', 'intranet-enlaces');
+      for (const l of s.enlaces ?? []) {
+        if (typeof l.url !== 'string' || !l.url.startsWith('https://')) continue;
+        const a = el('a') as HTMLAnchorElement;
+        a.href = l.url; a.target = '_blank'; a.rel = 'noopener';
+        if (l.tipo) a.append(el('span', 'intranet-tipo', TIPOS[l.tipo] ?? l.tipo));
+        a.append(el('strong', '', l.titulo ?? l.url));
+        if (l.nota) a.append(el('small', '', l.nota));
+        const li = el('li'); li.append(a); ul.append(li);
+      }
+      if (!ul.childElementCount) ul.append(el('li', 'intranet-candado', 'Enlaces en preparación'));
+      art.append(ul);
+      panel.append(art);
+    }
+    estado.textContent = datos.actualizado ? `Actualizado el ${new Date(datos.actualizado).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' })}.` : '';
+  }
+
+  async function iniciar() {
+    if (!pk) return;
+    const [{ Clerk }, { ui }, { esES }] = await Promise.all([
+      import('@clerk/clerk-js'), import('@clerk/ui'), import('@clerk/localizations/es-ES'),
+    ]);
+    const clerk = new Clerk(pk);
+    await clerk.load({
+      ui, localization: esES,
+      appearance: { variables: { colorPrimary: '#B80D19', fontFamily: "'Nunito Sans Variable', system-ui, sans-serif", borderRadius: '10px' } },
+    });
+    let cargado = false;
+    const alCambiar = async () => {
+      if (!clerk.user || !clerk.session) {
+        cargado = false;
+        estado.textContent = 'Entra con el correo y la contraseña que te ha dado IT.';
+        acceso.hidden = false;
+        clerk.mountSignIn(acceso as HTMLDivElement, { forceRedirectUrl: '/intranet/' });
+        return;
+      }
+      if (cargado) return;
+      cargado = true;
+      acceso.hidden = true;
+      try { clerk.unmountSignIn(acceso as HTMLDivElement); } catch {}
+      clerk.mountUserButton(usuario as HTMLDivElement, { afterSignOutUrl: '/intranet/' } as any);
+      estado.textContent = 'Cargando tus enlaces…';
+      const token = await clerk.session.getToken();
+      const r = await fetch('/api/intranet', { headers: { authorization: `Bearer ${token}` } });
+      const datos = await r.json().catch(() => ({}));
+      if (!r.ok) { cargado = false; panel.replaceChildren(); estado.textContent = datos.error ?? 'No hemos podido cargar la intranet.'; return; }
+      pintar(datos);
+    };
+    clerk.addListener(() => { alCambiar(); });
+    await alCambiar();
+  }
+
+  iniciar().catch(() => { estado.textContent = 'No hemos podido cargar el acceso. Recarga la página o avisa a IT.'; });
+</script>
