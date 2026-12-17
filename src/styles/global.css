@@ -279,3 +279,11 @@ a.barra-superior__aviso:hover { color: var(--lino); }
 .pie ul.redes li { margin: 0; }
 .pie ul.redes a { color: #fff; text-decoration: none; }
 .barra-superior__lema { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: .95rem; letter-spacing: .01em; }
+
+/* Estados del plan anual */
+.pendiente { white-space: normal; }
+.estado { display: inline-block; border-radius: 999px; padding: .1em .7em; font-size: .8em; font-weight: 800; white-space: nowrap; background: #EFEAE4; color: var(--barro); }
+.estado--cumplida { background: #E3F0E9; color: #2F6B52; }
+.estado--en-curso { background: #FDEBDC; color: #8A3E0A; }
+.estado--no-cumplida { background: #FBE3E1; color: var(--rojo); }
+.estado--pendiente-de-dato { background: #FFF6D6; color: #7A5B00; }

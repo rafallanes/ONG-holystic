@@ -1,151 +1,275 @@
 {
   "_nota": "Datos de planificación y transparencia. null o \"\" = pendiente: la web muestra «Pendiente». No inventar cifras: solo datos con fuente (actas, cuentas, informes).",
-  "estado": "Borrador para la Junta Directiva del 17/12/2026. Las cifras marcadas como pendientes se completan con las cuentas y los informes de cada proyecto.",
+  "estado": "Aprobado por la Junta Directiva el 17/12/2026. Donde aún falta un dato, indicamos quién lo aporta y cuándo.",
   "plan2026": {
     "titulo": "Plan anual 2026: metas y resultados",
-    "nota": "Las metas de 2026 se decidieron en Junta antes de ejecutarse; cada fila cita el acta de origen. El plan consolidado se aprueba el 17/12/2026 y la liquidación definitiva, en marzo de 2027.",
+    "nota": "Metas que la Junta decidió en 2025-2026 antes de ejecutarlas, con el acta de origen y el resultado a 15/12/2026. Lo que no tenía meta previa se marca así y solo se informa del resultado. La Junta aprobó este plan consolidado el 17/12/2026 (Acuerdo 7); la liquidación definitiva, con desviaciones y medidas, se presenta en marzo de 2027.",
     "filas": [
       {
-        "proyecto": "Cancha «Yago Llanes» (Saint Mary's, Uganda)",
+        "proyecto": "Cancha «Yago Llanes» (St Mary, Aboke · Uganda)",
         "slug": "baloncesto-uganda",
-        "indicador": "Cancha terminada y en uso",
+        "indicador": "Cancha entregada y en uso",
         "meta": "1 cancha",
-        "resultado": "Inaugurada en agosto de 2026",
-        "fuente": "Acta 04/11/2025"
+        "resultado": "Inaugurada el 30/07/2026. Coste: 10.500 €",
+        "estado": "Cumplida",
+        "fuente": "Acta 04/02/2026",
+        "pendiente": null
       },
       {
-        "proyecto": "4ª cancha con patrocinio de Caja Soria (Uganda)",
+        "proyecto": "5ª cancha · seminario St Joseph (Uganda)",
         "slug": "baloncesto-uganda",
-        "indicador": "Convenio firmado y ubicación aprobada",
+        "indicador": "Convenio firmado y obra",
         "meta": "Convenio firmado",
-        "resultado": null,
-        "fuente": "Acta 19/05/2026"
+        "resultado": "Obra pagada (11.000 €, 23/11/2026) e iniciada; inauguración prevista en abril de 2027. El convenio se firma antes de la inauguración",
+        "estado": "En curso",
+        "fuente": "Acta 19/05/2026",
+        "pendiente": null
       },
       {
-        "proyecto": "Curso de fisioterapia respiratoria (Dschang y Douala)",
+        "proyecto": "Reforma de las canchas Marisa Arranz y Tía Encarnita",
+        "slug": "baloncesto-uganda",
+        "indicador": "Reformas realizadas",
+        "meta": "Sin meta previa",
+        "resultado": "6.500 € (01/10/2026): suelo de una cancha y tableros de la otra",
+        "estado": "Cumplida",
+        "fuente": "—",
+        "pendiente": null
+      },
+      {
+        "proyecto": "Uso de las canchas entregadas",
+        "slug": "baloncesto-uganda",
+        "indicador": "Alumnos y horas de uso",
+        "meta": "Sin meta previa",
+        "resultado": null,
+        "estado": "Pendiente de dato",
+        "fuente": "—",
+        "pendiente": "Pablo Llanes · 31/01/2027"
+      },
+      {
+        "proyecto": "Curso de fisioterapia (Dschang y Duala · Camerún)",
         "slug": "fisioterapia-camerun",
-        "indicador": "Alumnos formados",
+        "indicador": "Profesionales formados",
         "meta": "185",
-        "resultado": null,
-        "fuente": "Reunión 27/04/2026 y acta 19/05/2026"
+        "resultado": "166 (72 en Dschang y 94 en Duala); −10 % sobre la meta",
+        "estado": "Cumplida",
+        "fuente": "Acta 19/05/2026",
+        "pendiente": null
       },
       {
-        "proyecto": "Curso de fisioterapia respiratoria (Dschang y Douala)",
+        "proyecto": "Curso de fisioterapia (Dschang y Duala · Camerún)",
         "slug": "fisioterapia-camerun",
         "indicador": "Horas impartidas",
         "meta": "44 h",
         "resultado": null,
-        "fuente": "Ídem"
+        "estado": "Pendiente de dato",
+        "fuente": "Acta 19/05/2026",
+        "pendiente": "Pablo Llanes · 31/01/2027"
+      },
+      {
+        "proyecto": "Asociación de fisioterapeutas pediátricos (Camerún)",
+        "slug": "fisioterapia-camerun",
+        "indicador": "Informe de actividad del apoyo de 2025 (3.000 €)",
+        "meta": "Informe recibido",
+        "resultado": "No recibido. No se comprometen nuevos fondos sin rendición de cuentas",
+        "estado": "No cumplida",
+        "fuente": "Compromiso de 2025",
+        "pendiente": null
       },
       {
         "proyecto": "Matronas por África (Etiopía)",
         "slug": "matronas-etiopia",
-        "indicador": "Profesionales formados y centros",
-        "meta": null,
-        "resultado": null,
-        "fuente": "Pendiente de verificar"
+        "indicador": "Profesionales formados",
+        "meta": "Sin meta previa",
+        "resultado": "Sin actividad en 2026. En 2027 se sustituye por una línea de formación sanitaria",
+        "estado": "Eliminada",
+        "fuente": "—",
+        "pendiente": null
+      },
+      {
+        "proyecto": "Clínica de fisioterapia de Wukro (Etiopía)",
+        "slug": "clinica-wukro",
+        "indicador": "Fondos transferidos · pacientes atendidos",
+        "meta": "Apoyo continuado",
+        "resultado": "1.800 € transferidos. Pacientes y sesiones, pendientes de los informes mensuales",
+        "estado": "En curso",
+        "fuente": "Acta 04/02/2026",
+        "pendiente": "Pablo Llanes · 31/01/2027"
+      },
+      {
+        "proyecto": "Escuela de baloncesto de Wukro (Etiopía)",
+        "slug": "deporte-wukro",
+        "indicador": "Fondos transferidos · alumnos",
+        "meta": "Apoyo continuado",
+        "resultado": "2.130 € transferidos. Se interrumpió dos bimestres y se retomó en junio",
+        "estado": "En curso",
+        "fuente": "Acta 04/02/2026",
+        "pendiente": "Pablo Llanes · 31/01/2027"
+      },
+      {
+        "proyecto": "Escuela de tenis de Wukro (Etiopía)",
+        "slug": "deporte-wukro",
+        "indicador": "Alumnos",
+        "meta": "Apoyo continuado",
+        "resultado": "Pausada desde principios de 2026 por la situación local",
+        "estado": "Pausada",
+        "fuente": "Acta 04/02/2026",
+        "pendiente": null
+      },
+      {
+        "proyecto": "Beca de apoyo (Etiopía)",
+        "slug": null,
+        "indicador": "Fondos transferidos",
+        "meta": "Apoyo continuado",
+        "resultado": "900 € transferidos",
+        "estado": "Cumplida",
+        "fuente": "Acta 04/02/2026",
+        "pendiente": null
       },
       {
         "proyecto": "Campaña Uganda",
         "slug": "baloncesto-uganda",
-        "indicador": "Euros recaudados",
+        "indicador": "Euros recaudados para la cancha Yago Llanes",
         "meta": "10.297 €",
-        "resultado": null,
-        "fuente": "Pendiente de verificar"
+        "resultado": "Cancha pagada íntegramente (10.500 €)",
+        "estado": "Cumplida",
+        "fuente": "Acta 2026",
+        "pendiente": "Desglose por financiador: Yolanda de Sancha · 15/01/2027"
       },
       {
-        "proyecto": "Programas en Etiopía (becas Goytom y Regat, deporte en Wukro)",
-        "slug": "deporte-wukro",
-        "indicador": "Euros transferidos y justificados",
-        "meta": null,
-        "resultado": null,
-        "fuente": "Acta 04/02/2026"
+        "proyecto": "Base social",
+        "slug": null,
+        "indicador": "Socios con cuota",
+        "meta": "Sin meta previa",
+        "resultado": "56 socios (51 con cuota anual y 5 mensual). Es la base de la meta de 2027",
+        "estado": "En curso",
+        "fuente": "—",
+        "pendiente": null
       },
       {
         "proyecto": "Acreditación de Fundación Lealtad",
         "slug": null,
         "indicador": "Plan de acción aprobado",
         "meta": "Aprobado",
-        "resultado": "Se aprueba el 17/12/2026",
-        "fuente": "Acta 19/05/2026"
+        "resultado": "Aprobado el 17/12/2026 (Acuerdo 11), con retraso sobre lo previsto",
+        "estado": "Cumplida",
+        "fuente": "Acta 19/05/2026",
+        "pendiente": null
       }
     ]
   },
   "plan2027": {
     "titulo": "Plan anual 2027",
-    "nota": "Propuesta que la Junta Directiva aprueba el 17/12/2026, antes de empezar el ejercicio.",
+    "nota": "Aprobado por la Junta Directiva el 17/12/2026 (Acuerdo 8), antes de empezar el ejercicio. Si un país obliga a pausar un proyecto, la Junta puede reasignar sus fondos a otro proyecto o país, dejando constancia en acta y en la liquidación.",
     "filas": [
       {
-        "proyecto": "Cancha del seminario de Saint Joseph (Uganda)",
+        "proyecto": "5ª cancha · seminario St Joseph (Uganda)",
         "slug": "baloncesto-uganda",
-        "indicador": "Cancha terminada y en uso",
-        "meta": "1 cancha; 100 usuarios al mes o más",
-        "presupuesto": "10.000 €",
-        "plazo": "31/10/2027"
+        "indicador": "Convenio firmado · cancha entregada · usuarios",
+        "meta": "Convenio archivado; inauguración en abril; informe de uso del 2º semestre",
+        "presupuesto": "0 € (pagada en 2026)",
+        "plazo": "30/04/2027",
+        "responsable": "Luis Manuel de Sancha · Pablo Llanes",
+        "estado": "Aprobado"
       },
       {
-        "proyecto": "4ª cancha con patrocinio de Caja Soria (Uganda)",
+        "proyecto": "Uso de las 5 canchas",
         "slug": "baloncesto-uganda",
-        "indicador": "% de ejecución",
-        "meta": "100 %",
-        "presupuesto": null,
-        "plazo": "31/12/2027"
+        "indicador": "Alumnos en horario lectivo · horas de uso fuera de clase",
+        "meta": "Informe de cada colegio cada 6 meses",
+        "presupuesto": "0 €",
+        "plazo": "30/06 y 31/12/2027",
+        "responsable": "Pablo Llanes",
+        "estado": "Aprobado"
       },
       {
-        "proyecto": "2ª edición del curso de Camerún",
-        "slug": "fisioterapia-camerun",
-        "indicador": "Alumnos que completan · satisfacción",
-        "meta": "100 o más · 4 sobre 5 o más",
-        "presupuesto": null,
-        "plazo": "30/06/2027"
+        "proyecto": "Clínica de fisioterapia de Wukro (Etiopía)",
+        "slug": "clinica-wukro",
+        "indicador": "Sesiones al mes · pacientes activos · % de niñas · altas con objetivo cumplido",
+        "meta": "12 de 12 informes mensuales; pacientes activos al menos como en 2026",
+        "presupuesto": "1.800 €",
+        "plazo": "31/12/2027",
+        "responsable": "Pablo Llanes · Rafael Llanes",
+        "estado": "Aprobado"
       },
       {
-        "proyecto": "Matronas por África (Etiopía)",
-        "slug": "matronas-etiopia",
-        "indicador": "Profesionales formados · centros",
-        "meta": null,
-        "presupuesto": null,
-        "plazo": "31/12/2027"
-      },
-      {
-        "proyecto": "Becas Goytom y Regat (Etiopía)",
-        "slug": null,
-        "indicador": "Beneficiarios · euros justificados",
-        "meta": "100 % justificado",
-        "presupuesto": "3.300 €",
-        "plazo": "31/12/2027"
-      },
-      {
-        "proyecto": "Deporte en Wukro (Etiopía)",
+        "proyecto": "Escuela de baloncesto de Wukro (Etiopía)",
         "slug": "deporte-wukro",
-        "indicador": "Niñas y niños participantes",
-        "meta": null,
-        "presupuesto": "4.980 €",
-        "plazo": "31/12/2027"
+        "indicador": "Alumnos inscritos · horas al mes · retención a 6 meses · % de niñas",
+        "meta": "12 de 12 listas mensuales; retención del 70 % o más",
+        "presupuesto": "1.800 €",
+        "plazo": "31/12/2027",
+        "responsable": "Pablo Llanes",
+        "estado": "Aprobado"
+      },
+      {
+        "proyecto": "Beca de apoyo (Etiopía)",
+        "slug": null,
+        "indicador": "Fondos transferidos y justificados",
+        "meta": "100 % justificado",
+        "presupuesto": "900 €",
+        "plazo": "31/12/2027",
+        "responsable": "Yolanda de Sancha",
+        "estado": "Aprobado"
+      },
+      {
+        "proyecto": "Línea de formación sanitaria (sustituye a Matronas por África)",
+        "slug": null,
+        "indicador": "Formaciones · asistentes · horas · satisfacción (0 a 5)",
+        "meta": "Al menos 1 formación; satisfacción de 4 o más",
+        "presupuesto": "2.000 €",
+        "plazo": "31/12/2027",
+        "responsable": "Pablo Llanes",
+        "estado": "Condicionada a una propuesta aprobada por la Junta"
+      },
+      {
+        "proyecto": "Fondo de proyectos 2027",
+        "slug": null,
+        "indicador": "Fondos asignados a proyectos",
+        "meta": "Asignación por la Junta en marzo, según los resultados de 2026",
+        "presupuesto": "15.000 €",
+        "plazo": "31/03/2027",
+        "responsable": "Junta Directiva",
+        "estado": "Aprobado"
       },
       {
         "proyecto": "Diversificar la financiación",
         "slug": null,
         "indicador": "% de ingresos del principal financiador",
         "meta": "Menos del 50 %",
-        "presupuesto": null,
-        "plazo": "31/12/2027"
+        "presupuesto": "0 €",
+        "plazo": "31/12/2027",
+        "responsable": "Yolanda de Sancha",
+        "estado": "Aprobado"
       },
       {
         "proyecto": "Base social",
         "slug": null,
         "indicador": "Socios con cuota",
-        "meta": "+20 %",
-        "presupuesto": null,
-        "plazo": "31/12/2027"
+        "meta": "+20 % (de 56 a 67)",
+        "presupuesto": "0 €",
+        "plazo": "31/12/2027",
+        "responsable": "Yolanda de Sancha",
+        "estado": "Aprobado"
       },
       {
-        "proyecto": "Buen gobierno",
+        "proyecto": "Juntas Directivas",
         "slug": null,
         "indicador": "Juntas celebradas · asistencia",
-        "meta": "4 o más · todos al menos a una",
+        "meta": "4 o más; todos los miembros al menos a una",
         "presupuesto": "0 €",
-        "plazo": "31/12/2027"
+        "plazo": "31/12/2027",
+        "responsable": "Rafael Llanes",
+        "estado": "Aprobado"
+      },
+      {
+        "proyecto": "Asamblea y cuentas",
+        "slug": null,
+        "indicador": "Cuentas aprobadas y rendidas en plazo",
+        "meta": "Cuentas 2024-25 el 20/01/2027; cuentas 2026 antes del 30/06/2027",
+        "presupuesto": "0 €",
+        "plazo": "30/06/2027",
+        "responsable": "Yolanda de Sancha · Rafael Llanes",
+        "estado": "Aprobado"
       },
       {
         "proyecto": "Auditoría de las cuentas 2026",
@@ -153,40 +277,60 @@
         "indicador": "Informe de auditoría",
         "meta": "Sin salvedades",
         "presupuesto": "2.000 €",
-        "plazo": "31/05/2027"
+        "plazo": "31/05/2027",
+        "responsable": "Luis Manuel de Sancha",
+        "estado": "Aprobado"
+      },
+      {
+        "proyecto": "Fundación Lealtad",
+        "slug": null,
+        "indicador": "Solicitud de análisis del ejercicio 2026",
+        "meta": "Presentada",
+        "presupuesto": "0 €",
+        "plazo": "30/09/2027",
+        "responsable": "Rafael Llanes",
+        "estado": "Aprobado"
+      },
+      {
+        "proyecto": "Seguimiento de proyectos",
+        "slug": null,
+        "indicador": "Informes trimestrales a la Junta",
+        "meta": "4 de 4",
+        "presupuesto": "0 €",
+        "plazo": "31/12/2027",
+        "responsable": "Rafael Llanes",
+        "estado": "Aprobado"
+      },
+      {
+        "proyecto": "Web y comunicación",
+        "slug": null,
+        "indicador": "Noticias publicadas",
+        "meta": "1 al mes",
+        "presupuesto": "0 €",
+        "plazo": "31/12/2027",
+        "responsable": "Juan Calleja · Rafael Llanes",
+        "estado": "Aprobado"
       }
     ]
   },
   "presupuesto2027": {
     "titulo": "Presupuesto 2027",
-    "nota": "Propuesta de la Junta Directiva (17/12/2026) para su aprobación en la Asamblea General del 21/01/2027.",
+    "nota": "Propuesta de la Junta Directiva (17/12/2026, Acuerdo 8) que se somete a la Asamblea General del 20/01/2027. Los ingresos se presupuestan al nivel real de 2025 por prudencia. El fondo de proyectos lo asigna la Junta en marzo con la liquidación de 2026.",
     "bloques": [
       {
         "nombre": "Ingresos",
         "partidas": [
           [
             "Cuotas de socios",
-            4886
+            11450
           ],
           [
-            "Donaciones de particulares",
-            null
+            "Donaciones de particulares, empresas y entidades",
+            24250
           ],
           [
-            "Donaciones del Presidente y de entidades vinculadas",
-            null
-          ],
-          [
-            "Donaciones de empresas",
-            null
-          ],
-          [
-            "Patrocinio de Caja Soria",
-            null
-          ],
-          [
-            "Campañas",
-            null
+            "Patrocinios y campañas (no se presupuestan por prudencia)",
+            0
           ]
         ]
       },
@@ -194,32 +338,28 @@
         "nombre": "Gastos de misión",
         "partidas": [
           [
-            "Cancha de Saint Joseph",
-            10000
+            "Cancha St Joseph (pagada en 2026)",
+            0
           ],
           [
-            "4ª cancha (Caja Soria)",
-            null
+            "Clínica de fisioterapia de Wukro",
+            1800
           ],
           [
-            "2ª edición del curso de Camerún",
-            null
+            "Escuela de baloncesto de Wukro",
+            1800
           ],
           [
-            "Beca Goytom",
-            2400
-          ],
-          [
-            "Beca Regat",
+            "Beca de apoyo en Etiopía",
             900
           ],
           [
-            "Deporte en Wukro",
-            4980
+            "Línea de formación sanitaria",
+            2000
           ],
           [
-            "Matronas por África",
-            null
+            "Fondo de proyectos 2027",
+            15000
           ]
         ]
       },
@@ -228,19 +368,27 @@
         "partidas": [
           [
             "Gestoría",
-            2991
+            4170
           ],
           [
             "Asesoría jurídica",
-            747
+            814
           ],
           [
             "Auditoría de las cuentas 2026",
             2000
           ],
           [
-            "Banco, software y dominio",
-            null
+            "Banco",
+            200
+          ],
+          [
+            "Web, dominio y software",
+            545
+          ],
+          [
+            "Notificaciones y certificados",
+            100
           ]
         ]
       },
@@ -249,21 +397,36 @@
         "partidas": [
           [
             "Campañas y comunicación",
-            null
+            3000
           ]
         ]
       }
-    ]
+    ],
+    "resumen": [
+      [
+        "Total ingresos",
+        35700
+      ],
+      [
+        "Total gastos",
+        32329
+      ],
+      [
+        "Resultado previsto",
+        3371
+      ]
+    ],
+    "mision": "66,5 % del gasto se destina a la misión"
   },
   "cuentas": [
     {
       "documento": "Cuentas anuales 2024",
-      "estado": "Se aprueban en la Asamblea General del 21/01/2027",
+      "estado": "Formuladas por la Junta. Se someten a la Asamblea General del 20/01/2027 y se publican tras su aprobación",
       "url": null
     },
     {
       "documento": "Cuentas anuales 2025",
-      "estado": "Se aprueban en la Asamblea General del 21/01/2027",
+      "estado": "Ingresos: 35.680 € · Gastos: 28.312 €. Formuladas por la Junta; se someten a la Asamblea General del 20/01/2027 y se publican tras su aprobación",
       "url": null
     },
     {
@@ -273,8 +436,9 @@
     }
   ],
   "financiacion": {
-    "nota": "Origen de los ingresos del último ejercicio cerrado. Se completa con las cuentas aprobadas.",
-    "ejercicio": 2026,
+    "nota": "Origen de los ingresos del último ejercicio cerrado.",
+    "ejercicio": 2025,
+    "pendiente": "Desglose por tipo de financiador: Yolanda de Sancha · 15/01/2027",
     "fuentes": [
       [
         "Cuotas de socios",
@@ -309,53 +473,55 @@
   "documentos": [
     {
       "titulo": "Plan anual 2026: metas y resultados",
-      "archivo": "/docs/borrador/plan-2026.pdf"
+      "archivo": "/docs/planes/plan-2026.pdf"
     },
     {
       "titulo": "Plan anual 2027",
-      "archivo": "/docs/borrador/plan-2027.pdf"
+      "archivo": "/docs/planes/plan-2027.pdf"
     },
     {
-      "titulo": "Presupuesto 2027",
-      "archivo": "/docs/borrador/presupuesto-2027.pdf"
+      "titulo": "Presupuesto 2027 (propuesta a la Asamblea)",
+      "archivo": "/docs/planes/presupuesto-2027.pdf"
     },
     {
-      "titulo": "Política de gastos y uso de la tarjeta",
-      "archivo": "/docs/borrador/politica-gastos.pdf"
-    },
-    {
-      "titulo": "Procedimiento de seguimiento de la actividad",
-      "archivo": "/docs/borrador/procedimiento-seguimiento.pdf"
+      "titulo": "Procedimiento de seguimiento de la actividad y de los beneficiarios",
+      "archivo": "/docs/normas/procedimiento-seguimiento.pdf"
     },
     {
       "titulo": "Procedimiento del canal de denuncias",
-      "archivo": "/docs/borrador/procedimiento-canal.pdf"
+      "archivo": "/docs/normas/procedimiento-canal.pdf"
     }
   ],
   "fichas": {
     "baloncesto-uganda": {
       "contraparte": "Colegios Abongodero Girls, Father Aloysious, Alelybanya y Saint Mary's; seminario de Saint Joseph",
-      "beneficiarios": null
+      "beneficiarios": null,
+      "pendienteBeneficiarios": "Pablo Llanes · 31/01/2027"
     },
     "fisioterapia-camerun": {
       "contraparte": "Universidad de Dschang y asociación de fisioterapeutas pediátricos de Camerún",
-      "beneficiarios": null
+      "beneficiarios": null,
+      "pendienteBeneficiarios": "Pablo Llanes · 31/01/2027"
     },
     "matronas-etiopia": {
-      "contraparte": null,
-      "beneficiarios": null
+      "contraparte": "Sin actividad desde 2025; en 2027 se sustituye por una línea de formación sanitaria",
+      "beneficiarios": "—"
     },
     "deporte-wukro": {
       "contraparte": "Misión Saint Mary de Wukro",
-      "beneficiarios": null
+      "beneficiarios": null,
+      "pendienteBeneficiarios": "Pablo Llanes · 31/01/2027"
     },
     "clinica-wukro": {
       "contraparte": "Hospital de Wukro",
-      "beneficiarios": null
+      "beneficiarios": null,
+      "pendienteBeneficiarios": "Pablo Llanes · 31/01/2027"
     },
     "hospital-aber": {
       "contraparte": "St. John XXIII Hospital-Aber",
-      "beneficiarios": null
+      "beneficiarios": null,
+      "pendienteBeneficiarios": "Pablo Llanes · 31/01/2027"
     }
-  }
+  },
+  "vinculadas": "Las operaciones con partes vinculadas se detallan en la memoria de las cuentas anuales. Las de 2026 se publicarán con las cuentas de 2026."
 }

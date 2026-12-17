@@ -41,7 +41,7 @@ const relacionadas = (await getCollection('noticias', ({ data }) => !data.borrad
             <tr><th>Área</th><td>{p.data.area}</td></tr>
             <tr><th>Estado</th><td>{p.data.estado}</td></tr>
             <tr><th>Contraparte</th><td>{ficha.contraparte ?? <span class="pendiente">Pendiente</span>}</td></tr>
-            <tr><th>Beneficiarios</th><td>{ficha.beneficiarios ?? <span class="pendiente">Pendiente</span>}</td></tr>
+            <tr><th>Beneficiarios</th><td>{ficha.beneficiarios ?? <span class="pendiente">Pendiente{ficha.pendienteBeneficiarios ? ` · ${ficha.pendienteBeneficiarios}` : ""}</span>}</td></tr>
           </tbody>
         </table>
         <p style="margin-top:1.25rem"><a class="boton" href="/colabora/">Apoya este proyecto</a></p>
@@ -50,15 +50,15 @@ const relacionadas = (await getCollection('noticias', ({ data }) => !data.borrad
   </section>
   <section class="seccion seccion--arena">
     <div class="contenedor">
-      <h2>Metas e indicadores {sitio.borrador && <span class="etq-borrador">BORRADOR</span>}</h2>
+      <h2>Metas e indicadores</h2>
       {m26.length + m27.length === 0 ? (
         <p class="entradilla">Este proyecto no tiene metas propias en los planes 2026 y 2027: su actividad se informa en la memoria anual.</p>
       ) : (
         <div class="tabla-scroll"><table class="tabla-plan">
           <thead><tr><th>Año</th><th>Objetivo</th><th>Indicador</th><th>Meta</th><th>Resultado o presupuesto</th></tr></thead>
           <tbody>
-            {m26.map((f) => <tr><td>2026</td><td>{f.proyecto}</td><td>{f.indicador}</td><td>{f.meta ?? <span class="pendiente">Pendiente</span>}</td><td>{f.resultado ?? <span class="pendiente">Pendiente</span>}</td></tr>)}
-            {m27.map((f) => <tr><td>2027</td><td>{f.proyecto}</td><td>{f.indicador}</td><td>{f.meta ?? <span class="pendiente">Pendiente</span>}</td><td>{f.presupuesto ?? <span class="pendiente">Pendiente</span>}</td></tr>)}
+            {m26.map((f) => <tr><td>2026</td><td>{f.proyecto}</td><td>{f.indicador}</td><td>{f.meta}</td><td>{f.resultado ?? <span class="pendiente">Pendiente{f.pendiente ? ` · ${f.pendiente}` : ''}</span>}</td></tr>)}
+            {m27.map((f) => <tr><td>2027</td><td>{f.proyecto}</td><td>{f.indicador}</td><td>{f.meta}</td><td>{f.presupuesto}</td></tr>)}
           </tbody>
         </table></div>
       )}
