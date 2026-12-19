@@ -8,7 +8,7 @@ const suma = (ps: any[]) => ps.reduce((t, [, v]) => t + (v ?? 0), 0);
 const faltan = (ps: any[]) => ps.some(([, v]) => v == null);
 
 const junta = (await getCollection('equipo', ({ data }) => data.grupo === 'junta')).sort((a, b) => a.data.orden - b.data.orden);
-const memorias = [2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016];
+const memorias = [2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016];
 const actualizado = new Date(sitio.ultimaActualizacion).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
 const fines = [
   'Promover la fisioterapia, principalmente en la Comunidad de Madrid, sin perjuicio de su desarrollo nacional e internacional en zonas desfavorecidas donde se identifique la necesidad de esta práctica.',
@@ -171,9 +171,9 @@ const normas = [
   <section class="seccion" id="personas">
     <div class="lectura">
       <h2>Equipo y voluntariado</h2>
-      <p>Según la memoria de 2024, la asociación no tiene personal asalariado. Su actividad la sostienen:</p>
+      <p>Según la memoria de 2025, la asociación no tiene personal asalariado. Su actividad la sostienen:</p>
       <div class="pilares" style="margin-top:1.5rem">
-        <div class="pilar"><span class="cifra">26</span><p>personas voluntarias en 2024</p></div>
+        <div class="pilar"><span class="cifra">26</span><p>personas voluntarias en 2025</p></div>
         <div class="pilar"><span class="cifra">1</span><p>fisioterapeuta local con contrato de servicios</p></div>
         <div class="pilar"><span class="cifra">0</span><p>personas asalariadas</p></div>
       </div>
