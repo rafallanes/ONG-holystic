@@ -202,10 +202,10 @@
         "estado": "Aprobado"
       },
       {
-        "proyecto": "Beca de apoyo (Etiopía)",
+        "proyecto": "Coordinación de proyectos en Wukro (Etiopía)",
         "slug": null,
-        "indicador": "Fondos transferidos y justificados",
-        "meta": "100 % justificado",
+        "indicador": "Informes trimestrales de seguimiento recibidos",
+        "meta": "4 de 4 informes trimestrales",
         "presupuesto": "900 €",
         "plazo": "31/12/2027",
         "responsable": "Yolanda de Sancha",
@@ -350,7 +350,7 @@
             1800
           ],
           [
-            "Beca de apoyo en Etiopía",
+            "Coordinación de proyectos en Wukro",
             900
           ],
           [
