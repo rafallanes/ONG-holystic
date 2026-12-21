@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Llamada from '../../components/Llamada.astro';
 import TarjetaProyecto from '../../components/TarjetaProyecto.astro';
 import { getCollection } from 'astro:content';
-const proyectos = (await getCollection('proyectos')).sort((a, b) => a.data.orden - b.data.orden);
+const proyectos = (await getCollection('proyectos', ({ data }) => data.estado !== 'Cerrado')).sort((a, b) => a.data.orden - b.data.orden);
 const paises = [...new Set(proyectos.map((p) => p.data.pais))];
 ---
 <Base titulo="Qué hacemos" descripcion="Proyectos de fisioterapia pediátrica, formación de profesionales locales y deporte en Etiopía, Uganda y Camerún.">

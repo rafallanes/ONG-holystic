@@ -8,7 +8,7 @@ import sitio from '../data/sitio.json';
 
 const noticias = (await getCollection('noticias', ({ data }) => !data.borrador))
   .sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf()).slice(0, 3);
-const proyectos = (await getCollection('proyectos')).sort((a, b) => a.data.orden - b.data.orden).slice(0, 3);
+const proyectos = (await getCollection('proyectos', ({ data }) => data.estado !== 'Cerrado')).sort((a, b) => a.data.orden - b.data.orden).slice(0, 3);
 ---
 <Base titulo={sitio.nombre}>
   <section class="portada portada--nina">

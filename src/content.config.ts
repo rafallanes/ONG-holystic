@@ -38,7 +38,7 @@ const proyectos = defineCollection({
     lugar: z.string(),
     desde: z.string(),
     area: z.enum(['Salud', 'Formación', 'Deporte']),
-    estado: z.enum(['Activo', 'En preparación', 'Pausado']).default('Activo'),
+    estado: z.enum(['Activo', 'En preparación', 'Pausado', 'Cerrado']).default('Activo'),
     resumen: z.string(),
     imagen: z.string(),
     orden: z.number().default(99),
