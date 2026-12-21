@@ -24,11 +24,11 @@
   },
   "ultimaActualizacion": "2026-12-17",
   "canal": {
-    "activo": false,
+    "activo": true,
     "responsable": "Yolanda de Sancha Bech",
     "gestorExterno": "Juan Pablo Viniegra",
     "procedimiento": "/docs/normas/procedimiento-canal.pdf",
-    "_nota": "Poner activo: true cuando la Junta haya aprobado el acuerdo, existan los buzones y estén configuradas las variables de Vercel. procedimiento: ruta al PDF en /docs/."
+    "_nota": "Activo desde el 21/12/2026: el formulario envía a los correos de Yolanda y del gestor externo desde holystic.canal.web@gmail.com (variables en Vercel). procedimiento: ruta al PDF en /docs/."
   },
   "borrador": true,
   "_borrador": "Mientras sea true: ninguna página se indexa y aparece la franja «Versión en preparación». Poner false al publicar en holysticproafrica.org."

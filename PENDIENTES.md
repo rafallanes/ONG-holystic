@@ -3,7 +3,7 @@
 No se ha incluido en la web lo que hoy no existe o no está verificado. Cuando lo tengáis, se añade.
 
 ## Transparencia (Fundación Lealtad)
-- [ ] **Canal de denuncias** accesible (correo o formulario propio) y su procedimiento en PDF.
+- [x] **Canal de denuncias** accesible (formulario propio) y su procedimiento en PDF.
 - [ ] **Estatutos** vigentes en PDF.
 - [ ] **Cuentas anuales** 2025 y 2026 e informe de auditoría (cuando exista).
 - [ ] **Políticas y procedimientos** en PDF, una vez ratificados en la Junta del 17/12/2026.
@@ -35,17 +35,17 @@ No se ha incluido en la web lo que hoy no existe o no está verificado. Cuando l
 4. Al pasar al dominio definitivo: cambiar `base_url` y `site_url` en `public/admin/config.yml` y la Homepage/Callback de la OAuth App.
 
 ## Técnico
-- [ ] Conectar el repo a Vercel o Netlify y apuntar el dominio.
+- [x] Dominio añadido en Vercel (21/12/2026): `holysticproafrica.org` principal y `www` con redirección 308.
+- [ ] Jon cambia las DNS (sin tocar MX/SPF, el correo es de Google): `@` A → 216.198.79.1 · `www` CNAME → 49cfc7d3dbe98d9d.vercel-dns-017.com. Antes, copia completa del WordPress.
+- [ ] Tras el cambio de DNS: `borrador: false` en `sitio.json` (quita la franja y permite indexar).
+- [ ] Pasar el proyecto de Vercel de la cuenta personal (plan Hobby) a una cuenta de la asociación.
 - [ ] Dos noticias antiguas enlazan a archivos de WordPress (un cartel y una entrada de cine): se romperán al apagar la web antigua.
 - [ ] Solo se migraron las imágenes de portada de cada noticia, no las del interior del texto.
 
-## Canal de denuncias (antes del 31/12/2026)
-La página `/canal-de-denuncias/` y la función `api/canal.js` están hechas. Para activarlas:
-1. Crear los buzones `canal@` (solo Yolanda) y `canal-externo@` (solo Juan Pablo Viniegra), y una cuenta remitente (p. ej. `canal-web@`) con contraseña de aplicación.
-2. En Vercel › Settings › Environment Variables: `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `CANAL_REMITENTE`, `CANAL_INTERNO`, `CANAL_EXTERNO`. Redesplegar.
-3. Subir el procedimiento aprobado a `public/docs/` y poner su ruta en `sitio.json › canal.procedimiento`.
-4. Poner `canal.activo: true` en `src/data/sitio.json` (solo tras el acuerdo de la Junta del 17/12). Aparece entonces en el pie y en Transparencia.
-5. Hacer una comunicación de prueba a cada destino.
+## Canal de denuncias ✅ activo desde el 21/12/2026
+El formulario `/canal-de-denuncias/` envía cada comunicación solo al destinatario elegido (Yolanda o Juan Pablo Viniegra) desde la cuenta `holystic.canal.web@gmail.com`, con contraseña de aplicación guardada como *Secret* en Vercel. Pruebas enviadas a los dos destinos el 21/12/2026.
+- [ ] Pasar la cuenta remitente a Yolanda (móvil de recuperación y contraseña): Gmail guarda copia de lo enviado.
+- [ ] Ratificar en la próxima Junta el ajuste v2.1 del procedimiento (se suprimen los correos canal@ y canal-externo@, que no se crearon).
 
 ## Intranet de la Junta (/intranet/)
 Ver `INTRANET.md`. Falta: crear la app en Clerk (IT), pegar `PUBLIC_CLERK_PUBLISHABLE_KEY`,

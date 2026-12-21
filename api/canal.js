@@ -2,9 +2,9 @@
 // No guarda nada ni escribe el contenido en los registros (sin console.log de datos).
 // Variables de entorno en Vercel (Settings › Environment Variables):
 //   SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS  → cuenta que envía (p. ej. Google Workspace con contraseña de aplicación)
-//   CANAL_REMITENTE                              → dirección «De», p. ej. canal-web@holysticproafrica.org
-//   CANAL_INTERNO                                → buzón de la Responsable del Sistema (canal@…)
-//   CANAL_EXTERNO                                → buzón del gestor externo (canal-externo@…)
+//   CANAL_REMITENTE                              → dirección «De», cuenta Gmail dedicada (holystic.canal.web@…), con contraseña de aplicación
+//   CANAL_INTERNO                                → correo de la Responsable del Sistema
+//   CANAL_EXTERNO                                → correo del gestor externo
 import nodemailer from 'nodemailer';
 import { randomBytes } from 'node:crypto';
 
