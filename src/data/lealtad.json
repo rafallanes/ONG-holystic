@@ -90,10 +90,10 @@
         "slug": "clinica-wukro",
         "indicador": "Fondos transferidos · pacientes atendidos",
         "meta": "Apoyo continuado",
-        "resultado": "1.800 € transferidos. Pacientes y sesiones, pendientes de los informes mensuales",
+        "resultado": "1.800 € transferidos. 88 niños y niñas atendidos de febrero a noviembre (29 ingresos nuevos en 2026; 41 % niñas; 9 de cada 10 con patología neurológica, sobre todo parálisis cerebral)",
         "estado": "En curso",
-        "fuente": "Acta 04/02/2026",
-        "pendiente": "Pablo Llanes · 31/01/2027"
+        "fuente": "Acta 04/02/2026 · informes mensuales de la clínica (feb.-nov. 2026)",
+        "pendiente": "Informes de enero, junio y diciembre y nº de sesiones: Pablo Llanes · 31/01/2027"
       },
       {
         "proyecto": "Escuela de baloncesto de Wukro (Etiopía)",
@@ -514,8 +514,7 @@
     },
     "clinica-wukro": {
       "contraparte": "Hospital de Wukro",
-      "beneficiarios": null,
-      "pendienteBeneficiarios": "Pablo Llanes · 31/01/2027"
+      "beneficiarios": "88 niños y niñas con discapacidad atendidos en 2026 (a 30/11), según los informes mensuales de la clínica"
     },
     "hospital-aber": {
       "contraparte": "St. John XXIII Hospital-Aber",
