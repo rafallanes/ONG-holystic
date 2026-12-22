@@ -16,6 +16,8 @@ Tras el [alto al fuego decretado en noviembre de 2022 en Tigray](https://elpais.
 
 La clínica de fisioterapia pediátrica construída por Holystic ProÁfrica para ayudar a niños con discapacidad en Wukro sufrió robos durante el conflicto armado. Sin embargo, ha mantenido su estructura y hace ya un tiempo que ha retomado la actividad. “Tenemos a dos fisioterapeutas que están tratando a varios niños a diario, aunque ha disminuido el tratamiento a niños con discapacidad porque muchos viven fuera de Wukro y no pueden permitirse el desplazamiento”, explica Llanes, que tiene ya en mente trabajar en un programa para financiar estos desplazamientos.
 
+![A la izquierda, Pablo Llanes entrega un ordenador portátil al hospital de Wukro. A la derecha, uno de los fisioterapeutas de Holystic ProÁfrica atendiendo a un niño con discapacidad en la clínica de fisioterapia de la ONG .](/img/noticias/2024-01-30-pablo-llanes-fundador-de-holystic-proafrica-regre/01.jpg "A la izquierda, Pablo Llanes entrega un ordenador portátil al hospital de Wukro. A la derecha, uno de los fisioterapeutas de Holystic ProÁfrica atendiendo a un niño con discapacidad en la clínica de fisioterapia de la ONG .")
+
 “También queremos hacer una rampa de acceso para personas que van en silla de ruedas, así como comprar material que se ha ido quedando obsoleto con el paso del tiempo”. Durante su estancia en Etiopía, el fundador de Holystic ProÁfrica ha podido comprobar cómo el hospital de Wukro tiene una alta demanda de pacientes al haber estado parado mucho tiempo durante la guerra y por la escasez de sanitarios que han estado meses sin recibir su nómina. “Aunque han empezado a cobrar ahora, muchos están de baja”.
 
 La visita de Pablo Llanes ha coincidido con un *family day*, jornada en la que las familias de los niños que tratan en la clínica se reúnen con los fisioterapeutas para charlar, comer y tomar el té juntos.
@@ -28,11 +30,15 @@ Lamentablemente, [el conflicto armado se cobró la vida de uno de los trabajador
 
 Además de supervisar *in situ* los entrenamientos de tenis y baloncesto, el fundador de Holystic ProÁfrica se acercó a ver el estado de la cancha de baloncesto ‘Yago Llanes’. “Se ha mantenido, a pesar de la guerra. Nos queda alisarla”.
 
+![Un grupo de niños y jóvenes tras un entrenamiento de tenis en la misión de Saint Mary.](/img/noticias/2024-01-30-pablo-llanes-fundador-de-holystic-proafrica-regre/02.jpg "Un grupo de niños y jóvenes tras un entrenamiento de tenis en la misión de Saint Mary.")
+
 En unos días, llegará a Wukro un cargamento con material sanitario y deportivo. Un material que se une al que llevó Pablo Llanes la semana pasada: una encordadora para las raquetas de tenis, raquetas donadas por la Federación de Tenis de Madrid, 70 camisetas de entrenamiento de baloncesto, balones y redes de baloncesto, dos equipaciones de la Federación de Baloncesto de Madrid, etcétera. Llanes también ha entregado tres ordenadores portátiles (donados desde España) a diferentes entidades locales.
 
 **Nueva etapa de Ángel Olaran en la misión Saint Mary**
 
 Ángel Olaran, presidente de honor de Holystic ProÁfrica, pudo regresar a Wukro meses después del estallido de la guerra. Cuando empezó el conflicto, [se encontraba en España por motivos de salud y familiares](https://elpais.com/planeta-futuro/2020-12-20/el-misionero-de-tigray-al-que-la-guerra-etiope-pillo-fuera-de-casa-todo-es-como-un-mal-sueno.html), y no pudo volver a Etiopía hasta mucho tiempo después del inicio de la contienda.
+
+![A la izquierda de la imagen, el padre Ángel Olaran juega con un niño durante el family day.](/img/noticias/2024-01-30-pablo-llanes-fundador-de-holystic-proafrica-regre/03.jpg "A la izquierda de la imagen, el padre Ángel Olaran juega con un niño durante el family day.")
 
 “Ángel está muy bien. Ya se ha jubilado, pero sigue en la misión de Saint Mary ayudando a niños huérfanos y a personas en exclusión social a través del Wukro Social Development Program”, apunta Pablo Llanes. Olaran sigue siendo pieza clave en las actividades de Holystic ProÁfrica en Etiopía y ahora cuenta con la ayuda de Regat, una tigriña que va a supervisar los proyectos de la ONG en Wukro.
 

@@ -6,7 +6,13 @@ resumen: "Actualmente vivimos momentos muy difíciles en Wukro, pequeña ciudad 
 imagen: "/img/noticias/vivimos-momentos-dificiles-en-wukro.jpg"
 paises: ["Etiopía"]
 areas: []
----
+---<div data-galeria>
+<img src="/img/noticias/2020-12-11-vivimos-momentos-dificiles-en-wukro/01.jpg" alt="">
+<img src="/img/noticias/2020-12-11-vivimos-momentos-dificiles-en-wukro/02.jpg" alt="">
+<img src="/img/noticias/2020-12-11-vivimos-momentos-dificiles-en-wukro/03.jpg" alt="">
+</div>
+
+
 
 Actualmente vivimos momentos muy difíciles en Wukro, pequeña ciudad donde se encuentran la mayor parte de los proyectos de nuestra pequeña ONG. Desgraciadamente esta localización ha sido protagonista en las últimas semanas por ser uno de los puntos más calientes en la reciente guerra entre el ejército etíope y el FLPT (Frente de liberación popular del Tigray).
 

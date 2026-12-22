@@ -14,6 +14,8 @@ En Dschang, los alumnos que asistieron fueron estudiantes de la facultad de fisi
 
 “Yo creo que ahora son capaces de razonar y ver la importancia que tienen estas técnicas sobre patologías tan abundantes como la bronquiolitis o el EPOC [Enfermedad Pulmonar Obstructiva Crónica]. No es algo nuevo para ello, pero es cierto que la formación básica de universidad se centra más en la patología musculo-esquelética en general”, señala Fernández, voluntaria que ya había estado en Dschang impartiendo[formación en suelo pélvico](/noticias/continuan-los-seminarios-de-fisioterapia-en-camerun/).
 
+![Marta de la Plaza realiza unos ejercicios para la formación de fisioterapia respiratoria.](/img/noticias/2026-07-23-dos-voluntarias-de-holystic-proafrica-imparten-un/01.jpg "Marta de la Plaza realiza unos ejercicios para la formación de fisioterapia respiratoria.")
+
 A la pregunta de si ha notado diferencias con respecto a hace dos años, Fernández responde que, por ejemplo, en el Hospital Regional de Dschang, antes había un fisioterapeuta y ahora hay dos y con varios estudiantes a cargo. También destaca que el personal sanitario “está muy involucrado”, pero les falta material.
 
 “Nos comentaron que tenían un solo ventilador mecánico, que es imprescindible para cirugías de larga duración y para algunos pacientes*post* cirugía, pero que se les había estropeado por lo que tenían que hacerlo manualmente con un ambú. Imagínate una cirugía de una hora en la que alguien tiene que estar constantemente dando aire al paciente con el ambú para que pueda respirar…”, sostiene la voluntaria de Holystic.

@@ -16,7 +16,7 @@ A lo largo de varias jornadas, 120 alumnos asistieron al seminario en el que las
 
 Otro de los hitos de este [segundo viaje de voluntarios de Holystic ProÁfrica a Camerún](/noticias/mi-experiencia-de-cuatro-meses-en-el-voluntariado-de-fisioterapia-en-camerun-un-trabajo-real-a-pie-de-cama/) consistió en localizar a un colaborador local que pueda llevar a cabo un censo real de niños con discapacidad neurológica en la zona. “Por una cuestión cultural y social hay muchos niños con discapacidad ocultos dentro de sus casas y no están teniendo los cuidados fisioterapéuticos necesarios”, explican las voluntarias que ya habían colaborado con la ONG en Malasia y Etiopía. “Volvemos contentas porque hemos dado con una persona que va a ser nuestra unión con los 24 jefes de aldea para llevar a cabo el censo”, añaden.
 
-> [Ver esta publicación en Instagram](https://www.instagram.com/reel/CzvTGtgo3_I/?utm_source=ig_embed&utm_campaign=loading)[Una publicación compartida de Pablo Llanes Ontiveros (@pabloholystic)](https://www.instagram.com/reel/CzvTGtgo3_I/?utm_source=ig_embed&utm_campaign=loading)
+<div data-embed="https://www.instagram.com/reel/CzvTGtgo3_I/"></div>
 
 **Nuevos seminarios en febrero**
 

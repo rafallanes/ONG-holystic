@@ -18,6 +18,8 @@ A día de hoy, la situación es aún más complicada por la intensidad de un con
 
 **Cómo puedes hacerte socio de Holystic ProÁfrica**
 
+![](/img/noticias/2021-12-03-hazte-socio-de-holystic-proafrica/01.jpg)
+
 **¿Cómo puedes ayudarnos? ¿Cómo puedes ayudar a familias y niños etíopes que sufren las consecuencias de una cruenta guerra civil?** **Haciéndote** **socio de Holystic ProÁfrica desde 5 euros al mes** o realizando una**donación puntual** mediante una transferencia bancaria. **[Pincha en este enlace para hacerte socio](/colabora/)**y obtén toda la información para realizar una donación puntual.
 
 Todo**el dinero recaudado irá destinado a las remesas económicas que enviaremos cuando podamos a Etiopía** para sufragar necesidades básicas y urgentes.

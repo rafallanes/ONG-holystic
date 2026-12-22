@@ -36,7 +36,13 @@ collections:
         widget: string
         hint: "Será holysticproafrica.org/noticias/<slug>/. Solo minúsculas, números y guiones. No la cambies una vez publicada."
         pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Solo minúsculas sin tildes, números y guiones']
-      - { name: fecha, label: Fecha, widget: datetime, time_format: false, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY" }
+      - { name: fecha, label: Fecha de publicación, widget: datetime, time_format: false, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY" }
+      - name: autor
+        label: Autor
+        widget: select
+        default: "Holystic ProÁfrica"
+        options: ["Holystic ProÁfrica", "Juan Calleja", "Pablo Llanes"]
+        hint: "Firma de la noticia. Cada autor tiene su página con todas sus noticias. Para añadir un nombre, pídeselo a Rafa."
       - { name: resumen, label: Resumen, widget: text, hint: "Una o dos frases. Aparece en la tarjeta y en Google." }
       - name: imagen
         label: Imagen de portada
@@ -46,7 +52,10 @@ collections:
       - { name: paises, label: Países, widget: select, multiple: true, required: false, options: ["Etiopía", "Uganda", "Camerún", "España"] }
       - { name: areas, label: Áreas, widget: select, multiple: true, required: false, options: ["Salud", "Formación", "Deporte", "Eventos"] }
       - { name: borrador, label: "Borrador (no se publica)", widget: boolean, default: true, hint: "Desmárcalo cuando la noticia esté lista para publicarse." }
-      - { name: body, label: Texto, widget: markdown }
+      - name: body
+        label: Texto
+        widget: markdown
+        hint: "Títulos con H2/H3. Foto con pie: inserta la imagen y escribe el pie en «Título». Menú Insertar: Galería (carrusel), Dos fotos en fila e Instagram, X o YouTube."
 
   - name: proyectos
     label: Proyectos
@@ -103,3 +112,58 @@ collections:
       - { name: titulo, label: Título, widget: string }
       - { name: actualizado, label: "Actualizado el", widget: datetime, time_format: false, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY" }
       - { name: body, label: Texto, widget: markdown }
+
+  # Textos sueltos de la web que cambian a menudo (portada, voluntariado, newsletter, pie).
+  # El resto de textos (y todo lo de Transparencia) se cambia con Rafa para no romper lo auditado.
+  - name: textos
+    label: Textos de la web
+    files:
+      - name: textos
+        label: Portada, voluntariado y pie
+        file: src/data/textos.json
+        format: json
+        fields:
+          - name: portada
+            label: Portada
+            widget: object
+            fields:
+              - { name: antetitulo, label: "Antetítulo (encima del titular)", widget: string }
+              - { name: titulo, label: Titular, widget: string }
+              - { name: entradilla, label: Entradilla, widget: text }
+              - { name: boton, label: "Texto del botón principal", widget: string }
+              - name: pilares
+                label: "Tres pilares (Salud, Formación, Deporte)"
+                widget: list
+                allow_add: false
+                allow_remove: false
+                summary: "{{fields.titulo}}"
+                media_folder: /public/img/portada
+                public_folder: /img/portada
+                fields:
+                  - { name: titulo, label: Título, widget: string }
+                  - { name: texto, label: Texto, widget: text }
+                  - { name: imagen, label: Foto, widget: image }
+              - name: videos
+                label: Vídeos de la portada
+                widget: list
+                summary: "{{fields.titulo}}"
+                media_folder: /public/img/portada
+                public_folder: /img/portada
+                fields:
+                  - { name: titulo, label: Título, widget: string }
+                  - { name: url, label: "Enlace de YouTube", widget: string }
+                  - { name: portada, label: "Imagen de portada (opcional; si no, la de YouTube)", widget: image, required: false }
+          - name: voluntariado
+            label: Voluntariado
+            widget: object
+            fields:
+              - { name: titulo, label: Titular, widget: string }
+              - { name: entradilla, label: Entradilla, widget: text }
+              - { name: plazas, label: "Aviso de plazas (abiertas o no)", widget: text }
+          - name: newsletter
+            label: Caja de la newsletter
+            widget: object
+            fields:
+              - { name: titulo, label: Título, widget: string }
+              - { name: texto, label: Texto, widget: text }
+          - { name: descripcionOficial, label: "Descripción oficial (pie de página)", widget: text }

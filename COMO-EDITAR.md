@@ -90,3 +90,17 @@ Sube el PDF a `public/docs/` con un nombre como `memoria-2025.pdf` o `cuentas-20
 ## 7. Si algo se rompe
 
 Cada cambio queda guardado en el historial (**History** en GitHub). Si una publicación falla, Vercel/Netlify mantiene la versión anterior en línea y avisa del error. Lo más habitual: una comilla sin cerrar o un `---` borrado en la cabecera.
+
+## Noticias: bloques del editor (desde el 22/12/2026)
+
+- **Autor y fecha**: campos de la ficha. Cada autor tiene su página en `/noticias/autor/<nombre>/`.
+- **Foto con pie**: inserta una imagen y escribe el pie en el campo «Título».
+- **Insertar › Dos fotos en fila**: dos fotos lado a lado con un pie común.
+- **Insertar › Galería (carrusel de fotos)**: varias fotos, cada una con su pie. Se ve como carrusel con flechas.
+- **Insertar › Instagram, X o YouTube**: pega el enlace. En la web aparece una tarjeta y el contenido de la red solo se carga si el lector pulsa «Ver aquí» (así la web sigue sin cookies de terceros).
+- **Duplicar una noticia**: abre la noticia y usa «Duplicar» en el menú. Cambia título, dirección (slug) y fotos; la copia empieza como borrador.
+- Últimas noticias (lateral), relacionadas (por país o tema), anterior/siguiente y temas se generan solos.
+
+## Textos de la web
+
+En «Textos de la web» se editan: titular, entradilla y botón de portada, los tres pilares con su foto, los vídeos de portada, los textos de Voluntariado (incluido el aviso de plazas), la caja de newsletter y la descripción oficial del pie. Transparencia y documentos de Lealtad no se editan desde el gestor.

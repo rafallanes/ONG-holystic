@@ -18,6 +18,6 @@ Al día siguiente,[se inauguró oficialmente la tercera pista de baloncesto](htt
 
 Sancha y el resto de la expedición de Holystic ProÁfrica también visitaron la primera pista de baloncesto construída por la ONG, la cancha Marisa Arranz, donde jugaron un partido los equipos femeninos de Abongodero Girls y Father Aloisius, en el distrito de Bala.
 
-> Un año después, un equipo de [@Holysticpafrica](https://twitter.com/Holysticpafrica?ref_src=twsrc%5Etfw) regresa a Uganda para supervisar los proyectos de baloncesto 🏀👇💪 [pic.twitter.com/vnqIiTPhTn](https://t.co/vnqIiTPhTn)— Holystic ProÁfrica (@Holysticpafrica) [August 15, 2024](https://twitter.com/Holysticpafrica/status/1824022687036944556?ref_src=twsrc%5Etfw)
+<div data-embed="https://twitter.com/Holysticpafrica/status/1824022687036944556"></div>
 
 Durante el viaje, César Cámara, coordinador de todos los proyectos de baloncesto de Holytic ProÁfrica en Uganda, se reunió con los entrenadores de los tres colegios donde la ONG ha construido una cancha para explicarles las reglas y la dinámica de seguimiento durante el actual curso escolar. Además, entre otras ideas que surgieron, cobra peso la creación de una competición entre los tres colegios.

@@ -6,7 +6,13 @@ resumen: "La memoria no es mi mayor valor. Perdonad mi retraso en contestaros. L
 imagen: "/img/noticias/palabras-del-padre-angel-olaran-sobre-su-tiempo-en-etiopia-y.jpg"
 paises: ["Etiopía"]
 areas: []
----
+---<div data-galeria>
+<img src="/img/noticias/2020-12-13-palabras-del-padre-angel-olaran-sobre-su-tiempo-e/01.jpg" alt="">
+<img src="/img/noticias/2020-12-13-palabras-del-padre-angel-olaran-sobre-su-tiempo-e/02.jpg" alt="">
+<img src="/img/noticias/2020-12-13-palabras-del-padre-angel-olaran-sobre-su-tiempo-e/03.jpg" alt="">
+</div>
+
+
 
 La memoria no es mi mayor valor. Perdonad mi retraso en contestaros.
 

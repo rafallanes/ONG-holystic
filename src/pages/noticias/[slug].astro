@@ -1,27 +1,106 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Llamada from '../../components/Llamada.astro';
-import { getCollection, render } from 'astro:content';
+import TarjetaNoticia from '../../components/TarjetaNoticia.astro';
+import { render } from 'astro:content';
+import { noticiasPublicadas, slugAutor, fechaLarga } from '../../lib/noticias';
 
 export async function getStaticPaths() {
-  const noticias = await getCollection('noticias', ({ data }) => !data.borrador);
-  return noticias.map((n) => ({ params: { slug: n.id }, props: { n } }));
+  const todas = await noticiasPublicadas();
+  return todas.map((n, i) => {
+    // Relacionadas: las más recientes que comparten país (o, si no hay, área); si no, las últimas
+    const comparte = (o: typeof n) => o.data.paises.some((p) => n.data.paises.includes(p)) || o.data.areas.some((a) => n.data.areas.includes(a));
+    const otras = todas.filter((o) => o.id !== n.id);
+    const relacionadas = [...otras.filter(comparte), ...otras.filter((o) => !comparte(o))].slice(0, 3);
+    const ultimas = otras.slice(0, 5);
+    return { params: { slug: n.id }, props: { n, relacionadas, ultimas, anterior: todas[i + 1], siguiente: todas[i - 1] } };
+  });
 }
-const { n } = Astro.props;
+const { n, relacionadas, ultimas, anterior, siguiente } = Astro.props;
 const { Content } = await render(n);
-const fecha = n.data.fecha.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+const temas = [...n.data.paises, ...n.data.areas];
 ---
 <Base titulo={n.data.titulo} descripcion={n.data.resumen} imagen={n.data.imagen}>
   <article>
     <header class="cabecera-pagina">
-      <div class="lectura">
+      <div class="contenedor"><div style="max-width:46rem">
         <nav class="migas" aria-label="Migas"><a href="/noticias/">Noticias</a></nav>
-        <div class="tarjeta__meta" style="margin-bottom:1rem"><time datetime={n.data.fecha.toISOString()}>{fecha}</time>{n.data.paises.map((p) => <a class="etiqueta" href={`/noticias/?pais=${encodeURIComponent(p)}`}>{p}</a>)}</div>
+        <div class="tarjeta__meta" style="margin-bottom:1rem">
+          <time datetime={n.data.fecha.toISOString()}>{fechaLarga(n.data.fecha)}</time>
+          {n.data.paises.map((p) => <a class="etiqueta" href={`/noticias/?pais=${encodeURIComponent(p)}`}>{p}</a>)}
+        </div>
         <h1 style="font-size:clamp(1.9rem,3.6vw,2.8rem)">{n.data.titulo}</h1>
-      </div>
+        <p class="firma">Por <a href={`/noticias/autor/${slugAutor(n.data.autor)}/`} rel="author">{n.data.autor}</a></p>
+      </div></div>
     </header>
-    {n.data.imagen && <div class="lectura" style="margin-top:-1.5rem"><img src={n.data.imagen} alt="" style="border-radius:var(--radio);width:100%" /></div>}
-    <div class="lectura prosa seccion" style="padding-top:2.5rem"><Content /></div>
+    <div class="noticia contenedor">
+      <div class="noticia__cuerpo">
+        {n.data.imagen && <img class="noticia__portada" src={n.data.imagen} alt="" />}
+        <div class="prosa"><Content /></div>
+        {temas.length > 0 && (
+          <p class="noticia__temas"><strong>Temas:</strong> {n.data.paises.map((p) => <a class="etiqueta" href={`/noticias/?pais=${encodeURIComponent(p)}`}>{p}</a>)}{n.data.areas.map((a) => <a class="etiqueta" href={`/noticias/?area=${encodeURIComponent(a)}`}>{a}</a>)}</p>
+        )}
+        <nav class="noticia__nav" aria-label="Más noticias">
+          {anterior ? <a href={`/noticias/${anterior.id}/`}><span>← Anterior</span>{anterior.data.titulo}</a> : <span />}
+          {siguiente && <a href={`/noticias/${siguiente.id}/`} style="text-align:right"><span>Siguiente →</span>{siguiente.data.titulo}</a>}
+        </nav>
+      </div>
+      <aside class="noticia__lateral" aria-label="Últimas noticias">
+        <h2>Últimas noticias</h2>
+        <ul>{ultimas.map((u) => <li><a href={`/noticias/${u.id}/`}>{u.data.titulo}</a><time datetime={u.data.fecha.toISOString()}>{fechaLarga(u.data.fecha)}</time></li>)}</ul>
+        <a href="/noticias/">Todas las noticias →</a>
+      </aside>
+    </div>
   </article>
+
+  <section class="seccion seccion--arena">
+    <div class="contenedor">
+      <h2>Noticias relacionadas</h2>
+      <div class="rejilla" style="margin-top:1.5rem">{relacionadas.map((r) => <TarjetaNoticia n={r} />)}</div>
+    </div>
+  </section>
   <Llamada />
+
+  <script>
+    // Vídeos de YouTube: se cargan (sin cookies) solo al pulsar
+    document.querySelectorAll<HTMLElement>('[data-youtube]').forEach((caja) => {
+      caja.querySelector('button')?.addEventListener('click', () => {
+        const f = document.createElement('iframe');
+        f.src = `https://www.youtube-nocookie.com/embed/${caja.dataset.youtube}?autoplay=1`;
+        f.title = 'Vídeo de YouTube';
+        f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+        f.allowFullscreen = true;
+        caja.replaceChildren(f);
+      });
+    });
+    // Instagram y X: se cargan solo al pulsar «Ver aquí»
+    const scripts: Record<string, string> = { instagram: 'https://www.instagram.com/embed.js', x: 'https://platform.twitter.com/widgets.js' };
+    const cargado: Record<string, boolean> = {};
+    document.querySelectorAll<HTMLElement>('[data-red]').forEach((caja) => {
+      caja.querySelector('button')?.addEventListener('click', () => {
+        const red = caja.dataset.red!, url = caja.dataset.url!;
+        const bq = document.createElement('blockquote');
+        if (red === 'instagram') { bq.className = 'instagram-media'; bq.dataset.instgrmPermalink = url; bq.dataset.instgrmVersion = '14'; }
+        else { bq.className = 'twitter-tweet'; bq.dataset.dnt = 'true'; bq.dataset.lang = 'es'; }
+        const a = document.createElement('a'); a.href = url; a.textContent = 'Cargando la publicación…'; bq.append(a);
+        caja.replaceChildren(bq); caja.classList.add('embed--cargado');
+        const w = window as any;
+        if (cargado[red]) { red === 'instagram' ? w.instgrm?.Embeds?.process() : w.twttr?.widgets?.load(caja); return; }
+        cargado[red] = true;
+        const s = document.createElement('script'); s.src = scripts[red]; s.async = true; document.body.append(s);
+      });
+    });
+    // Galerías en carrusel
+    document.querySelectorAll<HTMLElement>('[data-galeria]').forEach((g) => {
+      const pista = g.querySelector<HTMLElement>('.galeria__pista')!;
+      const fotos = pista.querySelectorAll('.galeria__foto');
+      const cuenta = g.querySelector('.galeria__cuenta')!;
+      const actual = () => Math.round(pista.scrollLeft / pista.clientWidth);
+      const ir = (i: number) => pista.scrollTo({ left: Math.max(0, Math.min(fotos.length - 1, i)) * pista.clientWidth, behavior: 'smooth' });
+      g.querySelector('.galeria__ant')?.addEventListener('click', () => ir(actual() - 1));
+      g.querySelector('.galeria__sig')?.addEventListener('click', () => ir(actual() + 1));
+      pista.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') ir(actual() - 1); if (e.key === 'ArrowRight') ir(actual() + 1); });
+      pista.addEventListener('scroll', () => { cuenta.textContent = `${actual() + 1} / ${fotos.length}`; }, { passive: true });
+    });
+  </script>
 </Base>

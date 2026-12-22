@@ -1,0 +1,29 @@
+{
+  "portada": {
+    "antetitulo": "Etiopía · Uganda · Camerún",
+    "titulo": "Que ningún niño con discapacidad se quede fuera",
+    "entradilla": "Llevamos la fisioterapia pediátrica, la formación de profesionales locales y el deporte allí donde hacen falta. Desde 2010.",
+    "boton": "Hazte amigo por 60 € al año",
+    "pilares": [
+      { "titulo": "Salud", "texto": "Fisioterapia pediátrica gratuita en nuestra clínica de Wukro y estancias de fisioterapeutas voluntarios en hospitales de Uganda y Camerún.", "imagen": "/img/portada/pilar-salud.jpg" },
+      { "titulo": "Formación", "texto": "Formamos a fisioterapeutas, matronas, entrenadores y árbitros locales. Son ellos quienes sostienen los proyectos cuando nos vamos.", "imagen": "/img/portada/pilar-formacion.jpg" },
+      { "titulo": "Deporte", "texto": "Escuelas de tenis y baloncesto y canchas en colegios: el deporte como hábito saludable y como puerta a la inclusión.", "imagen": "/img/portada/pilar-deporte.jpg" }
+    ],
+    "videos": [
+      { "titulo": "Documental «Pedales por África»", "url": "https://youtu.be/bFk2xNiLDb4", "portada": "/img/portada/video-pedales.jpg" },
+      { "titulo": "Docureportaje sobre nuestros proyectos en Tigray", "url": "https://youtu.be/smXjt49V24A", "portada": "/img/portada/video-docureportaje.jpg" },
+      { "titulo": "Charla coloquio: crisis humanitaria en Tigray", "url": "https://youtu.be/8S1lNBBWfoo", "portada": "" },
+      { "titulo": "Estreno del documental «El primer paso» con Álex Roca", "url": "https://youtu.be/9fxjGjqIT5I", "portada": "" }
+    ]
+  },
+  "voluntariado": {
+    "titulo": "Tu experiencia, al servicio de un proyecto que sigue",
+    "entradilla": "Nuestros voluntarios tratan, forman y acompañan. Y cuando vuelven a casa, el trabajo continúa en manos de los profesionales locales que han formado.",
+    "plazas": "Ahora mismo no tenemos plazas abiertas en África, pero recibimos candidaturas durante todo el año y te avisaremos cuando encaje tu perfil."
+  },
+  "newsletter": {
+    "titulo": "Suscríbete a nuestra newsletter",
+    "texto": "Recibe en tu correo nuestro boletín trimestral «Juntos Somos +», así como newsletters puntuales sobre eventos, hitos destacados o campañas."
+  },
+  "descripcionOficial": "Somos una ONG que promueve la fisioterapia pediátrica para ayudar a niños con discapacidad e impulsa proyectos de salud y deporte en África. Nuestra actividad se centra en tres grandes áreas: salud, formación y deporte."
+}

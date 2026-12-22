@@ -1,13 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
 import sitio from '../data/sitio.json';
+import textos from '../data/textos.json';
+const v = textos.voluntariado;
 ---
 <Base titulo="Voluntariado" descripcion="Voluntariado en fisioterapia pediátrica y deporte con Holystic ProÁfrica en Etiopía, Uganda y Camerún.">
   <header class="cabecera-pagina">
     <div class="contenedor">
       <span class="antetitulo">Voluntariado</span>
-      <h1>Tu experiencia, al servicio de un proyecto que sigue</h1>
-      <p class="entradilla">Nuestros voluntarios tratan, forman y acompañan. Y cuando vuelven a casa, el trabajo continúa en manos de los profesionales locales que han formado.</p>
+      <h1>{v.titulo}</h1>
+      <p class="entradilla">{v.entradilla}</p>
     </div>
   </header>
 
@@ -22,7 +24,7 @@ import sitio from '../data/sitio.json';
           <li><strong>Entrenadores y árbitros</strong> de baloncesto o tenis, para las escuelas deportivas.</li>
         </ul>
         <div class="aviso" style="margin-top:1.5rem">
-          <p style="margin:0">Ahora mismo no tenemos plazas abiertas en África, pero recibimos candidaturas durante todo el año y te avisaremos cuando encaje tu perfil.</p>
+          <p style="margin:0">{v.plazas}</p>
         </div>
       </div>
       <div>

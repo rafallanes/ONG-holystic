@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import rehypeHolystic from './src/lib/rehype-holystic.mjs';
 import { readdirSync, readFileSync } from 'node:fs';
 
 // Redirecciones de las URL antiguas de WordPress a las nuevas.
@@ -25,4 +26,5 @@ export default defineConfig({
   trailingSlash: 'ignore',
   integrations: [sitemap({ filter: (p) => !p.includes('/intranet') && !p.includes('/admin') && !p.includes('/navidad-2026') })],
   redirects,
+  markdown: { rehypePlugins: [rehypeHolystic] },
 });

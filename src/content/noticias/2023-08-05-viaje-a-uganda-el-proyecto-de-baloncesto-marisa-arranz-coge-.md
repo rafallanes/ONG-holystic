@@ -14,7 +14,7 @@ El propósito principal de esta[nueva visita](/noticias/holystic-proafrica-viaja
 
 “Ha sido un viaje muy fructífero”, dice Pablo Llanes, fundador y presidente de Holystic ProÁfrica. “Lo más bonito fue la inauguración de la cancha de baloncesto Marisa Arranz”, añade. La pista, al igual que el proyecto de baloncesto,[lleva el nombre de una voluntaria de Holystic ProÁfrica fallecida en noviembre de 2022](/noticias/hasta-siempre-marisa-gracias-por-tanto%EF%BF%BC/) y que fue la principal impulsora de la escuela de baloncesto en Wukro (Etiopía).
 
-> [Ver esta publicación en Instagram](https://www.instagram.com/reel/CvKjko_Nb4M/?utm_source=ig_embed&utm_campaign=loading)[Una publicación compartida de Holystic ProÁfrica (@holysticproafrica)](https://www.instagram.com/reel/CvKjko_Nb4M/?utm_source=ig_embed&utm_campaign=loading)
+<div data-embed="https://www.instagram.com/reel/CvKjko_Nb4M/"></div>
 
 “Es la pista de baloncesto con mejores condiciones del norte de Uganda”, explica César Cámara, entrenador profesional de baloncesto y responsable del proyecto de baloncesto de la ONG en este país africano. “Además, Father Aloysious es el único colegio de la zona que ya tiene un plan activo de baloncesto, con clases y entrenadores”.
 
@@ -23,6 +23,8 @@ El propósito principal de esta[nueva visita](/noticias/holystic-proafrica-viaja
 El equipo de Holystic ProÁfrica desplazado desde España también participó en el desarrollo de los entrenamientos de baloncesto que “se cuelan” en las clases de educación física. “Los cuatro profesores con los que trabajamos, y que partían de nivel cero en baloncesto, han hecho que, desde que arrancamos en febrero, los niños y niñas aprendan las normas básicas y mejoren ciertas habilidades como el bote, el tiro y la finalización”, explica con orgullo César Cámara, que ha podido comprobar cómo el curso de dos días que impartió en febrero empieza a dar sus frutos.
 
 En este viaje han nombrado a un coordinador y, ahora que los cuatro entrenadores tienen *smartphone*(uno de ellos no contaba con móvil y se lo han traído desde España), han acordado comunicarse a través de un grupo de WhatsApp para que Cámara pueda enviarles técnicas o jugadas en vídeo y establecer un contacto más estrecho. La ONG también ha llevado material deportivo -camisetas, pantalones o zapatillas, etc- para 60 de los niños y jóvenes que entrenan al baloncesto.
+
+![En la imagen de la izquierda, de izquierda a derecha, Luis Manuel Sancha, Pablo Llanes, «la tía» Encarnita, Cecilia García y César Cámara en uno de los entrenamientos en la cancha ‘Marisa Arranz’. En la fotografía de la derecha, el equipo de Holystic ProÁfrica con varios niños en uno de los colegios del norte del país africano.](/img/noticias/2023-08-05-viaje-a-uganda-el-proyecto-de-baloncesto-marisa-a/01.jpg "En la imagen de la izquierda, de izquierda a derecha, Luis Manuel Sancha, Pablo Llanes, «la tía» Encarnita, Cecilia García y César Cámara en uno de los entrenamientos en la cancha ‘Marisa Arranz’. En la fotografía de la derecha, el equipo de Holystic ProÁfrica con varios niños en uno de los colegios del norte del país africano.")
 
 Cecilia García, voluntaria de la ONG y responsable del proyecto de baloncesto en Wukro (Etiopía) -toma el testigo de su amiga Marisa-, fue otra de las personas que viajó a Uganda. Era su primera vez en el corazón de África. “Había leído mucho sobre el país, sobre África, pero por muy preparada que vayas, te impacta la pobreza con la que conviven”, confiesa. García destaca de la estancia la actitud de los niños. “Sonríen todo el tiempo, prestan mucha atención, comparten y te agradecen todo. Una maravilla”.
 
@@ -34,7 +36,7 @@ Con el propósito de replicar el modelo desarrollado en Wukro (Etiopía), en el 
 
 “Por este motivo, les hemos ofrecido desarrollar un proyecto solidario de fisioterapia que consistiría en contratar a un fiseoterapeuta local que pueda ayudar en la formación de sanitarios, hacer un censo de niños con discapacidad en la región o construir un espacio para acoger a estos niños y donde se puedan desarrollar proyectos de fisioterapia en traumatología y otras especialidades, entre otras cosas”, explica Llanes.
 
-> [Ver esta publicación en Instagram](https://www.instagram.com/reel/CvNOkbBtH-E/?utm_source=ig_embed&utm_campaign=loading)[Una publicación compartida de Holystic ProÁfrica (@holysticproafrica)](https://www.instagram.com/reel/CvNOkbBtH-E/?utm_source=ig_embed&utm_campaign=loading)
+<div data-embed="https://www.instagram.com/reel/CvNOkbBtH-E/"></div>
 
 En otra de las jornadas, la ONG visitó el centro que tiene la[Adina Foundation](https://adinafoundationuganda.wordpress.com/) en la localidad de Lira (también al norte de Uganda). Allí, entre otras actividades, tratan a niños con discapacidad física, con parálisis cerebral y otras disfunciones neurológicas. Cuentan con dos fisioterapeutas y un trabajador social.
 

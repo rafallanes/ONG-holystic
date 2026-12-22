@@ -1,0 +1,28 @@
+---
+import Base from '../../../layouts/Base.astro';
+import TarjetaNoticia from '../../../components/TarjetaNoticia.astro';
+import { noticiasPublicadas, slugAutor } from '../../../lib/noticias';
+
+export async function getStaticPaths() {
+  const todas = await noticiasPublicadas();
+  const autores = [...new Set(todas.map((n) => n.data.autor))];
+  return autores.map((nombre) => ({
+    params: { autor: slugAutor(nombre) },
+    props: { nombre, noticias: todas.filter((n) => n.data.autor === nombre) },
+  }));
+}
+const { nombre, noticias } = Astro.props;
+---
+<Base titulo={`Noticias de ${nombre}`} descripcion={`Noticias de Holystic ProÁfrica firmadas por ${nombre}.`}>
+  <header class="cabecera-pagina">
+    <div class="contenedor">
+      <nav class="migas" aria-label="Migas"><a href="/noticias/">Noticias</a></nav>
+      <span class="antetitulo">Autor</span>
+      <h1>{nombre}</h1>
+      <p class="entradilla">{noticias.length} {noticias.length === 1 ? 'noticia publicada' : 'noticias publicadas'}.</p>
+    </div>
+  </header>
+  <section class="seccion">
+    <div class="contenedor rejilla">{noticias.map((n) => <TarjetaNoticia n={n} />)}</div>
+  </section>
+</Base>

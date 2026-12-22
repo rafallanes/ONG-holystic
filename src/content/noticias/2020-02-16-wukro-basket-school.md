@@ -6,7 +6,20 @@ resumen: "Si el viaje a Wukro de diciembre del 2018 fue para la puesta en marcha
 imagen: "/img/noticias/wukro-basket-school.jpg"
 paises: ["Etiopía"]
 areas: []
----
+---<div data-galeria>
+<img src="/img/noticias/2020-02-16-wukro-basket-school/01.jpg" alt="">
+<img src="/img/noticias/2020-02-16-wukro-basket-school/02.jpg" alt="">
+<img src="/img/noticias/2020-02-16-wukro-basket-school/03.jpg" alt="">
+<img src="/img/noticias/2020-02-16-wukro-basket-school/04.jpg" alt="">
+<img src="/img/noticias/2020-02-16-wukro-basket-school/05.jpg" alt="">
+<img src="/img/noticias/2020-02-16-wukro-basket-school/06.jpg" alt="">
+<img src="/img/noticias/2020-02-16-wukro-basket-school/07.jpg" alt="">
+<img src="/img/noticias/2020-02-16-wukro-basket-school/08.jpg" alt="">
+<img src="/img/noticias/2020-02-16-wukro-basket-school/09.jpg" alt="">
+<img src="/img/noticias/2020-02-16-wukro-basket-school/10.jpg" alt="">
+</div>
+
+
 
 Si el viaje a Wukro de diciembre del 2018 fue para la puesta en marcha de la Basket School, el viaje del 2019 ha sido el de la consolidación. Ha sido el viaje donde se ha comprobado que el formato elegido para desplegar una escuela de baloncesto en Wukro había sido el correcto.
 

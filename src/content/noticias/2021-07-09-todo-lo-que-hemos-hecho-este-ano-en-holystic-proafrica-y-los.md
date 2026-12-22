@@ -2,6 +2,7 @@
 slug: "todo-lo-que-hemos-hecho-este-ano-en-holystic-proafrica-y-los-retos-que-tenemos-por-delante"
 titulo: "Todo lo que hemos hecho este año en Holystic ProÁfrica y los retos que tenemos por delante"
 fecha: "2021-07-09"
+autor: "Pablo Llanes"
 resumen: "Desde noviembre de 2020, la región etíope de Tigray, la zona donde tenemos el grueso de nuestros proyectos, sufre un conflicto bélico de graves consecuencias humanitarias. Desde entonces, decidimos cancelar las…"
 imagen: "/img/noticias/todo-lo-que-hemos-hecho-este-ano-en-holystic-proafrica-y-los.jpg"
 paises: ["Etiopía"]

@@ -2,6 +2,7 @@
 slug: "sin-apenas-noticias-de-tigray"
 titulo: "Sin (apenas) noticias de Tigray"
 fecha: "2021-09-30"
+autor: "Pablo Llanes"
 resumen: "Desde que enviamos nuestra última newsletter de julio, casi no hemos tenido noticias de nuestro equipo de colaboradores locales en Wukro. Tan solo una comunicación en el último mes, y la hemos recibido esta misma…"
 imagen: "/img/noticias/sin-apenas-noticias-de-tigray.jpg"
 paises: ["Etiopía"]

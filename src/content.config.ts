@@ -9,6 +9,7 @@ const noticias = defineCollection({
     slug: z.string(),
     titulo: z.string(),
     fecha: z.coerce.date(),
+    autor: z.string().default('Holystic ProÁfrica'),
     resumen: z.string().default(''),
     imagen: z.string().optional(),
     paises: z.array(z.string()).default([]),

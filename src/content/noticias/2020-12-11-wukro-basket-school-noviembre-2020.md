@@ -6,7 +6,23 @@ resumen: "Desde el pasado 1 de noviembre no hemos podido contactar con nuestros 
 imagen: "/img/noticias/wukro-basket-school-noviembre-2020.jpg"
 paises: ["Etiopía"]
 areas: []
----
+---<div data-galeria>
+<img src="/img/noticias/2020-12-11-wukro-basket-school-noviembre-2020/01.jpg" alt="">
+<img src="/img/noticias/2020-12-11-wukro-basket-school-noviembre-2020/02.jpg" alt="">
+<img src="/img/noticias/2020-12-11-wukro-basket-school-noviembre-2020/03.jpg" alt="">
+<img src="/img/noticias/2020-12-11-wukro-basket-school-noviembre-2020/04.jpg" alt="">
+<img src="/img/noticias/2020-12-11-wukro-basket-school-noviembre-2020/05.jpg" alt="">
+<img src="/img/noticias/2020-12-11-wukro-basket-school-noviembre-2020/06.jpg" alt="">
+<img src="/img/noticias/2020-12-11-wukro-basket-school-noviembre-2020/07.jpg" alt="">
+<img src="/img/noticias/2020-12-11-wukro-basket-school-noviembre-2020/08.jpg" alt="">
+<img src="/img/noticias/2020-12-11-wukro-basket-school-noviembre-2020/09.jpg" alt="">
+<img src="/img/noticias/2020-12-11-wukro-basket-school-noviembre-2020/10.jpg" alt="">
+<img src="/img/noticias/2020-12-11-wukro-basket-school-noviembre-2020/11.jpg" alt="">
+<img src="/img/noticias/2020-12-11-wukro-basket-school-noviembre-2020/12.jpg" alt="">
+<img src="/img/noticias/2020-12-11-wukro-basket-school-noviembre-2020/13.jpg" alt="">
+</div>
+
+
 
 Desde el pasado 1 de noviembre no hemos podido contactar con nuestros entrenadores y amigos en Wukro y Mekelle, y la escalada militar en la zona desde el pasado día 4 nos entristece sobremanera.
 

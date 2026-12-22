@@ -6,7 +6,13 @@ resumen: "Desde hace unos meses ha habido cambios en la gestión del Hospital p�
 imagen: "/img/noticias/novedades-de-nuestra-clinica-de-fisioterapia-pediatrica-y-si.jpg"
 paises: ["Etiopía"]
 areas: ["Salud"]
----
+---<div data-galeria>
+<img src="/img/noticias/2020-09-01-novedades-de-nuestra-clinica-de-fisioterapia-pedi/01.jpg" alt="">
+<img src="/img/noticias/2020-09-01-novedades-de-nuestra-clinica-de-fisioterapia-pedi/02.jpg" alt="">
+<img src="/img/noticias/2020-09-01-novedades-de-nuestra-clinica-de-fisioterapia-pedi/03.jpg" alt="">
+</div>
+
+
 
 Desde hace unos meses ha habido cambios en la gestión del Hospital público de Wukro, donde está situada nuestra querida clínica de fisioterapia desde hace 8 años. Estos cambios incluyen a un nuevo director del Hospital y la contratación de otro fisioterapeuta para atender a los pacientes en la clínica.
 

@@ -9,5 +9,55 @@
 <body>
   <!-- Sveltia CMS: edita los archivos de src/content directamente en GitHub. Configuración en config.yml -->
   <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+  <script>
+    // Bloques propios del editor de noticias (menú «Insertar»). Lo que escriben en el texto lo
+    // convierte la web en carrusel, foto doble o publicación incrustada (src/lib/rehype-holystic.mjs).
+    const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+    const desc = (s) => String(s ?? '').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&amp;/g, '&');
+    const imgs = (bloque) => [...bloque.matchAll(/<img src="([^"]*)" alt="([^"]*)">/g)].map((m) => ({ imagen: m[1], pie: desc(m[2]) }));
+
+    CMS.registerEditorComponent({
+      id: 'galeria',
+      label: 'Galería (carrusel de fotos)',
+      icon: 'photo_library',
+      fields: [{
+        name: 'fotos', label: 'Fotos', widget: 'list', label_singular: 'foto', summary: '{{fields.pie}}',
+        fields: [
+          { name: 'imagen', label: 'Foto', widget: 'image' },
+          { name: 'pie', label: 'Pie de foto', widget: 'string', required: false },
+        ],
+      }],
+      pattern: /^<div data-galeria>\n([\s\S]*?)\n<\/div>$/m,
+      fromBlock: (m) => ({ fotos: imgs(m[1]) }),
+      toBlock: ({ fotos = [] }) => `<div data-galeria>\n${fotos.filter((f) => f && f.imagen).map((f) => `<img src="${esc(f.imagen)}" alt="${esc(f.pie)}">`).join('\n')}\n</div>`,
+      toPreview: ({ fotos = [] }) => `<div style="display:flex;gap:6px;overflow-x:auto">${fotos.filter((f) => f && f.imagen).map((f) => `<figure style="margin:0;flex:0 0 45%"><img src="${esc(f.imagen)}" style="width:100%"><figcaption style="font-size:12px">${esc(f.pie)}</figcaption></figure>`).join('')}</div>`,
+    });
+
+    CMS.registerEditorComponent({
+      id: 'fila',
+      label: 'Dos fotos en fila',
+      icon: 'view_column_2',
+      fields: [
+        { name: 'izquierda', label: 'Foto de la izquierda', widget: 'image' },
+        { name: 'derecha', label: 'Foto de la derecha', widget: 'image' },
+        { name: 'pie', label: 'Pie de foto (común)', widget: 'string', required: false },
+      ],
+      pattern: /^<div data-fila="([^"]*)">\n<img src="([^"]*)" alt="">\n<img src="([^"]*)" alt="">\n<\/div>$/m,
+      fromBlock: (m) => ({ pie: desc(m[1]), izquierda: m[2], derecha: m[3] }),
+      toBlock: ({ pie = '', izquierda = '', derecha = '' }) => `<div data-fila="${esc(pie)}">\n<img src="${esc(izquierda)}" alt="">\n<img src="${esc(derecha)}" alt="">\n</div>`,
+      toPreview: ({ pie = '', izquierda = '', derecha = '' }) => `<figure style="margin:0"><div style="display:flex;gap:6px"><img src="${esc(izquierda)}" style="width:50%"><img src="${esc(derecha)}" style="width:50%"></div><figcaption style="font-size:12px">${esc(pie)}</figcaption></figure>`,
+    });
+
+    CMS.registerEditorComponent({
+      id: 'incrustar',
+      label: 'Instagram, X o YouTube',
+      icon: 'smart_display',
+      fields: [{ name: 'url', label: 'Enlace de la publicación o del vídeo', widget: 'string', hint: 'Pega el enlace tal cual: instagram.com/p/…, x.com/…/status/…, youtube.com/watch?v=… o youtu.be/…' }],
+      pattern: /^<div data-embed="([^"]*)"><\/div>$/m,
+      fromBlock: (m) => ({ url: desc(m[1]) }),
+      toBlock: ({ url = '' }) => `<div data-embed="${esc(url.trim())}"></div>`,
+      toPreview: ({ url = '' }) => `<div style="border:1px solid #ccc;border-radius:8px;padding:12px">📎 Publicación incrustada: ${esc(url)}</div>`,
+    });
+  </script>
 </body>
 </html>

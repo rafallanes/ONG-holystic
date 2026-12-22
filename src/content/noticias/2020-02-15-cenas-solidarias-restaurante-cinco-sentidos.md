@@ -6,7 +6,13 @@ resumen: "El Restaurante Cinco Sentidos del chef Iñigo Arozarena, colabora con 
 imagen: "/img/noticias/cenas-solidarias-restaurante-cinco-sentidos.jpg"
 paises: []
 areas: ["Eventos"]
----
+---<div data-galeria>
+<img src="/img/noticias/2020-02-15-cenas-solidarias-restaurante-cinco-sentidos/01.jpg" alt="">
+<img src="/img/noticias/2020-02-15-cenas-solidarias-restaurante-cinco-sentidos/02.jpg" alt="">
+<img src="/img/noticias/2020-02-15-cenas-solidarias-restaurante-cinco-sentidos/03.jpg" alt="">
+</div>
+
+
 
 El **[Restaurante Cinco Sentidos](http://www.restaurantecincosentidos.com/)** del chef Iñigo Arozarena, colabora con Holystic ProÁfrica con cenas solidarias, en las que el total de la recaudación es donada por el Restaurante a nuestra ONG.
 

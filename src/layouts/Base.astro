@@ -2,6 +2,7 @@
 import Redes from '../components/Redes.astro';
 import '../styles/global.css';
 import sitio from '../data/sitio.json';
+import textos from '../data/textos.json';
 
 interface Props { titulo: string; descripcion?: string; imagen?: string; noindex?: boolean; }
 const { titulo, descripcion = 'Holystic ProÁfrica promueve la fisioterapia pediátrica, la formación de profesionales locales y el deporte en Etiopía, Uganda y Camerún.', imagen = '/img/noticias/holystic-proafrica-visita-los-proyectos-de-salud-y-deporte-e.jpg', noindex = false } = Astro.props;
@@ -11,9 +12,9 @@ const activo = (p: string) => (ruta === p || ruta.startsWith(p) && p !== '/') ? 
 const menu = [
   ['/quienes-somos/', 'Quiénes somos'],
   ['/que-hacemos/', 'Qué hacemos'],
-  ['/transparencia/', 'Transparencia'],
   ['/noticias/', 'Noticias'],
   ['/voluntariado/', 'Voluntariado'],
+  ['/transparencia/', 'Transparencia'],
   ['/contacto/', 'Contacto'],
 ];
 ---
@@ -65,11 +66,30 @@ const menu = [
     <slot />
   </main>
 
+  <section class="newsletter" aria-labelledby="nl-titulo">
+    <div class="contenedor newsletter__fila">
+      <div>
+        <h2 id="nl-titulo">{textos.newsletter.titulo}</h2>
+        <p style="margin:0">{textos.newsletter.texto}</p>
+      </div>
+      <form id="nl-form" novalidate>
+        <div class="newsletter__campo">
+          <input id="nl-email" aria-label="Correo electrónico" type="email" name="email" placeholder="Tu correo electrónico" autocomplete="email" required />
+          <button class="boton" type="submit">Suscribirme</button>
+        </div>
+        <input type="text" name="web" tabindex="-1" autocomplete="off" hidden />
+        <label><input type="checkbox" name="privacidad" required /> He leído y acepto el <a href="/aviso-legal/">aviso legal</a> y la <a href="/privacidad/">política de privacidad</a>.</label>
+        <p class="newsletter__estado" id="nl-estado" role="status"></p>
+      </form>
+    </div>
+  </section>
+
   <footer class="pie">
     <div class="contenedor">
       <div class="pie__rejilla">
         <div>
           <a class="pie__logo" href="/"><img src="/img/marca/holystic_principal_color-sobre-oscuro.svg" alt={sitio.nombre} width="160" height="64" /></a>
+          <p>{textos.descripcionOficial}</p>
           <p>{sitio.razonSocial}<br />NIF {sitio.nif} · Utilidad pública desde 2015</p>
         </div>
         <div>
@@ -110,6 +130,21 @@ const menu = [
   </footer>
 
   <script>
+    const nl = document.getElementById('nl-form') as HTMLFormElement | null;
+    nl?.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const estado = document.getElementById('nl-estado')!;
+      const f = new FormData(nl);
+      const datos = { email: f.get('email'), privacidad: f.get('privacidad') === 'on', web: f.get('web') };
+      estado.textContent = 'Enviando…';
+      try {
+        const r = await fetch('/api/newsletter', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(datos) });
+        const j = await r.json().catch(() => ({}));
+        if (r.ok) { estado.textContent = '¡Gracias! Te hemos apuntado al boletín.'; nl.reset(); }
+        else if (j.error === 'no-configurado') estado.innerHTML = 'Escríbenos a <a href="mailto:info@holysticproafrica.org?subject=Alta%20newsletter">info@holysticproafrica.org</a> y te apuntamos.';
+        else estado.textContent = j.error || 'No se ha podido enviar. Inténtalo más tarde.';
+      } catch { estado.textContent = 'No se ha podido enviar. Inténtalo más tarde.'; }
+    });
     const b = document.querySelector('.menu-boton');
     const m = document.getElementById('menu');
     b?.addEventListener('click', () => {

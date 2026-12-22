@@ -12,7 +12,7 @@ A finales del mes de agosto, Rafael Llanes, miembro de Holystic ProÁfrica, viaj
 
 “He visto bien el país y me he sentido seguro en todo momento. Sin embargo, la postguerra está muy presente y nadie se siente preparado todavía para hablar de ello. Ha debido ser terriblemente duro aunque ahora se empiezan a recuperar. Es un pueblo muy fuerte.”, dice Llanes, cuyo viaje coincidió con el Summer Together, una celebración del deporte como protagonista y que acogió Saint Mary Mission, donde reside el presidente de honor de la ONG, el padre Ángel Olaran.
 
-> Rafael Llanes, miembro de [@Holysticpafrica](https://twitter.com/Holysticpafrica?ref_src=twsrc%5Etfw), ha viajado a Wukro (Etiopía) para supervisar los proyectos de fisioterapia y deporte que ha retomado la ONG tras la guerra en [#Tigray](https://twitter.com/hashtag/Tigray?src=hash&ref_src=twsrc%5Etfw). [pic.twitter.com/8ZugKG4Zxy](https://t.co/8ZugKG4Zxy)— Holystic ProÁfrica (@Holysticpafrica) [August 28, 2024](https://twitter.com/Holysticpafrica/status/1828817081531252810?ref_src=twsrc%5Etfw)
+<div data-embed="https://twitter.com/Holysticpafrica/status/1828817081531252810"></div>
 
 El hermano de Rafael, Pablo Llanes, fundador de Holystic ProÁfrica, fue el [primero de la ONG en volver a Wukro en enero de 2024](/noticias/pablo-llanes-fundador-de-holystic-proafrica-regresa-a-wukro-etiopia-cuatro-anos-despues-he-encontrado-la-zona-mejor-de-lo-esperado-pero-necesitan-comida-y-ropa/). En aquel momento, la clínica de fisioterapia de Holystic ProÁfrica empezaba a funcionar de nuevo tras la inactividad causada por la guerra. Ahora podemos decir que llevamos más de un año tratando a niños con discapacidad a través de la fisioterapia pediátrica.
 

@@ -6,7 +6,14 @@ resumen: "Gran acogida de nuestra Fiesta Ciclista en el Hotel ILUNION ATRIUM de 
 imagen: "/img/noticias/fiesta-de-holystic-proafrica-pedales-por-africa.jpg"
 paises: []
 areas: ["Eventos"]
----
+---<div data-galeria>
+<img src="/img/noticias/2020-02-29-fiesta-de-holystic-proafrica-pedales-por-africa/01.jpg" alt="">
+<img src="/img/noticias/2020-02-29-fiesta-de-holystic-proafrica-pedales-por-africa/02.jpg" alt="">
+<img src="/img/noticias/2020-02-29-fiesta-de-holystic-proafrica-pedales-por-africa/03.jpg" alt="">
+<img src="/img/noticias/2020-02-29-fiesta-de-holystic-proafrica-pedales-por-africa/04.jpg" alt="">
+</div>
+
+
 
 **Gran acogida de nuestra Fiesta Ciclista en el Hotel ILUNION ATRIUM de Madrid.**
 

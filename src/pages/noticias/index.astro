@@ -1,10 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
 import TarjetaNoticia from '../../components/TarjetaNoticia.astro';
-import { getCollection } from 'astro:content';
-const noticias = (await getCollection('noticias', ({ data }) => !data.borrador))
-  .sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf());
+import { noticiasPublicadas } from '../../lib/noticias';
+const noticias = await noticiasPublicadas();
 const paises = ['Etiopía', 'Uganda', 'Camerún', 'España'].filter((p) => noticias.some((n) => n.data.paises.includes(p)));
+const areas = ['Salud', 'Formación', 'Deporte', 'Eventos'].filter((a) => noticias.some((n) => n.data.areas.includes(a)));
 ---
 <Base titulo="Noticias" descripcion="Actualidad de los proyectos de salud y deporte de Holystic ProÁfrica en Etiopía, Uganda y Camerún.">
   <header class="cabecera-pagina">
@@ -17,25 +17,38 @@ const paises = ['Etiopía', 'Uganda', 'Camerún', 'España'].filter((p) => notic
   <section class="seccion">
     <div class="contenedor">
       <div class="filtros" role="group" aria-label="Filtrar por país">
-        <button type="button" data-filtro="" aria-pressed="true">Todas ({noticias.length})</button>
-        {paises.map((p) => <button type="button" data-filtro={p} aria-pressed="false">{p}</button>)}
+        <button type="button" data-tipo="pais" data-filtro="" aria-pressed="true">Todas ({noticias.length})</button>
+        {paises.map((p) => <button type="button" data-tipo="pais" data-filtro={p} aria-pressed="false">{p}</button>)}
       </div>
+      <div class="filtros" role="group" aria-label="Filtrar por tema" style="margin-top:-.75rem">
+        <button type="button" data-tipo="area" data-filtro="" aria-pressed="true">Todos los temas</button>
+        {areas.map((a) => <button type="button" data-tipo="area" data-filtro={a} aria-pressed="false">{a}</button>)}
+      </div>
+      <p id="vacio" hidden>No hay noticias con ese filtro.</p>
       <div class="rejilla" id="lista">{noticias.map((n) => <TarjetaNoticia n={n} />)}</div>
     </div>
   </section>
   <script>
     const botones = document.querySelectorAll<HTMLButtonElement>('[data-filtro]');
     const tarjetas = document.querySelectorAll<HTMLElement>('#lista > .tarjeta');
-    function aplicar(f: string) {
-      botones.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filtro === f)));
-      tarjetas.forEach((t) => { t.hidden = !!f && !(t.dataset.paises || '').split('|').includes(f); });
+    const estado: Record<string, string> = { pais: '', area: '' };
+    function aplicar() {
+      botones.forEach((b) => b.setAttribute('aria-pressed', String(estado[b.dataset.tipo!] === (b.dataset.filtro || ''))));
+      let visibles = 0;
+      tarjetas.forEach((t) => {
+        const ok = (!estado.pais || (t.dataset.paises || '').split('|').includes(estado.pais))
+          && (!estado.area || (t.dataset.areas || '').split('|').includes(estado.area));
+        t.hidden = !ok; if (ok) visibles++;
+      });
+      document.getElementById('vacio')!.hidden = visibles > 0;
+      const q = new URLSearchParams();
+      if (estado.pais) q.set('pais', estado.pais);
+      if (estado.area) q.set('area', estado.area);
+      history.replaceState(null, '', q.toString() ? `?${q}` : location.pathname);
     }
-    botones.forEach((b) => b.addEventListener('click', () => {
-      const f = b.dataset.filtro || '';
-      aplicar(f);
-      history.replaceState(null, '', f ? `?pais=${encodeURIComponent(f)}` : location.pathname);
-    }));
-    const inicial = new URLSearchParams(location.search).get('pais');
-    if (inicial) aplicar(inicial);
+    botones.forEach((b) => b.addEventListener('click', () => { estado[b.dataset.tipo!] = b.dataset.filtro || ''; aplicar(); }));
+    const q = new URLSearchParams(location.search);
+    estado.pais = q.get('pais') || ''; estado.area = q.get('area') || '';
+    if (estado.pais || estado.area) aplicar();
   </script>
 </Base>

@@ -5,6 +5,10 @@ import TarjetaNoticia from '../components/TarjetaNoticia.astro';
 import TarjetaProyecto from '../components/TarjetaProyecto.astro';
 import { getCollection } from 'astro:content';
 import sitio from '../data/sitio.json';
+import textos from '../data/textos.json';
+import { tipoEmbed } from '../lib/rehype-holystic.mjs';
+const t = textos.portada;
+const videos = t.videos.map((v) => ({ ...v, id: tipoEmbed(v.url)?.id })).filter((v) => v.id);
 
 const noticias = (await getCollection('noticias', ({ data }) => !data.borrador))
   .sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf()).slice(0, 3);
@@ -14,11 +18,11 @@ const proyectos = (await getCollection('proyectos', ({ data }) => data.estado !=
   <section class="portada portada--nina">
     <div class="portada__fondo" data-parallax><img src="/img/portada/nina-portada.jpg" alt="Retrato de una niña con pañuelo que mira a cámara" width="1920" height="1440" fetchpriority="high" /></div>
     <div class="contenedor portada__texto">
-      <span class="antetitulo">Etiopía · Uganda · Camerún</span>
-      <h1>Que ningún niño con discapacidad se quede fuera</h1>
-      <p>Llevamos la fisioterapia pediátrica, la formación de profesionales locales y el deporte allí donde hacen falta. Desde 2010.</p>
+      <span class="antetitulo">{t.antetitulo}</span>
+      <h1>{t.titulo}</h1>
+      <p>{t.entradilla}</p>
       <div class="botonera">
-        <a class="boton" href="/colabora/">Hazte amigo por 60 € al año</a>
+        <a class="boton" href="/colabora/">{t.boton}</a>
         <a class="boton boton--linea" href="/que-hacemos/">Conoce los proyectos</a>
       </div>
     </div>
@@ -39,18 +43,13 @@ const proyectos = (await getCollection('proyectos', ({ data }) => data.estado !=
       <h2>Tres formas de abrir oportunidades</h2>
       <p class="entradilla">Tratamos, formamos y hacemos equipo. Y lo hacemos de la mano de profesionales locales, para que el trabajo continúe todo el año.</p>
       <div class="pilares" style="margin-top:2.5rem">
-        <div class="pilar">
-          <h3>Salud</h3>
-          <p>Fisioterapia pediátrica gratuita en nuestra clínica de Wukro y estancias de fisioterapeutas voluntarios en hospitales de Uganda y Camerún.</p>
-        </div>
-        <div class="pilar">
-          <h3>Formación</h3>
-          <p>Formamos a fisioterapeutas, matronas, entrenadores y árbitros locales. Son ellos quienes sostienen los proyectos cuando nos vamos.</p>
-        </div>
-        <div class="pilar">
-          <h3>Deporte</h3>
-          <p>Escuelas de tenis y baloncesto y canchas en colegios: el deporte como hábito saludable y como puerta a la inclusión.</p>
-        </div>
+        {t.pilares.map((p) => (
+          <div class="pilar pilar--foto">
+            {p.imagen && <img src={p.imagen} alt="" loading="lazy" width="505" height="335" />}
+            <h3>{p.titulo}</h3>
+            <p>{p.texto}</p>
+          </div>
+        ))}
       </div>
     </div>
   </section>
@@ -88,6 +87,41 @@ const proyectos = (await getCollection('proyectos', ({ data }) => data.estado !=
       <div class="rejilla">{noticias.map((n) => <TarjetaNoticia n={n} />)}</div>
     </div>
   </section>
+
+  {videos.length > 0 && (
+    <section class="seccion">
+      <div class="contenedor">
+        <span class="antetitulo">En vídeo</span>
+        <h2>Míralo con tus propios ojos</h2>
+        <div class="rejilla rejilla--2 videos" style="margin-top:2rem">
+          {videos.map((v) => (
+            <figure class="video">
+              <div class="embed embed--video" data-youtube={v.id}>
+                <button type="button" class="embed__boton" aria-label={`Reproducir «${v.titulo}» (se carga desde YouTube)`}>
+                  <img src={v.portada || `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt="" loading="lazy" />
+                  <span class="embed__play" aria-hidden="true">▶</span>
+                </button>
+              </div>
+              <figcaption>{v.titulo}</figcaption>
+            </figure>
+          ))}
+        </div>
+        <p class="embed__nota">Los vídeos se cargan desde YouTube solo cuando pulsas reproducir.</p>
+      </div>
+    </section>
+  )}
+  <script>
+    document.querySelectorAll<HTMLElement>('[data-youtube]').forEach((caja) => {
+      caja.querySelector('button')?.addEventListener('click', () => {
+        const f = document.createElement('iframe');
+        f.src = `https://www.youtube-nocookie.com/embed/${caja.dataset.youtube}?autoplay=1`;
+        f.title = 'Vídeo de YouTube';
+        f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+        f.allowFullscreen = true;
+        caja.replaceChildren(f);
+      });
+    });
+  </script>
 
   <section class="seccion">
     <div class="contenedor rejilla rejilla--2">

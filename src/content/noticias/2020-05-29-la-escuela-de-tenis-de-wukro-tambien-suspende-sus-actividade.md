@@ -6,7 +6,12 @@ resumen: "Sobre la Escuela de Tenis nos llega información por correo electróni
 imagen: "/img/noticias/la-escuela-de-tenis-de-wukro-tambien-suspende-sus-actividade.jpg"
 paises: ["Etiopía"]
 areas: ["Deporte"]
----
+---<div data-galeria>
+<img src="/img/noticias/2020-05-29-la-escuela-de-tenis-de-wukro-tambien-suspende-sus/01.jpg" alt="">
+<img src="/img/noticias/2020-05-29-la-escuela-de-tenis-de-wukro-tambien-suspende-sus/02.jpg" alt="">
+</div>
+
+
 
 **Sobre la Escuela de Tenis nos llega información por correo electrónico a través de sus entrenadores Fatwi y Yohanes Haftu, en contacto permanente con Rafa Llanes.**
 

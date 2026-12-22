@@ -6,7 +6,12 @@ resumen: "La ONG tenía en mente, desde hace mucho tiempo, comenzar con Deporte 
 imagen: "/img/noticias/deporte-adaptado.jpg"
 paises: ["Etiopía"]
 areas: ["Deporte"]
----
+---<div data-galeria>
+<img src="/img/noticias/2020-02-15-deporte-adaptado/01.jpg" alt="">
+<img src="/img/noticias/2020-02-15-deporte-adaptado/02.jpg" alt="">
+</div>
+
+
 
 La ONG tenía en mente, desde hace mucho tiempo, comenzar con Deporte Adaptado para los niños y niñas con discapacidad motora, sensorial o cognitiva. No disponíamos de un espacio amplio donde poder realizarlo, pero ahora con la construcción de nuestra propia cancha de baloncesto, **Yago Llanes Sport Court**, habrá un espacio adicional para juegos como la Boccia, o los bolos. Deporte adaptado a las limitaciones de los niños y niñas.
 

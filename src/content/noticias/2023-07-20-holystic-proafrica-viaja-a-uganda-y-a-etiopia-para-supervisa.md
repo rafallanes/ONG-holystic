@@ -12,6 +12,8 @@ A finales de julio, varios miembros del equipo de Holystic ProÁfrica viajan a U
 
 Entre los hitos del viaje, el principal será la inauguración de la cancha de baloncesto que se ha construido en el colegio Father Aloysius, situado en Bala (localidad del norte del país). La pista lleva el nombre de [Marisa Arranz](/noticias/hasta-siempre-marisa-gracias-por-tanto%ef%bf%bc/), voluntaria de Holystic ProÁfrica fallecida hace unos meses y principal impulsora de la escuela de baloncesto en Wukro (Etiopía).
 
+![](/img/noticias/2023-07-20-holystic-proafrica-viaja-a-uganda-y-a-etiopia-par/01.jpg)
+
 Otro de los objetivos en Uganda consiste en la supervisión de las clases de baloncesto que se han ido introduciendo durante las sesiones de educación física en el colegio Father Aloysious y en la escuela Abogodero Girls, en Aboke (localidad también situada en el norte de Uganda).
 
 Además, la intención de la ONG es acercarse al hospital de la zona (St. John XXIII Hospital Aber) para ofrecer una formación básica de fisioterapia con el fin de atender a pacientes que han sufrido accidentes postraumáticos. Muchas personas tardan hasta seis horas en llegar al hospital y el objetivo es que, una vez estén en el centro sanitario, aprovechen el trayecto para poder rehabilitarse.
@@ -24,6 +26,6 @@ El objetivo de este viaje es conocer la situación de posguerra en la localidad 
 
 Desde hace unos meses, [la ONG ha empezado a retomar sus proyectos de forma paulatina](/noticias/holystic-proafrica-retoma-paulatinamente-su-actividad-en-etiopia-tras-el-alto-al-fuego-del-pasado-mes-de-noviembre/). Las escuelas de baloncesto y de tenis han reiniciado con fuerza sus entrenamientos en la [misión Saint Mary](/quienes-somos/): actualmente, 205 niños practican baloncesto y, 98, tenis.
 
-> [Ver esta publicación en Instagram](https://www.instagram.com/reel/Cu6YPzro18t/?utm_source=ig_embed&utm_campaign=loading)[Una publicación compartida de Holystic ProÁfrica (@holysticproafrica)](https://www.instagram.com/reel/Cu6YPzro18t/?utm_source=ig_embed&utm_campaign=loading)
+<div data-embed="https://www.instagram.com/reel/Cu6YPzro18t/"></div>
 
 En lo referente a la clínica de fisioterapia ubicada en el hospital de Wukro aún permanece cerrada. Se ha avanzado con un censo para calcular cuántos niños con discapacidad hay actualmente en la localidad de Tigray que pueden ser tratados, pero se está trabajando en el equipo local de fisioterapeutas y la coordinación entre Etiopía y España.

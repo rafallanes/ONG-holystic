@@ -18,6 +18,6 @@ Por parte de Holystic ProÁfrica viajaron Pablo Llanes, fundador de la ONG, Mate
 
 Durante esos días, concretamente el 18 y 19 de junio, Give and Go organizó un [campeonato de baloncesto ‘over 40’](https://www.youtube.com/watch?v=vMT9nZdSxRA) (jugadores mayores de 40 años) en el Colegio San Agustín de Madrid e invitó a Holystic ProÁfrica para estuviera presente con un *stand*explicando sus iniciativas. Laura Sanz y César Rioja fueron los encargados de atender a los que se acercaron a preguntar por la ONG.
 
-> [Ver esta publicación en Instagram](https://www.instagram.com/p/Ce8bLaBDdvg/?utm_source=ig_embed&utm_campaign=loading)[Una publicación compartida de Holystic ProÁfrica (@holysticproafrica)](https://www.instagram.com/p/Ce8bLaBDdvg/?utm_source=ig_embed&utm_campaign=loading)
+<div data-embed="https://www.instagram.com/p/Ce8bLaBDdvg/"></div>
 
 Junto a Holystic ProÁfrica, participaron otras entidades solidarias como [CRIS contra el Cáncer](https://criscancer.org/es/),[RED Deporte](https://redeporte.org/impacto/?gclid=Cj0KCQjw2_OWBhDqARIsAAUNTTHUOuRx72rV1pkEbrnO9OwUdoLF3SUinyZkZSz_z4cwMxvNg3iPSR8aAjFREALw_wcB), [Asociación de Amigos de la Fundación Vida Para Todos](https://amigosvidaparatodos.org/) o [Basket Beats Borders](https://es-es.facebook.com/basketbeatsborders/). Al evento se acercaron personalidades del mundo de baloncesto como la exjugadora Amaya Valdemoro, que visitó el *stand* de la ONG.

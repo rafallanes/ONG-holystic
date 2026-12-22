@@ -2,6 +2,7 @@
 slug: "lo-que-sabemos-hasta-ahora-de-la-guerra-en-el-tigray"
 titulo: "Lo que sabemos hasta ahora de la guerra en el Tigray"
 fecha: "2020-11-20"
+autor: "Juan Calleja"
 resumen: "El pasado 4 de noviembre, el Primer Ministro etíope y Premio Nobel de la Paz en 2019, Abiy Ahmed, declaró la guerra al Frente de Liberación del Pueblo Tigray (TPLF), el partido que gobierna la región del Tigray, en…"
 imagen: "/img/noticias/lo-que-sabemos-hasta-ahora-de-la-guerra-en-el-tigray.jpg"
 paises: ["Etiopía"]

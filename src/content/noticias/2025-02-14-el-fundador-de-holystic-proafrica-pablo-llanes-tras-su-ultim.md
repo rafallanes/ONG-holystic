@@ -14,7 +14,7 @@ Llanes ha comprobado sobre el terreno los avances en el área pediátrica de St.
 
 “Mantendremos la colaboración periódica con el Aber Hospital no solo a través del voluntariado en fisioterapia, sino también con las formaciones al personal sanitario”, explica el fundador de Holystic ProÁfrica.
 
-> [Ver esta publicación en Instagram](https://www.instagram.com/reel/DF7qvimI2Zv/?utm_source=ig_embed&utm_campaign=loading)[Una publicación compartida de Pablo Llanes Ontiveros (@pabloholystic)](https://www.instagram.com/reel/DF7qvimI2Zv/?utm_source=ig_embed&utm_campaign=loading)
+<div data-embed="https://www.instagram.com/reel/DF7qvimI2Zv/"></div>
 
 Llanes ha aprovechado el viaje a Uganda para visitar el orfanato de [St. Jude Children’s Home](https://www.instagram.com/stjudeschildrenshome/), en Gulu, a unos 73 kilómetros desde Aber, para valorar vías de colaboración. En sus instalaciones residen 68 niños, desde bebés hasta jóvenes -23 de ellos con discapacidad neurológica-, integrados en grupos familiares con madres de acogida. “Es un proyecto maravilloso, con muchas sinergias porque concuerda con la visión de Holystic ProÁfrica, así que vamos a empezar a colaborar con el envío de sillas de ruedas, formación en fisioterapia a su personal [cuentan con fisioterapeutas] y, probablemente, con voluntarios que puedan ayudar en el cuidado de los niños y en la organización del centro ”.
 
@@ -24,6 +24,6 @@ El inicio del proyecto de Holystic en Uganda comenzó con el baloncesto. Desde q
 
 “Las escuelas que tenemos en en el colegio Abongodero Girls, en Aboke, el Father Aloysious, en Bala y en el de Alelybanya, marchan muy bien. Lo mejor es la sonrisa de los niños, muchos niños, y hay mucha implicación por parte de los entrenadores y de las directoras de los colegios. Les llevamos camisetas, silbatos, conos…”, cuenta Pablo Llanes. También ha habido ocasión para organizar un torneo entre Abongodero Girls y Alelybanya. Fueron cuatro partidos entre niños y niñas de la misma edad.
 
-> [Ver esta publicación en Instagram](https://www.instagram.com/p/DF-QisboNSH/?utm_source=ig_embed&utm_campaign=loading)[Una publicación compartida de Pablo Llanes Ontiveros (@pabloholystic)](https://www.instagram.com/p/DF-QisboNSH/?utm_source=ig_embed&utm_campaign=loading)
+<div data-embed="https://www.instagram.com/p/DF-QisboNSH/"></div>
 
 Ya en España, y todavía asentando todo lo experimentado y observado estos últimos días, Llanes destaca cómo el recorte de ayudas por parte de la nueva administración Trump para luchar contra enfermedades como el ébola se empieza a notar con un repunte en casos de contagio. Como nota positiva, subraya el encuentro con médicos italianos de la [CUAMM](https://doctorswithafrica.org/en/), una ONG que promueve la salud en Uganda, prestando atención, entre otras problemáticas, a los [numerosos casos de accidentes cerebrovasculares (ictus) y enfermedades como la diabetes o la hipertensión](https://www.instagram.com/reel/DFxz-KBoQYh/?utm_source=ig_web_copy_link), probablemente derivadas de una alimentación rica en azúcares refinados y grasas saturadas.

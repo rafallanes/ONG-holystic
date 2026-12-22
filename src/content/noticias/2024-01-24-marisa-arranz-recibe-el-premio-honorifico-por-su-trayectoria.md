@@ -18,9 +18,13 @@ Marisa se inició en el baloncesto de competición en las categorías inferiores
 
 Como jugadora, tuvo que dejar la alta competición por una lesión de rodilla muy grave. Es a partir de ese momento cuando se convierte en entrenadora. Sus inicios fueron en el Centro Iniciación Técnico Deportivo (CITD) de Alcalá de Henares y empezó entrenando en las categorías inferiores del Iplacea, equipo con el que disputó el Campeonato de España en la categoría cadete femenino en la temporada 1985-1986. Esa misma temporada obtuvo el título de Entrenador Superior de Baloncesto, siendo una de las primeras mujeres españolas en conseguirlo.
 
+![En la imagen de la izquierda, una imagen de archivo del Avon Alcalá. A la derecha, Marisa Arranz durante su etapa como entrenadora en categorías inferiores del CD Caja Madrid.](/img/noticias/2024-01-24-marisa-arranz-recibe-el-premio-honorifico-por-su-/01.jpg "En la imagen de la izquierda, una imagen de archivo del Avon Alcalá. A la derecha, Marisa Arranz durante su etapa como entrenadora en categorías inferiores del CD Caja Madrid.")
+
 Posteriormente, pasó a las categorías inferiores del CD Caja Madrid. En este club consiguió el campeonato preinfantil masculino de Madrid sin conocer la derrota y en la categoría cadete masculino llevó al equipo al Campeonato de España (1990-1991).
 
 Dejó los banquillos durante unos años hasta que volvió para ser segunda entrenadora en 2010. Fue precisamente en ese año cuando comenzó su labor solidaria en Holystic ProÁfrica, siendo la principal impulsora de la escuela de baloncesto en la localidad etíope de Wukro. «Siempre que regresaba de Etiopía, solía decir: ‘tienen tan poco y te lo dan todo'», recuerda Alfredo.
+
+![En la imagen de la izquierda, Marisa Arranz con uno de los niños de la Misión de Saint Mary de Wukro (Etiopía). A la derecha, durante un torneo de baloncesto solidario organizado por Holystic ProÁfrica.](/img/noticias/2024-01-24-marisa-arranz-recibe-el-premio-honorifico-por-su-/02.jpg "En la imagen de la izquierda, Marisa Arranz con uno de los niños de la Misión de Saint Mary de Wukro (Etiopía). A la derecha, durante un torneo de baloncesto solidario organizado por Holystic ProÁfrica.")
 
 Falleció en noviembre de 2022 como consecuencia de un cáncer. El 18 de diciembre de 2022 amigos, familiares, excompañeros de baloncesto y miembros de Holystic ProÁfrica [rindieron su particular homenaje a Marisa](/noticias/hasta-siempre-marisa-gracias-por-tanto%ef%bf%bc/), una mujer pionera del baloncesto femenino en España y de incalculable valor por su trabajo solidario en África.
 

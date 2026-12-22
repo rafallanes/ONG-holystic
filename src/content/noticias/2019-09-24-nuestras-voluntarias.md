@@ -18,4 +18,8 @@ Nos comentaron que “es muy gratificante ver que los niños y sus familias te r
 
 En los días que han estado allí han podido realizar también alguna ruta por los alrededores para conocer las montañas y entornos cercanos a la ciudad, actividades que suelen hacer todos los voluntarios que colaboran con Holystic ProÁfrica cuando viajan a Etiopía.
 
+![](/img/noticias/2019-09-24-nuestras-voluntarias/01.jpg)
+
+![](/img/noticias/2019-09-24-nuestras-voluntarias/02.jpg)
+
 Desde aquí os animamos a participar como voluntarios y vivir esta experiencia de colaboración con nuestra ONG. Si quieres ampliar información sobre el tema ponte en contacto con nosotros a través de la web o directamente a través del enlace [www.holysticproafrica.org/colabora](/colabora/)

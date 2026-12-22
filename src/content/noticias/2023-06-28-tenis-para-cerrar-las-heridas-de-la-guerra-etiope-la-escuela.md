@@ -16,11 +16,15 @@ Además de abrir de nuevo la clínica de fisioterapia, la ONG española volvió 
 
 “Los niños tenían mucha ilusión por empezar a entrenar, pero no teníamos nada de material deportivo porque no hay en el mercado y la inflación es muy alta [es posible comprar pelotas de tenis, pero el precio por una sola bola es de unos 9 euros al cambio]”, explica Llanes. En la misión tienen algunas raquetas y pelotas que se han ido enviando estos meses desde España, pero no es suficiente e, incluso, hacen falta zapatillas deportivas porque algunos niños y entrenadores no tienen y llegan a jugar descalzos.
 
+![](/img/noticias/2023-06-28-tenis-para-cerrar-las-heridas-de-la-guerra-etiope/01.jpg)
+
 **Acuerdo de colaboración con la Federación de Tenis de Madrid**
 
 Una de las entidades que ha empezado a colaborar con Holystic ProÁfrica para la recogida y envío de material es la [Federación de Tenis de Madrid (FTM)](http://www.ftm.es/inicio/). La ONG ya trabajó con la federación hace unos años para una campaña de recogida de raquetas. La intención es repetir esta acción y mantener una colaboración más continuada.
 
 “Desde la Federación de Tenis de Madrid y desde la Fundación del Tenis Madrileño queremos dar difusión y comunicación la labor que está haciendo Holystic ProÁfrica y, por supuesto, colaborar consiguiendo bolas, raquetas y otros materiales para seguir con la actividad deportiva”, señala Pablo Carabias, director de Marketing, Eventos y Patrocinios de la FTM. “Nos parece una gran iniciativa para que los niños desarrollen su talento deportivo y para que se acerquen a una actividad sana y muy beneficiosa para su formación como personas”, añade Carabias.
+
+![](/img/noticias/2023-06-28-tenis-para-cerrar-las-heridas-de-la-guerra-etiope/02.jpg)
 
 El jueves 6 de julio tuvo lugar la firma del [acuerdo de colaboración con la Federación de Tenis de Madrid y la Fundación del Tenis Madrileño](/noticias/la-federacion-de-tenis-de-madrid-y-la-fundacion-del-tenis-madrileno-firman-un-acuerdo-de-colaboracion-con-holystic-proafrica/). Fruto de este acuerdo, se ha puesto en marcha la campaña [‘Tenis e ilusión para Etiopía’](http://www.ftm.es/noticias/generales/SOLIDARIDAD-Y-RAQUETAS-PARA-ETIOPIA/). “Nos dirigimos a los jugadores madrileños de todas las edades para que a esa raqueta junior que se ha quedado pequeña o esa raqueta de competición que se ha cambiado por un nuevo modelo, le deis una nueva vida, la donéis en el punto de recogida que es la recepción de FTM Fuencarral y nosotros nos encargaremos de que llegue a Wukro”, reza la noticia sobre el acuerdo de colaboración publicada por la FTM en su página web. La Federación aclara que las raquetas deberán ser etiquetadas con el nombre del donante para que el niño o niña etíope que las reciba sepa quién se ha donado y para que el donante sepa a qué persona está ayudando a jugar al tenis.
 

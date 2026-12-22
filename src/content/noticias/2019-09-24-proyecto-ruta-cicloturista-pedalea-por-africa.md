@@ -19,3 +19,10 @@ Una vez terminada la prueba todas las bicicletas, tanto de los participantes esp
 El recorrido previsto de la **Ruta Cicloturista “Pedalea por África”**será:
 
 Etapa 1: Mekele-Wukro; Etapa 2: Wukro-Adigrat y Etapa 3: Adigrat-Aksum
+
+
+<div data-galeria>
+<img src="/img/noticias/2019-09-24-proyecto-ruta-cicloturista-pedalea-por-africa/01.jpg" alt="">
+<img src="/img/noticias/2019-09-24-proyecto-ruta-cicloturista-pedalea-por-africa/02.jpg" alt="">
+<img src="/img/noticias/2019-09-24-proyecto-ruta-cicloturista-pedalea-por-africa/03.jpg" alt="">
+</div>

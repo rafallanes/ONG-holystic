@@ -6,7 +6,12 @@ resumen: "Reseña sobre la Clínica en el estado de alarma por COVID-19 en Etiop
 imagen: "/img/noticias/nuestra-clinica-de-fisioterapia-pediatrica-en-el-hospital-de.jpg"
 paises: ["Etiopía"]
 areas: ["Salud"]
----
+---<div data-galeria>
+<img src="/img/noticias/2020-06-25-nuestra-clinica-de-fisioterapia-pediatrica-en-el-/01.jpg" alt="">
+<img src="/img/noticias/2020-06-25-nuestra-clinica-de-fisioterapia-pediatrica-en-el-/02.jpg" alt="">
+</div>
+
+
 
 **Reseña sobre la Clínica en el estado de alarma por COVID-19 en Etiopía.**
 
