@@ -89,8 +89,7 @@ const menu = [
       <div class="pie__rejilla">
         <div>
           <a class="pie__logo" href="/"><img src="/img/marca/holystic_principal_color-sobre-oscuro.svg" alt={sitio.nombre} width="160" height="64" /></a>
-          <p>{textos.descripcionOficial}</p>
-          <p>{sitio.razonSocial}<br />NIF {sitio.nif} · Utilidad pública desde 2015</p>
+          <p class="pie__descripcion">{textos.descripcionOficial}</p>
         </div>
         <div>
           <h2>Conócenos</h2>
@@ -123,7 +122,7 @@ const menu = [
         </div>
       </div>
       <div class="pie__legal">
-        <span>© {new Date().getFullYear()} {sitio.nombre}</span>
+        <span>© {new Date().getFullYear()} {sitio.razonSocial} · NIF {sitio.nif} · Declarada de utilidad pública en 2015</span>
         <span><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a> · <a href="/canal-de-denuncias/">Canal de denuncias</a> · Sin cookies ni rastreadores</span>
       </div>
     </div>

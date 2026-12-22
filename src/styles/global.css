@@ -352,3 +352,5 @@ a.barra-superior__aviso:hover { color: var(--lino); }
 .newsletter label { font-size: .85rem; }
 .newsletter__estado { font-weight: 600; margin: 0; }
 @media (max-width: 800px) { .newsletter__fila { grid-template-columns: 1fr; } .newsletter__campo { flex-direction: column; } }
+.pie__descripcion { font-size: .82rem; line-height: 1.55; color: rgba(234,223,208,.75); max-width: 30ch; margin-top: 1rem; }
+.pie__legal { font-size: .78rem; }
