@@ -9,7 +9,8 @@ No se ha incluido en la web lo que hoy no existe o no está verificado. Cuando l
 - [ ] **Políticas y procedimientos** en PDF, una vez ratificados en la Junta del 17/12/2026.
 - [ ] Declaración de que los miembros de la Junta **no reciben remuneración** (si la Junta lo confirma).
 - [ ] Desglose de **ingresos por origen y gastos por destino** del último ejercicio. No se publican las cifras de la memoria 2024 porque el escaneo no cuadra al céntimo (82.598,40 € frente a 82.622,48 €): revisar con el tesorero.
-- [ ] Memorias 2025 y 2026.
+- [x] Memoria 2025 publicada (pendiente de confirmar con Pablo la cifra de niños atendidos en la clínica).
+- [ ] Memoria 2026: tras el cierre del ejercicio.
 
 ## Equipo
 - [ ] Tras la Junta del 17/12/2026: borrar `08-inaki-de-miguel.md` y `09-laura-pagliarani.md` si se confirman sus renuncias.
@@ -40,7 +41,7 @@ No se ha incluido en la web lo que hoy no existe o no está verificado. Cuando l
 - [ ] Tras el cambio de DNS: `borrador: false` en `sitio.json` (quita la franja y permite indexar).
 - [ ] Pasar el proyecto de Vercel de la cuenta personal (plan Hobby) a una cuenta de la asociación.
 - [ ] Dos noticias antiguas enlazan a archivos de WordPress (un cartel y una entrada de cine): se romperán al apagar la web antigua.
-- [ ] Solo se migraron las imágenes de portada de cada noticia, no las del interior del texto.
+- [x] Fotos interiores, galerías y publicaciones de redes recuperadas de WordPress en 44 noticias (22/12/2026). Se perdieron 6 fotos de una noticia de matronas de 2019 (el servidor antiguo ya no existe).
 
 ## Canal de denuncias ✅ activo desde el 21/12/2026
 El formulario `/canal-de-denuncias/` envía cada comunicación solo al destinatario elegido (Yolanda o Juan Pablo Viniegra) desde la cuenta `holystic.canal.web@gmail.com`, con contraseña de aplicación guardada como *Secret* en Vercel. Pruebas enviadas a los dos destinos el 21/12/2026.
