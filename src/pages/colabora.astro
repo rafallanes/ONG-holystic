@@ -1,4 +1,5 @@
 ---
+import Desgravacion from '../components/Desgravacion.astro';
 import Base from '../layouts/Base.astro';
 import sitio from '../data/sitio.json';
 const mail = (asunto: string) => `mailto:${sitio.email}?subject=${encodeURIComponent(asunto)}`;
@@ -29,10 +30,7 @@ const mail = (asunto: string) => `mailto:${sitio.email}?subject=${encodeURICompo
           <span class="boton" aria-disabled="true" title="Estamos preparando el pago con tarjeta">Cuota con tarjeta · próximamente</span>
         </div>
       </div>
-      <div class="aviso">
-        <p><strong>Lo que te cuesta de verdad</strong></p>
-        <p style="margin:0">Si eres particular y tributas en el IRPF, de una cuota de {sitio.cuotaAmigo} € recuperas 48 € en la declaración de la renta. Tu aportación real es de <strong>12 € al año</strong>.</p>
-      </div>
+      <Desgravacion />
     </div>
   </section>
 

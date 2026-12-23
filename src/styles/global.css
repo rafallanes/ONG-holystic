@@ -354,3 +354,20 @@ a.barra-superior__aviso:hover { color: var(--lino); }
 @media (max-width: 800px) { .newsletter__fila { grid-template-columns: 1fr; } .newsletter__campo { flex-direction: column; } }
 .pie__descripcion { font-size: .82rem; line-height: 1.55; color: rgba(234,223,208,.75); max-width: 30ch; margin-top: 1rem; }
 .pie__legal { font-size: .78rem; }
+
+/* Gráfico de desgravación */
+.desgrava { margin: 0; background: var(--arena); border-radius: var(--radio); padding: 1.5rem; }
+.desgrava__titulo { font-weight: 700; margin: 0 0 1rem; color: var(--tierra); }
+.desgrava__barra { display: flex; height: 4.5rem; border-radius: 12px; overflow: hidden; }
+.desgrava__barra > div { display: flex; flex-direction: column; justify-content: center; padding: 0 1rem; line-height: 1.15; }
+.desgrava__barra strong { font-size: 1.5rem; }
+.desgrava__barra span { font-size: .8rem; }
+.desgrava__vuelve { background: var(--naranja); color: var(--tierra); }
+.desgrava__cuesta { flex: 1; background: var(--rojo); color: var(--blanco); align-items: center; padding: 0 .5rem !important; }
+.desgrava__escala { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; font-size: .9rem; margin-top: .6rem; color: var(--tierra); }
+.desgrava figcaption { font-size: .85rem; color: var(--barro); margin-top: .9rem; }
+.desgrava--compacto .desgrava__barra { height: 3.75rem; }
+.desgrava--compacto .desgrava__barra strong { font-size: 1.25rem; }
+.desgrava__barra strong, .desgrava__barra span { white-space: nowrap; }
+.desgrava__cuesta { min-width: 4.5rem; }
+@media (max-width: 500px) { .desgrava__barra strong { font-size: 1.2rem; } .desgrava__vuelve { padding: 0 .75rem !important; } }

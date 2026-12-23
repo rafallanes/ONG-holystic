@@ -1,4 +1,5 @@
 ---
+import Desgravacion from '../components/Desgravacion.astro';
 import Base from '../layouts/Base.astro';
 import Llamada from '../components/Llamada.astro';
 import TarjetaNoticia from '../components/TarjetaNoticia.astro';
@@ -131,9 +132,7 @@ const proyectos = (await getCollection('proyectos', ({ data }) => data.estado !=
         <p>Somos una asociación declarada de utilidad pública desde 2015. Publicamos nuestras memorias anuales y explicamos cómo nos organizamos y en qué invertimos cada euro.</p>
         <a class="boton boton--linea" href="/transparencia/">Ir a Transparencia</a>
       </div>
-      <div class="aviso">
-        <p style="margin:0"><strong>Tu donativo desgrava.</strong> Si eres particular, de una cuota de 60 € al año recuperas 48 € en la declaración de la renta. <a href="/colabora/#desgravacion">Cómo se calcula</a></p>
-      </div>
+      <Desgravacion compacto />
     </div>
   </section>
 

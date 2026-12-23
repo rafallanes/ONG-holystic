@@ -1,0 +1,19 @@
+---
+// Gráfico de lo que cuesta de verdad la cuota (IRPF particulares: 80 % de deducción en los primeros 250 €).
+import sitio from '../data/sitio.json';
+interface Props { compacto?: boolean; }
+const { compacto = false } = Astro.props;
+const cuota = sitio.cuotaAmigo;
+const vuelve = Math.round(Math.min(cuota, 250) * 0.8);
+const cuesta = cuota - vuelve;
+const pct = Math.round((vuelve / cuota) * 100);
+---
+<figure class={`desgrava${compacto ? ' desgrava--compacto' : ''}`} aria-label={`De ${cuota} € de cuota, Hacienda te devuelve ${vuelve} € y a ti te cuesta ${cuesta} € al año`}>
+  <p class="desgrava__titulo">{compacto ? 'Tu donativo desgrava' : 'Lo que te cuesta de verdad'}</p>
+  <div class="desgrava__barra" aria-hidden="true">
+    <div class="desgrava__vuelve" style={`width:${pct}%`}><strong>{vuelve} €</strong><span>te devuelve Hacienda</span></div>
+    <div class="desgrava__cuesta"><strong>{cuesta} €</strong><span>tú</span></div>
+  </div>
+  <div class="desgrava__escala" aria-hidden="true"><span>Tu cuota: <strong>{cuota} € al año</strong></span><span>Te cuesta <strong>{cuesta} €</strong>, {(cuesta / 12).toFixed(0)} € al mes</span></div>
+  <figcaption>Si eres particular y tributas en el IRPF, deduces el 80 % de los primeros 250 € que donas al año{compacto ? '. ' : ' a una entidad de utilidad pública como la nuestra. '}<a href="/colabora/#desgravacion">Cómo se calcula</a></figcaption>
+</figure>
