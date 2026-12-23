@@ -4,9 +4,9 @@ No se ha incluido en la web lo que hoy no existe o no está verificado. Cuando l
 
 ## Transparencia (Fundación Lealtad)
 - [x] **Canal de denuncias** accesible (formulario propio) y su procedimiento en PDF.
-- [ ] **Estatutos** vigentes en PDF.
+- [x] **Estatutos** vigentes en PDF: /docs/estatutos.pdf (23/12/2026).
 - [ ] **Cuentas anuales** 2025 y 2026 e informe de auditoría (cuando exista).
-- [ ] **Políticas y procedimientos** en PDF, una vez ratificados en la Junta del 17/12/2026.
+- [x] **Políticas y procedimientos** en PDF de marca: 15 en /docs/normas/ (23/12/2026). La de partes vinculadas queda como uso interno.
 - [ ] Declaración de que los miembros de la Junta **no reciben remuneración** (si la Junta lo confirma).
 - [ ] Desglose de **ingresos por origen y gastos por destino** del último ejercicio. No se publican las cifras de la memoria 2024 porque el escaneo no cuadra al céntimo (82.598,40 € frente a 82.622,48 €): revisar con el tesorero.
 - [x] Memoria 2025 publicada (pendiente de confirmar con Pablo la cifra de niños atendidos en la clínica).
