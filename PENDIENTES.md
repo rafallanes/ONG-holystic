@@ -7,13 +7,13 @@ No se ha incluido en la web lo que hoy no existe o no está verificado. Cuando l
 - [x] **Estatutos** vigentes en PDF: /docs/estatutos.pdf (23/12/2026).
 - [ ] **Cuentas anuales** 2025 y 2026 e informe de auditoría (cuando exista).
 - [x] **Políticas y procedimientos** en PDF de marca: 15 en /docs/normas/ (23/12/2026). La de partes vinculadas queda como uso interno.
-- [ ] Declaración de que los miembros de la Junta **no reciben remuneración** (si la Junta lo confirma).
+- [x] Declaración de que la Junta **no cobra** (art. 12 de los Estatutos), en Transparencia › Órgano de gobierno (23/12/2026). La Asamblea del 20/01/2027 lo ratifica.
 - [ ] Desglose de **ingresos por origen y gastos por destino** del último ejercicio. No se publican las cifras de la memoria 2024 porque el escaneo no cuadra al céntimo (82.598,40 € frente a 82.622,48 €): revisar con el tesorero.
 - [x] Memoria 2025 publicada (pendiente de confirmar con Pablo la cifra de niños atendidos en la clínica).
 - [ ] Memoria 2026: tras el cierre del ejercicio.
 
 ## Equipo
-- [ ] Tras la Junta del 17/12/2026: borrar `08-inaki-de-miguel.md` y `09-laura-pagliarani.md` si se confirman sus renuncias.
+- [x] Renuncias de Iñaki de Miguel y Laura Pagliarani (17/12/2026): fichas ya retiradas.
 - [ ] Fotos de la Junta (opcional, `foto:` en cada archivo).
 
 ## Cifras de impacto
