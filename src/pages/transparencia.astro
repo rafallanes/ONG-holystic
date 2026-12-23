@@ -20,22 +20,24 @@ const fines = [
   'Ponerse a disposición de organismos autonómicos, nacionales e internacionales, de los gobiernos o autoridades de los países afectados y de organizaciones públicas o privadas que lo requieran.',
   'Respetar los principios deontológicos de la profesión y mantener total independencia de todo poder y de toda fuerza política, económica o religiosa.',
 ];
+const N = (t: string, f: string | null) => ({ t, f: f && `/docs/normas/${f}.pdf` });
 const normas = [
-  'Protocolo de conflicto de intereses',
-  'Procedimiento de selección de proyectos',
-  'Procedimiento de selección de contrapartes',
-  'Procedimiento de selección de entidades colaboradoras',
-  'Modelo de relación con entidades colaboradoras',
-  'Procedimiento de seguimiento de fondos dirigidos',
-  'Procedimiento de selección de proveedores',
-  'Política de donaciones anónimas y en efectivo',
-  'Procedimiento del canal de denuncias',
-  'Procedimiento de cesión del logotipo e imagen corporativa',
-  'Plan de formación de voluntarios',
-  'Protocolo de seguridad para voluntarios',
-  'Procedimiento de seguimiento de la actividad y de los beneficiarios (desde el 01/01/2027)',
-  'Política de partes vinculadas y entidades relacionadas (desde el 01/01/2027)',
-  'Política de aprobación de gastos y uso de la tarjeta (desde el 01/01/2027)',
+  N('Protocolo de conflicto de intereses', 'conflicto-intereses'),
+  N('Procedimiento de selección de proyectos', 'seleccion-proyectos'),
+  N('Procedimiento de selección de contrapartes', 'seleccion-contrapartes'),
+  N('Procedimiento de selección de entidades colaboradoras', 'seleccion-entidades-colaboradoras'),
+  N('Modelo de relación con entidades colaboradoras', 'modelo-relacion-entidades-colaboradoras'),
+  N('Procedimiento para el seguimiento de fondos dirigidos', 'seguimiento-fondos-dirigidos'),
+  N('Procedimiento de selección de proveedores', 'seleccion-proveedores'),
+  N('Procedimiento para donaciones anónimas y en efectivo', 'donaciones-anonimas-efectivo'),
+  N('Procedimiento del canal de denuncias', 'procedimiento-canal'),
+  N('Procedimiento para la cesión del logotipo e imagen corporativa', 'cesion-logotipo'),
+  N('Modelo de cesión del logotipo e imagen corporativa', 'modelo-cesion-logotipo'),
+  N('Plan de formación de voluntarios', 'plan-formacion-voluntarios'),
+  N('Protocolo de seguridad para voluntarios', 'seguridad-voluntarios'),
+  N('Procedimiento de seguimiento de la actividad y de los beneficiarios (desde el 01/01/2027)', 'procedimiento-seguimiento'),
+  N('Política de aprobación de gastos y uso de la tarjeta (desde el 01/01/2027)', 'politica-gastos-tarjeta'),
+  N('Política de partes vinculadas y entidades relacionadas (desde el 01/01/2027)', null),
 ];
 ---
 <Base titulo="Transparencia" descripcion="Datos legales, fines, órgano de gobierno, memorias anuales y normas internas de Holystic ProÁfrica.">
@@ -74,6 +76,7 @@ const normas = [
           <tr><th scope="row">Utilidad pública</th><td>{sitio.utilidadPublica}</td></tr>
           <tr><th scope="row">Domicilio social</th><td>{sitio.direccion}</td></tr>
           <tr><th scope="row">Ámbito de actuación</th><td>España, Etiopía, Uganda y Camerún</td></tr>
+          <tr><th scope="row">Estatutos</th><td><a href="/docs/estatutos.pdf" download>Estatutos vigentes <small>PDF</small></a></td></tr>
           <tr><th scope="row">Contacto</th><td><a href={`mailto:${sitio.email}`}>{sitio.email}</a> · {sitio.telefono}</td></tr>
         </tbody>
       </table>
@@ -96,6 +99,7 @@ const normas = [
       <table class="datos">
         <tbody>{junta.map((p) => <tr><th scope="row">{p.data.cargo}</th><td>{p.data.nombre}</td></tr>)}</tbody>
       </table>
+      <p style="margin-top:1rem"><strong>Los miembros de la Junta Directiva no cobran.</strong> Ejercen su cargo de forma gratuita, como establece el artículo 12 de los estatutos, y cada año firman una declaración de vínculos en la que confirman que no reciben pagos ni beneficios de la asociación.</p>
       <p style="margin-top:1rem"><a href="/quienes-somos/#equipo">Conoce a la Junta Directiva</a></p>
     </div>
   </section>
@@ -183,8 +187,8 @@ const normas = [
   <section class="seccion seccion--arena" id="normas">
     <div class="lectura">
       <h2>Normas internas</h2>
-      <p>La Junta Directiva aprobó estas políticas y procedimientos el 17/06/2025 y los ratificó y amplió el 17/12/2026, para gestionar con rigor los fondos, los proyectos y el voluntariado. Si quieres consultar alguno, pídenoslo en <a href={`mailto:${sitio.email}?subject=Solicitud%20de%20documento%20interno`}>{sitio.email}</a>.</p>
-      <ul>{normas.map((n) => <li>{n}</li>)}</ul>
+      <p>La Junta Directiva aprobó estas políticas y procedimientos el 17/06/2025 y los ratificó y amplió el 17/12/2026, para gestionar con rigor los fondos, los proyectos y el voluntariado. Puedes descargarlas en PDF, salvo la de partes vinculadas, que contiene datos personales de los miembros de la Junta.</p>
+      <ul class="lista-docs" style="margin-top:1rem">{normas.map((n) => <li>{n.f ? <a href={n.f} download>{n.t} <small>PDF</small></a> : <span>{n.t} <small>uso interno</small></span>}</li>)}</ul>
       <p style="margin-top:1rem">Contamos con una Política de partes vinculadas. {L.vinculadas}</p>
       <h3 style="margin-top:2rem">Documentos para descargar</h3>
       <ul class="lista-docs" style="margin-top:1rem">{L.documentos.map((d) => <li><a href={d.archivo} download>{d.titulo} <small>PDF</small></a></li>)}</ul>
