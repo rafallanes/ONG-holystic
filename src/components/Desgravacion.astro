@@ -11,7 +11,7 @@ const pct = Math.round((vuelve / cuota) * 100);
 <figure class={`desgrava${compacto ? ' desgrava--compacto' : ''}`} aria-label={`De ${cuota} € de cuota, Hacienda te devuelve ${vuelve} € y a ti te cuesta ${cuesta} € al año`}>
   <p class="desgrava__titulo">{compacto ? 'Tu donativo desgrava' : 'Lo que te cuesta de verdad'}</p>
   <div class="desgrava__barra" aria-hidden="true">
-    <div class="desgrava__vuelve" style={`width:${pct}%`}><strong>{vuelve} €</strong><span>te devuelve Hacienda</span></div>
+    <div class="desgrava__vuelve" style={`width:${pct}%`}><strong>−{vuelve} €</strong><span>te devuelve Hacienda</span></div>
     <div class="desgrava__cuesta"><strong>{cuesta} €</strong><span>tú</span></div>
   </div>
   <div class="desgrava__escala" aria-hidden="true"><span>Tu cuota: <strong>{cuota} € al año</strong></span><span>Te cuesta <strong>{cuesta} €</strong>, {(cuesta / 12).toFixed(0)} € al mes</span></div>

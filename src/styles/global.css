@@ -371,3 +371,14 @@ a.barra-superior__aviso:hover { color: var(--lino); }
 .desgrava__barra strong, .desgrava__barra span { white-space: nowrap; }
 .desgrava__cuesta { min-width: 4.5rem; }
 @media (max-width: 500px) { .desgrava__barra strong { font-size: 1.2rem; } .desgrava__vuelve { padding: 0 .75rem !important; } }
+.desgrava__vuelve { background: #D9661A; color: var(--blanco); }
+.simulador { margin-top: 2rem; background: var(--blanco); border: 1px solid var(--lino); border-radius: var(--radio); padding: 1.5rem; }
+.simulador h3 { margin-top: 0; }
+.simulador__campos { display: grid; gap: 1rem; }
+.simulador__campos label, .simulador legend { font-weight: 600; }
+.simulador fieldset { border: 0; padding: 0; margin: 0; display: flex; gap: 1.25rem; flex-wrap: wrap; }
+.simulador fieldset label, .simulador__check { font-weight: 400 !important; }
+.simulador__importe { display: flex; align-items: center; gap: .5rem; margin-top: .4rem; font-size: 1.25rem; font-weight: 700; }
+.simulador__importe input { width: 9rem; padding: .6rem .9rem; font: inherit; border: 1px solid var(--lino); border-radius: 10px; }
+.simulador__resumen { margin: .8rem 0 0; }
+.desgrava__barra > div { transition: width .25s; }

@@ -1,4 +1,5 @@
 ---
+import Simulador from '../components/Simulador.astro';
 import Desgravacion from '../components/Desgravacion.astro';
 import Base from '../layouts/Base.astro';
 import sitio from '../data/sitio.json';
@@ -89,6 +90,7 @@ const mail = (asunto: string) => `mailto:${sitio.email}?subject=${encodeURICompo
           </tbody>
         </table>
       </div>
+      <Simulador />
       <p>Para aplicar la deducción necesitamos tu nombre completo, NIF y domicilio. Antes del 31 de enero de cada año comunicamos tus donativos a la Agencia Tributaria y aparecerán en tu borrador de la renta.</p>
     </div>
   </section>

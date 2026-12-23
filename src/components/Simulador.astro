@@ -1,0 +1,47 @@
+---
+// Simulador de desgravación (Ley 49/2002, entidades de utilidad pública). No aplica los límites
+// del 10 % (IRPF) / 15 % (Sociedades) de la base: se avisa en el texto.
+---
+<div class="simulador" id="simulador">
+  <h3>Calcula tu desgravación</h3>
+  <div class="simulador__campos">
+    <label>¿Cuánto quieres donar al año?
+      <span class="simulador__importe"><input type="number" id="sim-importe" min="1" step="1" value="150" inputmode="numeric" /> €</span>
+    </label>
+    <fieldset>
+      <legend>Donas como</legend>
+      <label><input type="radio" name="sim-tipo" value="particular" checked /> Particular</label>
+      <label><input type="radio" name="sim-tipo" value="empresa" /> Empresa</label>
+    </fieldset>
+    <label class="simulador__check"><input type="checkbox" id="sim-recurrente" /> Ya doné a Holystic ProÁfrica los dos años anteriores (la misma cantidad o más)</label>
+  </div>
+  <figure class="desgrava" style="margin-top:1.25rem" aria-live="polite">
+    <div class="desgrava__barra">
+      <div class="desgrava__vuelve" id="sim-barra"><strong id="sim-vuelve">−120 €</strong><span>te devuelve Hacienda</span></div>
+      <div class="desgrava__cuesta"><strong id="sim-cuesta">30 €</strong><span>tú</span></div>
+    </div>
+    <p class="simulador__resumen" id="sim-resumen"></p>
+    <figcaption>Cálculo orientativo. La deducción tiene un límite del 10 % de tu base liquidable (particulares) o del 15 % de la base imponible (empresas), y necesitas nuestro certificado de donación.</figcaption>
+  </figure>
+</div>
+<script>
+  const imp = document.getElementById('sim-importe') as HTMLInputElement;
+  const rec = document.getElementById('sim-recurrente') as HTMLInputElement;
+  const tipos = document.querySelectorAll<HTMLInputElement>('input[name="sim-tipo"]');
+  const eur = (n: number) => n.toLocaleString('es-ES', { maximumFractionDigits: 2 }) + ' €';
+  function calcular() {
+    const d = Math.max(0, Number(imp.value) || 0);
+    const empresa = [...tipos].find((t) => t.checked)?.value === 'empresa';
+    const vuelve = empresa ? d * (rec.checked ? 0.5 : 0.4)
+      : Math.min(d, 250) * 0.8 + Math.max(d - 250, 0) * (rec.checked ? 0.45 : 0.4);
+    const v = Math.round(vuelve * 100) / 100, c = Math.round((d - v) * 100) / 100;
+    document.getElementById('sim-vuelve')!.textContent = '−' + eur(v);
+    document.getElementById('sim-cuesta')!.textContent = eur(c);
+    document.getElementById('sim-barra')!.style.width = d ? `${Math.max(25, Math.min(80, (v / d) * 100))}%` : '50%';
+    document.getElementById('sim-resumen')!.innerHTML = d
+      ? `Donas <strong>${eur(d)}</strong>, Hacienda te devuelve <strong>${eur(v)}</strong> y a ti te cuesta <strong>${eur(c)}</strong>.`
+      : 'Escribe un importe.';
+  }
+  [imp, rec, ...tipos].forEach((e) => e.addEventListener('input', calcular));
+  calcular();
+</script>
