@@ -14,7 +14,7 @@ Las reglas de abajo (slug, países, fotos de menores) son las mismas en el gesto
 
 Todo se edita desde **github.com** en el navegador. Cuando guardas un cambio (botón **Commit changes**), la web se actualiza sola en uno o dos minutos.
 
-> Flujo recomendado: Juan prepara el texto (en un documento o por correo) → Rafa lo sube siguiendo esta guía.
+> Flujo actual: Juan publica noticias y textos desde el gestor (/admin) con su cuenta de GitHub. Los cambios de estructura y de Transparencia los hace Rafa.
 
 ## 1. Publicar una noticia
 
