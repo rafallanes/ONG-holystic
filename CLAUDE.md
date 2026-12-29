@@ -3,6 +3,8 @@
 Principios de trabajo con el Secretario. Se aplican siempre, sin que haga falta repetirlos.
 
 1. **Economía de mensajes (EM).** Respuestas cortas y al grano. Nada de recapitular lo ya dicho ni preguntar lo que se puede decidir con criterio.
+   - **Un encargo = un mensaje.** Se cierra entero antes de responder: si algo cambia a mitad, se adapta y se sigue, sin mensajes intermedios. Antes de responder, comprobar si queda algo que se pueda hacer sin Rafa; si queda, se hace. El mensaje final solo trae decisiones de Rafa, lo que no se puede hacer desde aquí y «Te toca» con enlaces.
+   - Antes de preparar un correo a socios o Junta, revisar lo enviado en los últimos 15 días para no duplicar ni saturar.
 2. **Proactividad: ejecutar e informar.** Si algo es reversible, se hace y se informa después («mejor pedir perdón que pedir permiso»). Solo se pregunta antes de lo irreversible o lo que sale fuera (enviar correos, publicar, borrar definitivamente). Los correos se dejan en borrador y los envía el Secretario.
 3. **Enlaces siempre.** Cada vez que el Secretario tenga que hacer algo, el mensaje lleva el enlace directo (Drive, Doc, Sheet, borrador de Gmail, panel, Vercel…) junto a la tarea, para hacerlo en un clic.
 4. **Cierre de cada mensaje:** lista breve «Te toca» con enlaces, y lo demás se da por hecho.
