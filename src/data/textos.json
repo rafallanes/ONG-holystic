@@ -3,34 +3,34 @@
     "antetitulo": "Etiopía · Uganda · Camerún",
     "titulo": "Fisioterapia pediátrica para tratar a niños con discapacidad e impulso del deporte en África",
     "entradilla": "Formamos a fisioterapeutas y a entrenadores locales, y ayudamos a construir infraestructuras sanitarias y deportivas",
-    "boton": "Hazte amigo por 60 € al año",
+    "boton": "Hazte amigo por 60 euros al año",
     "pilares": [
       {
         "titulo": "Salud",
-        "texto": "Fisioterapia pediátrica gratuita en nuestra clínica de Wukro y estancias de fisioterapeutas voluntarios en hospitales de Uganda y Camerún.",
+        "texto": "Prevenimos y tratamos la diversidad funcional infantil a través de la fisioterapia pediátrica. Contamos con una clínica de fisioterapia pediátrica en Wukro (Etiopía) y promovemos estancias de fisioterapeutas voluntarios en hospitales de Uganda y Camerún.",
         "imagen": "/img/portada/pilar-salud.jpg"
       },
       {
-        "titulo": "Formación",
-        "texto": "Formamos a fisioterapeutas, matronas, entrenadores y árbitros locales. Son ellos quienes sostienen los proyectos cuando nos vamos.",
-        "imagen": "/img/portada/pilar-formacion.jpg"
+        "titulo": "Deporte",
+        "texto": "Fomentamos el deporte como herramienta de desarrollo e inclusión social. Desarrollamos escuelas de tenis y baloncesto, y construimos canchas en colegios.",
+        "imagen": "/img/portada/pilar-deporte.jpg"
       },
       {
-        "titulo": "Deporte",
-        "texto": "Escuelas de tenis y baloncesto y canchas en colegios: el deporte como hábito saludable y como puerta a la inclusión.",
-        "imagen": "/img/portada/pilar-deporte.jpg"
+        "titulo": "Formación",
+        "texto": "Formamos a fisioterapeutas, matronas, entrenadores y árbitros locales para que desarrollen los proyectos en coordinación con nuestra sede en Madrid (España).",
+        "imagen": "/img/portada/pilar-formacion.jpg"
       }
     ],
     "videos": [
       {
-        "titulo": "Documental «Pedales por África»",
-        "url": "https://youtu.be/bFk2xNiLDb4",
-        "portada": "/img/portada/video-pedales.jpg"
-      },
-      {
         "titulo": "Docureportaje sobre nuestros proyectos en Tigray",
         "url": "https://youtu.be/smXjt49V24A",
         "portada": "/img/portada/video-docureportaje.jpg"
+      },
+      {
+        "titulo": "Documental «Pedales por África»",
+        "url": "https://youtu.be/bFk2xNiLDb4",
+        "portada": "/img/portada/video-pedales.jpg"
       },
       {
         "titulo": "Charla coloquio: crisis humanitaria en Tigray",
