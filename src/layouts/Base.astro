@@ -36,6 +36,8 @@ const menu = [
   <meta property="og:description" content={descripcion} />
   <meta property="og:image" content={new URL(imagen, Astro.site)} />
   <meta name="theme-color" content="#B80D19" />
+  {/* Vercel Web Analytics: estadísticas de visitas sin cookies ni datos personales. Se activa en Vercel › ong-holystic › Analytics. */}
+  {!noindex && <script is:inline defer src="/_vercel/insights/script.js"></script>}
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
