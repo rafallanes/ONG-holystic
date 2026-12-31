@@ -1,5 +1,5 @@
 ---
-titulo: Holystic ProÁfrica te dese un feliz año 2027
+titulo: Holystic ProÁfrica te desea un feliz año 2027
 slug: pablo-llanes-feliz-2027
 fecha: 2026-12-31
 autor: Holystic ProÁfrica
