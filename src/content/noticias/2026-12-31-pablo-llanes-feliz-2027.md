@@ -5,8 +5,14 @@ fecha: 2026-12-31
 autor: Holystic ProÁfrica
 resumen: Pablo Llanes, fundador de Holystic ProÁfrica desea un feliz año 2027
 imagen: /img/noticias/Copia de Copia de Camerún.png
-paises: []
-areas: []
+paises:
+  - Camerún
+  - Uganda
+  - Etiopía
+areas:
+  - Salud
+  - Formación
+  - Deporte
 borrador: true
 ---
 
